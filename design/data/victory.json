@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "family": "victory",
+  "source": [
+    "src/progress.ts"
+  ],
+  "data": {
+    "commitmentSeconds": 5400,
+    "deadlineSeconds": 7200,
+    "qualifyingSeconds": 480,
+    "victories": [
+      {
+        "id": 0,
+        "name": "The Infinite Engine",
+        "discipline": "Industry",
+        "technology": "Industrial Ascension",
+        "supply": {
+          "iron": 8,
+          "wood": 4
+        },
+        "description": "Power a network of cities with your factories.",
+        "checks": [
+          {
+            "label": "Industrial Ascension",
+            "comparison": ">=",
+            "target": 1
+          },
+          {
+            "label": "Cities",
+            "comparison": ">=",
+            "target": 3
+          },
+          {
+            "label": "Workshop levels",
+            "comparison": ">=",
+            "target": 3
+          },
+          {
+            "label": "Factory output",
+            "comparison": ">=",
+            "target": 3000
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "name": "The Sovereign Banner",
+        "discipline": "Military",
+        "technology": "Military Ascension",
+        "supply": {
+          "food": 8,
+          "gold": 4
+        },
+        "description": "Keep a majority of the seven seats supplied.",
+        "checks": [
+          {
+            "label": "Military Ascension",
+            "comparison": ">=",
+            "target": 1
+          },
+          {
+            "label": "Supplied seats",
+            "comparison": ">=",
+            "target": 4
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "The Apotheosis",
+        "discipline": "Magic",
+        "technology": "Magical Ascension",
+        "supply": {
+          "mana": 10,
+          "devotion": 4
+        },
+        "description": "Unite your congregations in a world ritual.",
+        "checks": [
+          {
+            "label": "Magical Ascension",
+            "comparison": ">=",
+            "target": 1
+          },
+          {
+            "label": "Congregations",
+            "comparison": ">=",
+            "target": 12
+          },
+          {
+            "label": "Instability",
+            "comparison": "<",
+            "target": 75
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "The Eternal Legacy",
+        "discipline": "Culture",
+        "technology": "Cultural Ascension",
+        "supply": {
+          "culture": 8
+        },
+        "description": "Curate an exhibition to endure through the ages.",
+        "checks": [
+          {
+            "label": "Cultural Ascension",
+            "comparison": ">=",
+            "target": 1
+          },
+          {
+            "label": "Masterpieces",
+            "comparison": ">=",
+            "target": 6
+          },
+          {
+            "label": "Gallery levels",
+            "comparison": ">=",
+            "target": 3
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "The Concord of Nations",
+        "discipline": "Diplomacy",
+        "technology": "Diplomatic Ascension",
+        "supply": {
+          "gold": 12
+        },
+        "description": "Convene six independent councils in a world assembly.",
+        "checks": [
+          {
+            "label": "Diplomatic Ascension",
+            "comparison": ">=",
+            "target": 1
+          },
+          {
+            "label": "Council endorsements",
+            "comparison": ">=",
+            "target": 6
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "The Heart of Aevora",
+        "discipline": "Civilization",
+        "technology": "Civil Ascension",
+        "supply": {
+          "iron": 4,
+          "mana": 6,
+          "food": 6
+        },
+        "description": "Bind matter, will and belief in a single great work.",
+        "checks": [
+          {
+            "label": "Civil Ascension",
+            "comparison": ">=",
+            "target": 1
+          },
+          {
+            "label": "Factory output",
+            "comparison": ">=",
+            "target": 1200
+          },
+          {
+            "label": "Supplied seats",
+            "comparison": ">=",
+            "target": 2
+          },
+          {
+            "label": "Congregations",
+            "comparison": ">=",
+            "target": 6
+          },
+          {
+            "label": "Instability",
+            "comparison": "<",
+            "target": 75
+          }
+        ]
+      }
+    ]
+  }
+}

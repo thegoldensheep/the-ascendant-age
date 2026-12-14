@@ -1,0 +1,1056 @@
+{
+  "version": 1,
+  "family": "civilization",
+  "source": [
+    "src/heritage.ts",
+    "src/heritagePeople.ts"
+  ],
+  "data": {
+    "startingCharter": {
+      "name": "The Dawnlands",
+      "capital": "Aurelia",
+      "ancestry": "Hearthborn",
+      "homeland": "River cradle",
+      "traditions": [
+        "Communal Living",
+        "Free Thinkers"
+      ]
+    },
+    "ancestries": [
+      {
+        "name": "Hearthborn",
+        "flow": {
+          "food": 1.5,
+          "water": -0.4
+        }
+      },
+      {
+        "name": "Stonekin",
+        "flow": {
+          "stone": 1.8,
+          "wood": -0.4
+        }
+      },
+      {
+        "name": "Verdant",
+        "flow": {
+          "wood": 1.3,
+          "food": 0.6,
+          "iron": -0.25
+        }
+      },
+      {
+        "name": "Tidefolk",
+        "flow": {
+          "water": 1.5,
+          "gold": 0.6,
+          "food": -0.4
+        }
+      },
+      {
+        "name": "Luminari",
+        "flow": {
+          "mana": 1.8,
+          "devotion": 0.4,
+          "gold": -0.35
+        },
+        "scale": "faith"
+      },
+      {
+        "name": "Ironbound",
+        "flow": {
+          "iron": 1,
+          "wood": -0.5
+        }
+      },
+      {
+        "name": "Skyborn",
+        "flow": {
+          "knowledge": 0.8,
+          "gold": 0.6,
+          "stone": -0.4
+        }
+      },
+      {
+        "name": "Ashen",
+        "flow": {
+          "stone": 1,
+          "iron": 0.7,
+          "food": -0.5
+        }
+      }
+    ],
+    "homelands": [
+      {
+        "name": "River cradle",
+        "flow": {
+          "water": 1,
+          "food": 0.5
+        }
+      },
+      {
+        "name": "Mountain refuge",
+        "flow": {
+          "stone": 1.2,
+          "iron": 0.25
+        }
+      },
+      {
+        "name": "Forest sanctuary",
+        "flow": {
+          "wood": 1.5
+        }
+      },
+      {
+        "name": "Coastal haven",
+        "flow": {
+          "food": 1,
+          "gold": 0.4
+        }
+      },
+      {
+        "name": "Desert oasis",
+        "flow": {
+          "water": 2
+        }
+      },
+      {
+        "name": "Frozen frontier",
+        "flow": {
+          "iron": 0.8
+        }
+      },
+      {
+        "name": "Volcanic basin",
+        "flow": {
+          "iron": 0.5,
+          "stone": 0.7
+        }
+      },
+      {
+        "name": "Ancient ruins",
+        "flow": {
+          "culture": 0.45,
+          "knowledge": 0.6
+        }
+      },
+      {
+        "name": "Crystalline valley",
+        "flow": {
+          "mana": 2.5
+        },
+        "scale": "faith"
+      },
+      {
+        "name": "Wandering origin",
+        "flow": {
+          "gold": 0.65
+        },
+        "scale": "city"
+      }
+    ],
+    "traditions": [
+      {
+        "name": "Master Artisans",
+        "flow": {
+          "iron": 0.55
+        }
+      },
+      {
+        "name": "Builders",
+        "flow": {
+          "stone": 0.75,
+          "wood": 0.5
+        }
+      },
+      {
+        "name": "Merchants",
+        "flow": {
+          "gold": 0.75
+        },
+        "scale": "market"
+      },
+      {
+        "name": "Navigators",
+        "flow": {
+          "gold": 0.4,
+          "food": 0.5
+        },
+        "scale": "well"
+      },
+      {
+        "name": "Ancestor Worship",
+        "flow": {
+          "devotion": 0.85
+        },
+        "scale": "shrine"
+      },
+      {
+        "name": "Free Thinkers",
+        "flow": {
+          "knowledge": 0.75
+        }
+      },
+      {
+        "name": "Warrior Culture",
+        "flow": {
+          "iron": 0.5,
+          "food": 0.25
+        },
+        "scale": "fort"
+      },
+      {
+        "name": "Communal Living",
+        "flow": {
+          "food": 0.6,
+          "water": 0.6
+        },
+        "scale": "house"
+      },
+      {
+        "name": "Natural Harmony",
+        "flow": {
+          "wood": 0.45,
+          "food": 0.3
+        },
+        "scale": "farm"
+      },
+      {
+        "name": "Arcane Curiosity",
+        "flow": {
+          "mana": 4,
+          "knowledge": 1
+        },
+        "scale": "skytide"
+      },
+      {
+        "name": "Central Authority",
+        "flow": {
+          "gold": 0.5
+        },
+        "scale": "city"
+      },
+      {
+        "name": "Nomadic Heritage",
+        "flow": {
+          "wood": 0.5,
+          "food": 0.4
+        },
+        "scale": "city"
+      },
+      {
+        "name": "Festival Culture",
+        "flow": {
+          "culture": 0.65
+        },
+        "scale": "gallery"
+      },
+      {
+        "name": "Scholarly Orders",
+        "flow": {
+          "knowledge": 1
+        },
+        "scale": "school"
+      },
+      {
+        "name": "Industrial Ambition",
+        "flow": {
+          "iron": 0.35,
+          "wood": 0.5
+        },
+        "scale": "workshop"
+      },
+      {
+        "name": "Diplomatic Tradition",
+        "flow": {
+          "culture": 0.4,
+          "gold": 0.35
+        },
+        "scale": "council"
+      }
+    ],
+    "presets": [
+      {
+        "name": "The Brass Concord",
+        "capital": "Copperhall",
+        "ancestry": "Stonekin",
+        "homeland": "Mountain refuge",
+        "traditions": [
+          "Master Artisans",
+          "Industrial Ambition"
+        ]
+      },
+      {
+        "name": "The Verdant Choir",
+        "capital": "Eversong",
+        "ancestry": "Verdant",
+        "homeland": "Forest sanctuary",
+        "traditions": [
+          "Natural Harmony",
+          "Ancestor Worship"
+        ]
+      },
+      {
+        "name": "The Meridian Throne",
+        "capital": "Meridia",
+        "ancestry": "Hearthborn",
+        "homeland": "River cradle",
+        "traditions": [
+          "Warrior Culture",
+          "Central Authority"
+        ]
+      },
+      {
+        "name": "The Nine Harbors",
+        "capital": "Westhaven",
+        "ancestry": "Tidefolk",
+        "homeland": "Coastal haven",
+        "traditions": [
+          "Merchants",
+          "Navigators"
+        ]
+      },
+      {
+        "name": "The Pale Synod",
+        "capital": "Candlevale",
+        "ancestry": "Luminari",
+        "homeland": "Crystalline valley",
+        "traditions": [
+          "Scholarly Orders",
+          "Arcane Curiosity"
+        ]
+      },
+      {
+        "name": "The Ember Republic",
+        "capital": "Ashgate",
+        "ancestry": "Ashen",
+        "homeland": "Volcanic basin",
+        "traditions": [
+          "Industrial Ambition",
+          "Free Thinkers"
+        ]
+      },
+      {
+        "name": "The Cloudbound Court",
+        "capital": "Cloudrest",
+        "ancestry": "Skyborn",
+        "homeland": "Wandering origin",
+        "traditions": [
+          "Nomadic Heritage",
+          "Arcane Curiosity"
+        ]
+      },
+      {
+        "name": "The Silent Orchard",
+        "capital": "Stillwater",
+        "ancestry": "Verdant",
+        "homeland": "River cradle",
+        "traditions": [
+          "Natural Harmony",
+          "Communal Living"
+        ]
+      },
+      {
+        "name": "The Obsidian Assembly",
+        "capital": "Bastion",
+        "ancestry": "Ironbound",
+        "homeland": "Frozen frontier",
+        "traditions": [
+          "Builders",
+          "Warrior Culture"
+        ]
+      },
+      {
+        "name": "The Lantern Houses",
+        "capital": "Sunspire",
+        "ancestry": "Tidefolk",
+        "homeland": "Desert oasis",
+        "traditions": [
+          "Diplomatic Tradition",
+          "Merchants"
+        ]
+      },
+      {
+        "name": "The Last Archive",
+        "capital": "The Stacks",
+        "ancestry": "Skyborn",
+        "homeland": "Ancient ruins",
+        "traditions": [
+          "Scholarly Orders",
+          "Festival Culture"
+        ]
+      },
+      {
+        "name": "The Hollow Crown",
+        "capital": "Heartstone",
+        "ancestry": "Luminari",
+        "homeland": "Ancient ruins",
+        "traditions": [
+          "Arcane Curiosity",
+          "Ancestor Worship"
+        ]
+      }
+    ],
+    "wonders": [
+      {
+        "age": 1,
+        "name": "The First Hearth",
+        "flow": {
+          "food": 2,
+          "water": 1
+        },
+        "scale": "city",
+        "duration": 72,
+        "cost": {
+          "wood": 12,
+          "stone": 18,
+          "gold": 10
+        }
+      },
+      {
+        "age": 1,
+        "name": "Stones of Remembrance",
+        "flow": {
+          "knowledge": 1.5,
+          "culture": 0.5
+        },
+        "duration": 72,
+        "cost": {
+          "wood": 12,
+          "stone": 18,
+          "gold": 10
+        }
+      },
+      {
+        "age": 1,
+        "name": "The Singing Orchard",
+        "flow": {
+          "food": 1,
+          "culture": 0.5
+        },
+        "scale": "farm",
+        "duration": 72,
+        "cost": {
+          "wood": 12,
+          "stone": 18,
+          "gold": 10
+        }
+      },
+      {
+        "age": 2,
+        "name": "The Thousand Steps",
+        "flow": {
+          "gold": 1,
+          "devotion": 2
+        },
+        "scale": "shrine",
+        "duration": 102,
+        "cost": {
+          "wood": 24,
+          "stone": 36,
+          "gold": 20,
+          "food": 30
+        }
+      },
+      {
+        "age": 2,
+        "name": "The Great Aqueduct",
+        "flow": {
+          "water": 4,
+          "food": 1
+        },
+        "scale": "city",
+        "duration": 102,
+        "cost": {
+          "wood": 24,
+          "stone": 36,
+          "gold": 20,
+          "iron": 8
+        }
+      },
+      {
+        "age": 2,
+        "name": "The Hall of Voices",
+        "flow": {
+          "gold": 1,
+          "knowledge": 1
+        },
+        "scale": "city",
+        "duration": 102,
+        "cost": {
+          "wood": 24,
+          "stone": 36,
+          "gold": 20,
+          "culture": 8
+        }
+      },
+      {
+        "age": 2,
+        "name": "The Merchant’s Compass",
+        "flow": {
+          "gold": 2
+        },
+        "scale": "market",
+        "duration": 102,
+        "cost": {
+          "wood": 24,
+          "stone": 36,
+          "gold": 20,
+          "iron": 10
+        }
+      },
+      {
+        "age": 2,
+        "name": "The Living Library",
+        "flow": {
+          "knowledge": 3
+        },
+        "scale": "school",
+        "duration": 102,
+        "cost": {
+          "wood": 24,
+          "stone": 36,
+          "gold": 20,
+          "culture": 12
+        }
+      },
+      {
+        "age": 3,
+        "name": "The Brass Cathedral",
+        "flow": {
+          "iron": 1,
+          "mana": 2
+        },
+        "scale": "workshop",
+        "duration": 132,
+        "cost": {
+          "wood": 36,
+          "stone": 54,
+          "gold": 30,
+          "iron": 15
+        }
+      },
+      {
+        "age": 3,
+        "name": "The Iron Meridian",
+        "flow": {
+          "wood": 2,
+          "iron": 1
+        },
+        "scale": "mine",
+        "duration": 132,
+        "cost": {
+          "wood": 36,
+          "stone": 54,
+          "gold": 30,
+          "iron": 20
+        }
+      },
+      {
+        "age": 3,
+        "name": "The Observatory of Tides",
+        "flow": {
+          "knowledge": 18,
+          "mana": 10
+        },
+        "scale": "skytide",
+        "duration": 132,
+        "cost": {
+          "wood": 36,
+          "stone": 54,
+          "gold": 30,
+          "knowledge": 20
+        }
+      },
+      {
+        "age": 3,
+        "name": "The House of Nations",
+        "flow": {
+          "culture": 1,
+          "gold": 2
+        },
+        "scale": "council",
+        "duration": 132,
+        "cost": {
+          "wood": 36,
+          "stone": 54,
+          "gold": 30,
+          "culture": 18
+        }
+      },
+      {
+        "age": 3,
+        "name": "The Grand Academy",
+        "flow": {
+          "knowledge": 3,
+          "iron": 1
+        },
+        "scale": "fort",
+        "duration": 132,
+        "cost": {
+          "wood": 36,
+          "stone": 54,
+          "gold": 30,
+          "iron": 18
+        }
+      },
+      {
+        "age": 4,
+        "name": "The Endless Market",
+        "flow": {
+          "gold": 4,
+          "food": 2
+        },
+        "scale": "market",
+        "duration": 162,
+        "cost": {
+          "wood": 48,
+          "stone": 72,
+          "gold": 40,
+          "culture": 30
+        }
+      },
+      {
+        "age": 4,
+        "name": "The Garden of Renewal",
+        "flow": {
+          "water": 3,
+          "wood": 3,
+          "food": 2
+        },
+        "scale": "farm",
+        "duration": 162,
+        "cost": {
+          "wood": 48,
+          "stone": 72,
+          "gold": 40,
+          "water": 50
+        }
+      },
+      {
+        "age": 4,
+        "name": "The Silver Grid",
+        "flow": {
+          "iron": 2,
+          "wood": 2
+        },
+        "scale": "workshop",
+        "duration": 162,
+        "cost": {
+          "wood": 48,
+          "stone": 72,
+          "gold": 40,
+          "iron": 40
+        }
+      },
+      {
+        "age": 4,
+        "name": "The Palace of Memory",
+        "flow": {
+          "culture": 2,
+          "knowledge": 3
+        },
+        "scale": "works",
+        "duration": 162,
+        "cost": {
+          "wood": 48,
+          "stone": 72,
+          "gold": 40,
+          "culture": 40
+        }
+      },
+      {
+        "age": 5,
+        "name": "The Celestial Harbor",
+        "flow": {
+          "stone": 24,
+          "iron": 12,
+          "gold": 18
+        },
+        "scale": "skytide",
+        "duration": 192,
+        "cost": {
+          "wood": 60,
+          "stone": 90,
+          "gold": 50,
+          "iron": 60
+        }
+      },
+      {
+        "age": 5,
+        "name": "The Thinking Engine",
+        "flow": {
+          "knowledge": 10
+        },
+        "scale": "school",
+        "duration": 192,
+        "cost": {
+          "wood": 60,
+          "stone": 90,
+          "gold": 50,
+          "iron": 60,
+          "knowledge": 100
+        }
+      },
+      {
+        "age": 5,
+        "name": "The Mirror of Eternity",
+        "flow": {
+          "mana": 10,
+          "knowledge": 5
+        },
+        "scale": "age",
+        "duration": 192,
+        "cost": {
+          "wood": 60,
+          "stone": 90,
+          "gold": 50,
+          "mana": 100
+        }
+      },
+      {
+        "age": 5,
+        "name": "The Cathedral of Stars",
+        "flow": {
+          "devotion": 6,
+          "mana": 12
+        },
+        "scale": "shrine",
+        "duration": 192,
+        "cost": {
+          "wood": 60,
+          "stone": 90,
+          "gold": 50,
+          "devotion": 100
+        }
+      },
+      {
+        "age": 5,
+        "name": "The Worldroot",
+        "flow": {
+          "food": 8,
+          "wood": 8,
+          "water": 8
+        },
+        "scale": "city",
+        "duration": 192,
+        "cost": {
+          "wood": 140,
+          "stone": 90,
+          "gold": 50
+        }
+      },
+      {
+        "age": 5,
+        "name": "The Unbroken Road",
+        "flow": {
+          "gold": 5,
+          "food": 5,
+          "iron": 3
+        },
+        "scale": "seat",
+        "duration": 192,
+        "cost": {
+          "wood": 60,
+          "stone": 90,
+          "gold": 50,
+          "iron": 60
+        }
+      },
+      {
+        "age": 6,
+        "name": "The Crown of Matter",
+        "flow": {
+          "stone": 10,
+          "wood": 10,
+          "iron": 6
+        },
+        "scale": "workshop",
+        "duration": 222,
+        "cost": {
+          "wood": 72,
+          "stone": 108,
+          "gold": 60,
+          "iron": 100
+        }
+      },
+      {
+        "age": 6,
+        "name": "The Eternal Parliament",
+        "flow": {
+          "culture": 10,
+          "gold": 10
+        },
+        "scale": "council",
+        "duration": 222,
+        "cost": {
+          "wood": 72,
+          "stone": 108,
+          "gold": 60,
+          "culture": 100
+        }
+      },
+      {
+        "age": 6,
+        "name": "The Throne Above Time",
+        "flow": {
+          "knowledge": 120,
+          "mana": 120
+        },
+        "scale": "skytide",
+        "duration": 222,
+        "cost": {
+          "wood": 72,
+          "stone": 108,
+          "gold": 60,
+          "mana": 120
+        }
+      },
+      {
+        "age": 6,
+        "name": "The Bridge of Worlds",
+        "flow": {
+          "iron": 25,
+          "gold": 25,
+          "knowledge": 25
+        },
+        "scale": "realm",
+        "duration": 222,
+        "cost": {
+          "wood": 72,
+          "stone": 108,
+          "gold": 60,
+          "knowledge": 170
+        }
+      },
+      {
+        "age": 6,
+        "name": "The Heart of Aevora",
+        "flow": {
+          "iron": 8,
+          "mana": 12,
+          "knowledge": 6
+        },
+        "scale": "city",
+        "duration": 222,
+        "cost": {
+          "wood": 72,
+          "stone": 108,
+          "gold": 60,
+          "mana": 100,
+          "iron": 100
+        }
+      },
+      {
+        "age": 6,
+        "name": "The Atlas of All Things",
+        "flow": {
+          "knowledge": 16,
+          "culture": 10
+        },
+        "scale": "works",
+        "duration": 222,
+        "cost": {
+          "wood": 72,
+          "stone": 108,
+          "gold": 60,
+          "culture": 140
+        }
+      },
+      {
+        "age": 6,
+        "name": "The Last Horizon",
+        "flow": {
+          "gold": 10,
+          "knowledge": 14
+        },
+        "scale": "age",
+        "duration": 222,
+        "cost": {
+          "wood": 72,
+          "stone": 108,
+          "gold": 220,
+          "knowledge": 100
+        }
+      }
+    ],
+    "people": [
+      {
+        "id": 0,
+        "name": "Mira Fen",
+        "role": "Architect",
+        "condition": "At least one Homes site",
+        "requiredSeconds": 180,
+        "commission": "Open a new quarry. Gain 80 stone and 40 wood.",
+        "cost": {
+          "gold": 20
+        }
+      },
+      {
+        "id": 1,
+        "name": "Beren Kol",
+        "role": "Engineer",
+        "condition": "An active workshop site",
+        "requiredSeconds": 300,
+        "commission": "Deliver 30 planks and 30 iron ingots to factory stock.",
+        "cost": {
+          "gold": 30
+        }
+      },
+      {
+        "id": 2,
+        "name": "Zia Kes",
+        "role": "Scholar",
+        "condition": "At least one library",
+        "requiredSeconds": 240,
+        "commission": "Publish the Atlas of Measures. Gain 60 knowledge per age.",
+        "cost": {
+          "gold": 25
+        }
+      },
+      {
+        "id": 3,
+        "name": "Nael of Oris",
+        "role": "Artist",
+        "condition": "An active gallery",
+        "requiredSeconds": 180,
+        "commission": "Host the First Light exhibition. Gain 80 culture.",
+        "cost": {
+          "gold": 20
+        }
+      },
+      {
+        "id": 4,
+        "name": "Ora Bell",
+        "role": "Composer",
+        "condition": "Two or more cities",
+        "requiredSeconds": 300,
+        "commission": "Hold a concert tour. Gain 20 gold and 15 culture per city.",
+        "cost": {
+          "gold": 30
+        }
+      },
+      {
+        "id": 5,
+        "name": "Tomar Grey",
+        "role": "Writer",
+        "condition": "One finished masterpiece",
+        "requiredSeconds": 240,
+        "commission": "Illustrate a new anthology. Each masterpiece grants 55 culture and 25 knowledge.",
+        "cost": {
+          "gold": 25
+        }
+      },
+      {
+        "id": 6,
+        "name": "Selda Wren",
+        "role": "Merchant",
+        "condition": "An active market",
+        "requiredSeconds": 240,
+        "commission": "Charter the amber fleet. Gain 140 gold.",
+        "cost": {
+          "gold": 25
+        }
+      },
+      {
+        "id": 7,
+        "name": "Ines of Lanterns",
+        "role": "Diplomat",
+        "condition": "One independent council endorsement",
+        "requiredSeconds": 240,
+        "commission": "Hold a summit. Gain 15 favor with each foreign city.",
+        "cost": {
+          "gold": 25
+        }
+      },
+      {
+        "id": 8,
+        "name": "Oran Kest",
+        "role": "General",
+        "condition": "At least one trained army",
+        "requiredSeconds": 360,
+        "commission": "Teach an officer class. Each trained army gains 100 experience.",
+        "cost": {
+          "gold": 35
+        }
+      },
+      {
+        "id": 9,
+        "name": "Istara Gale",
+        "role": "Admiral",
+        "condition": "Hold one strategic seat",
+        "requiredSeconds": 300,
+        "commission": "Launch a relief fleet. Gain 40 food and 25 gold per supplied seat.",
+        "cost": {
+          "gold": 30
+        }
+      },
+      {
+        "id": 10,
+        "name": "Mayra Dawn",
+        "role": "Prophet",
+        "condition": "An active faith",
+        "requiredSeconds": 360,
+        "commission": "Hold a conclave. Gain 50 devotion and 20 favor with each patron.",
+        "cost": {
+          "gold": 35
+        }
+      },
+      {
+        "id": 11,
+        "name": "Ysolde Vale",
+        "role": "Archmage",
+        "condition": "Three congregations",
+        "requiredSeconds": 360,
+        "commission": "Settle the ley lines. Gain 120 mana and clear current instability.",
+        "cost": {
+          "gold": 35
+        }
+      },
+      {
+        "id": 12,
+        "name": "Kiru Joss",
+        "role": "Explorer",
+        "condition": "Five surveyed regions",
+        "requiredSeconds": 120,
+        "commission": "Send a free expedition to the three nearest unexplored ruins.",
+        "cost": {
+          "gold": 15
+        }
+      },
+      {
+        "id": 13,
+        "name": "Tarin Sel",
+        "role": "Physician",
+        "condition": "Twenty residents across your cities",
+        "requiredSeconds": 300,
+        "commission": "Stock emergency kitchens. Gain 50 food and 50 water per city.",
+        "cost": {
+          "gold": 30
+        }
+      },
+      {
+        "id": 14,
+        "name": "Orli Dun",
+        "role": "Ecologist",
+        "condition": "Two farm levels and a well",
+        "requiredSeconds": 240,
+        "commission": "Restore the watershed. Each farm level grants 40 wood and 25 water.",
+        "cost": {
+          "gold": 25
+        }
+      },
+      {
+        "id": 15,
+        "name": "Taya Mir",
+        "role": "Statesperson",
+        "condition": "A government beyond tribal council",
+        "requiredSeconds": 300,
+        "commission": "Bring council reforms forward. End the reform wait and gain 35 culture.",
+        "cost": {
+          "gold": 30
+        }
+      }
+    ]
+  }
+}

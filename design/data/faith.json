@@ -1,0 +1,2508 @@
+{
+  "version": 1,
+  "family": "faith",
+  "source": [
+    "src/magicLore.ts",
+    "src/magic.ts",
+    "src/magicFaith.ts"
+  ],
+  "data": {
+    "effects": {
+      "growth": "Civic output",
+      "industry": "Factory speed",
+      "army": "Unit power",
+      "diplomacy": "Goodwill gains",
+      "mana": "Mana flow",
+      "devotion": "Devotion",
+      "mission": "Pilgrim speed",
+      "calm": "Recovery",
+      "ritual": "Rite speed",
+      "might": "Spell strength",
+      "duration": "Spell duration",
+      "grace": "Favor from gifts",
+      "essence": "Essence flow"
+    },
+    "gods": [
+      {
+        "id": 0,
+        "name": "Elyra",
+        "domain": "Life",
+        "effect": "growth",
+        "offering": "food",
+        "lesser": "First Breath",
+        "greater": "Return of Spring"
+      },
+      {
+        "id": 1,
+        "name": "Varkhon",
+        "domain": "Flame",
+        "effect": "industry",
+        "offering": "wood",
+        "lesser": "Hearthsong",
+        "greater": "The Living Forge"
+      },
+      {
+        "id": 2,
+        "name": "Neris",
+        "domain": "Tide",
+        "effect": "mana",
+        "offering": "water",
+        "lesser": "Silver Estuary",
+        "greater": "Ocean of Stars"
+      },
+      {
+        "id": 3,
+        "name": "Orun",
+        "domain": "Stone",
+        "effect": "calm",
+        "offering": "stone",
+        "lesser": "Quiet Earth",
+        "greater": "Sleeping Mountain"
+      },
+      {
+        "id": 4,
+        "name": "Vaelis",
+        "domain": "Storm",
+        "effect": "army",
+        "offering": "iron",
+        "lesser": "Thunder March",
+        "greater": "Hosts of Heaven"
+      },
+      {
+        "id": 5,
+        "name": "Sylvara",
+        "domain": "Nature",
+        "effect": "essence",
+        "offering": "food",
+        "lesser": "Root Communion",
+        "greater": "Forest of Mirrors"
+      },
+      {
+        "id": 6,
+        "name": "Aurel",
+        "domain": "Light",
+        "effect": "devotion",
+        "offering": "gold",
+        "lesser": "Open Lanterns",
+        "greater": "Dawn Without End"
+      },
+      {
+        "id": 7,
+        "name": "Nymera",
+        "domain": "Shadow",
+        "effect": "mission",
+        "offering": "wood",
+        "lesser": "Silent Path",
+        "greater": "Night Caravan"
+      },
+      {
+        "id": 8,
+        "name": "Ilyon",
+        "domain": "Mind",
+        "effect": "ritual",
+        "offering": "water",
+        "lesser": "Gathered Thoughts",
+        "greater": "The Many Minds"
+      },
+      {
+        "id": 9,
+        "name": "Chronael",
+        "domain": "Time",
+        "effect": "duration",
+        "offering": "stone",
+        "lesser": "Long Dusk",
+        "greater": "Unbroken Hour"
+      },
+      {
+        "id": 10,
+        "name": "Morven",
+        "domain": "Death",
+        "effect": "diplomacy",
+        "offering": "gold",
+        "lesser": "Feast of Ancestors",
+        "greater": "Council of Ghosts"
+      },
+      {
+        "id": 11,
+        "name": "Azhar",
+        "domain": "Void",
+        "effect": "might",
+        "offering": "iron",
+        "lesser": "Hollow Moon",
+        "greater": "Stars Unbound"
+      }
+    ],
+    "doctrines": [
+      {
+        "id": 0,
+        "name": "Open tables",
+        "domain": "Community",
+        "effect": "growth",
+        "bonus": 0.09
+      },
+      {
+        "id": 1,
+        "name": "Festival days",
+        "domain": "Community",
+        "effect": "devotion",
+        "bonus": 0.22
+      },
+      {
+        "id": 2,
+        "name": "Shared grieving",
+        "domain": "Community",
+        "effect": "calm",
+        "bonus": 0.4
+      },
+      {
+        "id": 3,
+        "name": "Traveling hosts",
+        "domain": "Community",
+        "effect": "mission",
+        "bonus": 0.2
+      },
+      {
+        "id": 4,
+        "name": "Oral histories",
+        "domain": "Knowledge",
+        "effect": "devotion",
+        "bonus": 0.18
+      },
+      {
+        "id": 5,
+        "name": "Scriptoriums",
+        "domain": "Knowledge",
+        "effect": "ritual",
+        "bonus": 0.3
+      },
+      {
+        "id": 6,
+        "name": "Astrology",
+        "domain": "Knowledge",
+        "effect": "duration",
+        "bonus": 0.18
+      },
+      {
+        "id": 7,
+        "name": "Sacred debate",
+        "domain": "Knowledge",
+        "effect": "diplomacy",
+        "bonus": 0.22
+      },
+      {
+        "id": 8,
+        "name": "Common purse",
+        "domain": "Wealth",
+        "effect": "growth",
+        "bonus": 0.08
+      },
+      {
+        "id": 9,
+        "name": "Temple tithes",
+        "domain": "Wealth",
+        "effect": "grace",
+        "bonus": 0.4
+      },
+      {
+        "id": 10,
+        "name": "Caravan law",
+        "domain": "Wealth",
+        "effect": "mission",
+        "bonus": 0.24
+      },
+      {
+        "id": 11,
+        "name": "Treasury of souls",
+        "domain": "Wealth",
+        "effect": "essence",
+        "bonus": 0.24
+      },
+      {
+        "id": 12,
+        "name": "Divine spark",
+        "domain": "Creation",
+        "effect": "mana",
+        "bonus": 0.18
+      },
+      {
+        "id": 13,
+        "name": "Living clay",
+        "domain": "Creation",
+        "effect": "industry",
+        "bonus": 0.12
+      },
+      {
+        "id": 14,
+        "name": "Sacred gardens",
+        "domain": "Creation",
+        "effect": "growth",
+        "bonus": 0.1
+      },
+      {
+        "id": 15,
+        "name": "The first word",
+        "domain": "Creation",
+        "effect": "might",
+        "bonus": 0.12
+      },
+      {
+        "id": 16,
+        "name": "River burials",
+        "domain": "Death",
+        "effect": "mana",
+        "bonus": 0.14
+      },
+      {
+        "id": 17,
+        "name": "Ancestor gifts",
+        "domain": "Death",
+        "effect": "grace",
+        "bonus": 0.32
+      },
+      {
+        "id": 18,
+        "name": "Quiet tombs",
+        "domain": "Death",
+        "effect": "calm",
+        "bonus": 0.5
+      },
+      {
+        "id": 19,
+        "name": "Vow of return",
+        "domain": "Death",
+        "effect": "duration",
+        "bonus": 0.2
+      },
+      {
+        "id": 20,
+        "name": "Interfaith councils",
+        "domain": "Foreign faiths",
+        "effect": "diplomacy",
+        "bonus": 0.32
+      },
+      {
+        "id": 21,
+        "name": "Wayfarer rites",
+        "domain": "Foreign faiths",
+        "effect": "mission",
+        "bonus": 0.28
+      },
+      {
+        "id": 22,
+        "name": "Borrowed prayers",
+        "domain": "Foreign faiths",
+        "effect": "ritual",
+        "bonus": 0.35
+      },
+      {
+        "id": 23,
+        "name": "Many paths",
+        "domain": "Foreign faiths",
+        "effect": "calm",
+        "bonus": 0.3
+      },
+      {
+        "id": 24,
+        "name": "Temple courts",
+        "domain": "Government",
+        "effect": "devotion",
+        "bonus": 0.2
+      },
+      {
+        "id": 25,
+        "name": "Royal mandate",
+        "domain": "Government",
+        "effect": "army",
+        "bonus": 0.1
+      },
+      {
+        "id": 26,
+        "name": "Sacred republic",
+        "domain": "Government",
+        "effect": "diplomacy",
+        "bonus": 0.24
+      },
+      {
+        "id": 27,
+        "name": "Village councils",
+        "domain": "Government",
+        "effect": "growth",
+        "bonus": 0.07
+      },
+      {
+        "id": 28,
+        "name": "Blessed tools",
+        "domain": "Industry",
+        "effect": "industry",
+        "bonus": 0.15
+      },
+      {
+        "id": 29,
+        "name": "Ley mills",
+        "domain": "Industry",
+        "effect": "essence",
+        "bonus": 0.28
+      },
+      {
+        "id": 30,
+        "name": "Choral labor",
+        "domain": "Industry",
+        "effect": "ritual",
+        "bonus": 0.26
+      },
+      {
+        "id": 31,
+        "name": "Sacred engines",
+        "domain": "Industry",
+        "effect": "mana",
+        "bonus": 0.15
+      },
+      {
+        "id": 32,
+        "name": "Truce keepers",
+        "domain": "Conflict",
+        "effect": "diplomacy",
+        "bonus": 0.28
+      },
+      {
+        "id": 33,
+        "name": "Storm vows",
+        "domain": "Conflict",
+        "effect": "army",
+        "bonus": 0.14
+      },
+      {
+        "id": 34,
+        "name": "Wandering orders",
+        "domain": "Conflict",
+        "effect": "mission",
+        "bonus": 0.25
+      },
+      {
+        "id": 35,
+        "name": "Oath circles",
+        "domain": "Conflict",
+        "effect": "might",
+        "bonus": 0.14
+      },
+      {
+        "id": 36,
+        "name": "Eternal names",
+        "domain": "Ascension",
+        "effect": "duration",
+        "bonus": 0.24
+      },
+      {
+        "id": 37,
+        "name": "Beyond the veil",
+        "domain": "Ascension",
+        "effect": "essence",
+        "bonus": 0.3
+      },
+      {
+        "id": 38,
+        "name": "Pure will",
+        "domain": "Ascension",
+        "effect": "might",
+        "bonus": 0.15
+      },
+      {
+        "id": 39,
+        "name": "Celestial ladder",
+        "domain": "Ascension",
+        "effect": "mana",
+        "bonus": 0.2
+      }
+    ],
+    "magicalStudies": [
+      {
+        "technology": "Spirit Communion",
+        "effect": "devotion",
+        "bonus": 0.12
+      },
+      {
+        "technology": "Sacred Rituals",
+        "effect": "ritual",
+        "bonus": 0.15
+      },
+      {
+        "technology": "Basic Channeling",
+        "effect": "mana",
+        "bonus": 0.1
+      },
+      {
+        "technology": "Natural Essence",
+        "effect": "essence",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Divine Patronage",
+        "effect": "grace",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Spiritual Symbols",
+        "effect": "might",
+        "bonus": 0.08
+      },
+      {
+        "technology": "Organized Worship",
+        "effect": "devotion",
+        "bonus": 0.12
+      },
+      {
+        "technology": "Priesthood",
+        "effect": "mission",
+        "bonus": 0.1
+      },
+      {
+        "technology": "Divine Covenants",
+        "effect": "grace",
+        "bonus": 0.25
+      },
+      {
+        "technology": "Alchemy",
+        "effect": "essence",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Sacred Architecture",
+        "effect": "mana",
+        "bonus": 0.15
+      },
+      {
+        "technology": "Pilgrimage",
+        "effect": "mission",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Ley Engineering",
+        "effect": "mana",
+        "bonus": 0.15
+      },
+      {
+        "technology": "Runic Writing",
+        "effect": "ritual",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Spell Composition",
+        "effect": "might",
+        "bonus": 0.1
+      },
+      {
+        "technology": "Enchantment",
+        "effect": "duration",
+        "bonus": 0.15
+      },
+      {
+        "technology": "Summoning",
+        "effect": "essence",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Ritual Geometry",
+        "effect": "ritual",
+        "bonus": 0.25
+      },
+      {
+        "technology": "Advanced Pantheons",
+        "effect": "grace",
+        "bonus": 0.25
+      },
+      {
+        "technology": "Magical Automation",
+        "effect": "duration",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Astral Projection",
+        "effect": "mission",
+        "bonus": 0.25
+      },
+      {
+        "technology": "Divine Manifestation",
+        "effect": "devotion",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Essence Synthesis",
+        "effect": "essence",
+        "bonus": 0.3
+      },
+      {
+        "technology": "Arcane Networks",
+        "effect": "mana",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Temporal Studies",
+        "effect": "duration",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Spatial Folding",
+        "effect": "mission",
+        "bonus": 0.3
+      },
+      {
+        "technology": "Living Magic",
+        "effect": "mana",
+        "bonus": 0.2
+      },
+      {
+        "technology": "Divine Engineering",
+        "effect": "ritual",
+        "bonus": 0.35
+      },
+      {
+        "technology": "Cosmic Revelation",
+        "effect": "might",
+        "bonus": 0.12
+      },
+      {
+        "technology": "Reality Stabilization",
+        "effect": "calm",
+        "bonus": 0.6
+      },
+      {
+        "technology": "World Rituals",
+        "effect": "ritual",
+        "bonus": 0.35
+      },
+      {
+        "technology": "Cosmic Laws",
+        "effect": "calm",
+        "bonus": 0.5
+      },
+      {
+        "technology": "Godhood",
+        "effect": "grace",
+        "bonus": 0.4
+      },
+      {
+        "technology": "Dimensional Travel",
+        "effect": "mission",
+        "bonus": 0.3
+      },
+      {
+        "technology": "Eternal Enchantment",
+        "effect": "duration",
+        "bonus": 0.25
+      },
+      {
+        "technology": "Magical Ascension",
+        "effect": "might",
+        "bonus": 0.18
+      }
+    ],
+    "rituals": [
+      {
+        "id": 0,
+        "name": "First Breath",
+        "age": 1,
+        "god": 0,
+        "grid": [
+          1,
+          0,
+          0,
+          0,
+          4,
+          2,
+          3,
+          0,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "growth": 0.25,
+          "essence": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 1,
+        "name": "Hearthsong",
+        "age": 1,
+        "god": 1,
+        "grid": [
+          0,
+          2,
+          0,
+          1,
+          4,
+          0,
+          0,
+          0,
+          3
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "industry": 0.25,
+          "devotion": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 2,
+        "name": "Silver Estuary",
+        "age": 1,
+        "god": 2,
+        "grid": [
+          2,
+          0,
+          3,
+          0,
+          4,
+          0,
+          0,
+          1,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "mana": 0.25,
+          "mission": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 3,
+        "name": "Quiet Earth",
+        "age": 1,
+        "god": 3,
+        "grid": [
+          0,
+          3,
+          0,
+          0,
+          4,
+          1,
+          2,
+          0,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "calm": 0.25,
+          "ritual": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 4,
+        "name": "Thunder March",
+        "age": 1,
+        "god": 4,
+        "grid": [
+          0,
+          0,
+          1,
+          3,
+          4,
+          0,
+          0,
+          0,
+          2
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "army": 0.25,
+          "duration": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 5,
+        "name": "Root Communion",
+        "age": 1,
+        "god": 5,
+        "grid": [
+          1,
+          0,
+          0,
+          0,
+          4,
+          2,
+          0,
+          3,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "essence": 0.25,
+          "diplomacy": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 6,
+        "name": "Open Lanterns",
+        "age": 1,
+        "god": 6,
+        "grid": [
+          0,
+          2,
+          0,
+          0,
+          4,
+          0,
+          1,
+          0,
+          3
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "devotion": 0.25,
+          "might": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 7,
+        "name": "Silent Path",
+        "age": 1,
+        "god": 7,
+        "grid": [
+          0,
+          0,
+          3,
+          2,
+          4,
+          0,
+          0,
+          1,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "mission": 0.25,
+          "growth": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 8,
+        "name": "Gathered Thoughts",
+        "age": 1,
+        "god": 8,
+        "grid": [
+          3,
+          0,
+          0,
+          0,
+          4,
+          1,
+          2,
+          0,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "ritual": 0.25,
+          "industry": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 9,
+        "name": "Long Dusk",
+        "age": 1,
+        "god": 9,
+        "grid": [
+          0,
+          1,
+          0,
+          3,
+          4,
+          0,
+          0,
+          0,
+          2
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "duration": 0.25,
+          "mana": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 10,
+        "name": "Feast of Ancestors",
+        "age": 1,
+        "god": 10,
+        "grid": [
+          1,
+          0,
+          2,
+          0,
+          4,
+          0,
+          0,
+          3,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "diplomacy": 0.25,
+          "calm": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 11,
+        "name": "Hollow Moon",
+        "age": 1,
+        "god": 11,
+        "grid": [
+          0,
+          2,
+          0,
+          0,
+          4,
+          3,
+          1,
+          0,
+          0
+        ],
+        "offering": {
+          "mana": 12,
+          "devotion": 6
+        },
+        "essence": 3,
+        "baseEffects": {
+          "might": 0.25,
+          "army": 0.15
+        },
+        "durationSeconds": 240,
+        "strain": 7,
+        "preparationSeconds": 60
+      },
+      {
+        "id": 12,
+        "name": "Return of Spring",
+        "age": 4,
+        "god": 0,
+        "grid": [
+          1,
+          1,
+          0,
+          3,
+          4,
+          2,
+          3,
+          0,
+          2
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "growth": 0.5,
+          "mission": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 13,
+        "name": "The Living Forge",
+        "age": 4,
+        "god": 1,
+        "grid": [
+          1,
+          2,
+          2,
+          1,
+          4,
+          0,
+          0,
+          3,
+          3
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "industry": 0.5,
+          "ritual": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 14,
+        "name": "Ocean of Stars",
+        "age": 4,
+        "god": 2,
+        "grid": [
+          2,
+          2,
+          3,
+          0,
+          4,
+          3,
+          1,
+          1,
+          0
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "mana": 0.5,
+          "duration": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 15,
+        "name": "Sleeping Mountain",
+        "age": 4,
+        "god": 3,
+        "grid": [
+          0,
+          3,
+          3,
+          2,
+          4,
+          1,
+          2,
+          0,
+          1
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "calm": 0.5,
+          "diplomacy": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 16,
+        "name": "Hosts of Heaven",
+        "age": 4,
+        "god": 4,
+        "grid": [
+          3,
+          0,
+          1,
+          3,
+          4,
+          1,
+          0,
+          2,
+          2
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "army": 0.5,
+          "might": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 17,
+        "name": "Forest of Mirrors",
+        "age": 4,
+        "god": 5,
+        "grid": [
+          1,
+          1,
+          0,
+          0,
+          4,
+          2,
+          3,
+          3,
+          2
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "essence": 0.5,
+          "growth": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 18,
+        "name": "Dawn Without End",
+        "age": 4,
+        "god": 6,
+        "grid": [
+          0,
+          2,
+          2,
+          1,
+          4,
+          0,
+          1,
+          3,
+          3
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "devotion": 0.5,
+          "industry": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 19,
+        "name": "Night Caravan",
+        "age": 4,
+        "god": 7,
+        "grid": [
+          2,
+          0,
+          3,
+          2,
+          4,
+          3,
+          1,
+          1,
+          0
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "mission": 0.5,
+          "mana": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 20,
+        "name": "The Many Minds",
+        "age": 4,
+        "god": 8,
+        "grid": [
+          3,
+          3,
+          0,
+          2,
+          4,
+          1,
+          2,
+          0,
+          1
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "ritual": 0.5,
+          "calm": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 21,
+        "name": "Unbroken Hour",
+        "age": 4,
+        "god": 9,
+        "grid": [
+          3,
+          1,
+          1,
+          3,
+          4,
+          0,
+          0,
+          2,
+          2
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "duration": 0.5,
+          "army": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 22,
+        "name": "Council of Ghosts",
+        "age": 4,
+        "god": 10,
+        "grid": [
+          1,
+          1,
+          2,
+          0,
+          4,
+          2,
+          3,
+          3,
+          0
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "diplomacy": 0.5,
+          "essence": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      },
+      {
+        "id": 23,
+        "name": "Stars Unbound",
+        "age": 4,
+        "god": 11,
+        "grid": [
+          0,
+          2,
+          2,
+          1,
+          4,
+          3,
+          1,
+          0,
+          3
+        ],
+        "offering": {
+          "mana": 24,
+          "devotion": 12
+        },
+        "essence": 6,
+        "baseEffects": {
+          "might": 0.5,
+          "devotion": 0.3
+        },
+        "durationSeconds": 480,
+        "strain": 14,
+        "preparationSeconds": 120
+      }
+    ],
+    "quests": [
+      {
+        "god": 0,
+        "name": "Loaves for the Hungry",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Elyra",
+        "goal": 1,
+        "cost": {
+          "food": 15
+        },
+        "reward": {
+          "food": 6
+        }
+      },
+      {
+        "god": 0,
+        "name": "The Healing Song",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete First Breath",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "food": 12
+        }
+      },
+      {
+        "god": 0,
+        "name": "Shelter a Thousand",
+        "stage": 2,
+        "age": 2,
+        "task": "Total population",
+        "goal": 18,
+        "cost": {},
+        "reward": {
+          "food": 24
+        }
+      },
+      {
+        "god": 0,
+        "name": "Banquet of Kin",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Life",
+        "goal": 1,
+        "cost": {
+          "food": 60
+        },
+        "reward": {
+          "food": 36
+        }
+      },
+      {
+        "god": 0,
+        "name": "A Valley Reborn",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Return of Spring",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "food": 60
+        }
+      },
+      {
+        "god": 1,
+        "name": "Tinder for the Night",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Varkhon",
+        "goal": 1,
+        "cost": {
+          "wood": 15
+        },
+        "reward": {
+          "iron": 6
+        }
+      },
+      {
+        "god": 1,
+        "name": "Embers Returned",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Hearthsong",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "iron": 12
+        }
+      },
+      {
+        "god": 1,
+        "name": "Light the Hearths",
+        "stage": 2,
+        "age": 2,
+        "task": "Casts",
+        "goal": 8,
+        "cost": {},
+        "reward": {
+          "iron": 24
+        }
+      },
+      {
+        "god": 1,
+        "name": "An Offering in Iron",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Flame",
+        "goal": 1,
+        "cost": {
+          "iron": 30
+        },
+        "reward": {
+          "iron": 36
+        }
+      },
+      {
+        "god": 1,
+        "name": "Furnace of Suns",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete The Living Forge",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "iron": 60
+        }
+      },
+      {
+        "god": 2,
+        "name": "Cups for the Thirsty",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Neris",
+        "goal": 1,
+        "cost": {
+          "water": 15
+        },
+        "reward": {
+          "water": 6
+        }
+      },
+      {
+        "god": 2,
+        "name": "The River Remembers",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Silver Estuary",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "water": 12
+        }
+      },
+      {
+        "god": 2,
+        "name": "A Lake in Waiting",
+        "stage": 2,
+        "age": 2,
+        "task": "Stored shrine mana",
+        "goal": 20,
+        "cost": {},
+        "reward": {
+          "water": 24
+        }
+      },
+      {
+        "god": 2,
+        "name": "Measure the Flood",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Tide",
+        "goal": 1,
+        "cost": {
+          "water": 60
+        },
+        "reward": {
+          "water": 36
+        }
+      },
+      {
+        "god": 2,
+        "name": "A Sea in the Sky",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Ocean of Stars",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "water": 60
+        }
+      },
+      {
+        "god": 3,
+        "name": "The First Cairn",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Orun",
+        "goal": 1,
+        "cost": {
+          "stone": 15
+        },
+        "reward": {
+          "stone": 6
+        }
+      },
+      {
+        "god": 3,
+        "name": "The Patient Bell",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Quiet Earth",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "stone": 12
+        }
+      },
+      {
+        "god": 3,
+        "name": "Ring of Temples",
+        "stage": 2,
+        "age": 2,
+        "task": "Linked shrines",
+        "goal": 3,
+        "cost": {},
+        "reward": {
+          "stone": 24
+        }
+      },
+      {
+        "god": 3,
+        "name": "Foundations of Peace",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Stone",
+        "goal": 1,
+        "cost": {
+          "stone": 60
+        },
+        "reward": {
+          "stone": 36
+        }
+      },
+      {
+        "god": 3,
+        "name": "Raise the Worldspine",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Sleeping Mountain",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "stone": 60
+        }
+      },
+      {
+        "god": 4,
+        "name": "A Gift of Sparks",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Vaelis",
+        "goal": 1,
+        "cost": {
+          "iron": 6
+        },
+        "reward": {
+          "gold": 6
+        }
+      },
+      {
+        "god": 4,
+        "name": "Pledge of Thunder",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Thunder March",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "gold": 12
+        }
+      },
+      {
+        "god": 4,
+        "name": "Riders on the Wind",
+        "stage": 2,
+        "age": 2,
+        "task": "Active pilgrimages",
+        "goal": 2,
+        "cost": {},
+        "reward": {
+          "gold": 24
+        }
+      },
+      {
+        "god": 4,
+        "name": "The Storm Above",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Storm",
+        "goal": 1,
+        "cost": {
+          "knowledge": 60
+        },
+        "reward": {
+          "gold": 36
+        }
+      },
+      {
+        "god": 4,
+        "name": "Crown of Lightning",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Hosts of Heaven",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "gold": 60
+        }
+      },
+      {
+        "god": 5,
+        "name": "The Green Offering",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Sylvara",
+        "goal": 1,
+        "cost": {
+          "food": 15
+        },
+        "reward": {
+          "wood": 6
+        }
+      },
+      {
+        "god": 5,
+        "name": "Songs Beneath Roots",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Root Communion",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "wood": 12
+        }
+      },
+      {
+        "god": 5,
+        "name": "Gather the Dew",
+        "stage": 2,
+        "age": 2,
+        "task": "Essence",
+        "goal": 18,
+        "cost": {},
+        "reward": {
+          "wood": 24
+        }
+      },
+      {
+        "god": 5,
+        "name": "Grove of Memory",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Nature",
+        "goal": 1,
+        "cost": {
+          "wood": 60
+        },
+        "reward": {
+          "wood": 36
+        }
+      },
+      {
+        "god": 5,
+        "name": "The Second Canopy",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Forest of Mirrors",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "wood": 60
+        }
+      },
+      {
+        "god": 6,
+        "name": "Gild the Threshold",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Aurel",
+        "goal": 1,
+        "cost": {
+          "gold": 15
+        },
+        "reward": {
+          "devotion": 6
+        }
+      },
+      {
+        "god": 6,
+        "name": "A Light for Strangers",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Open Lanterns",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "devotion": 12
+        }
+      },
+      {
+        "god": 6,
+        "name": "Kindle Five Lamps",
+        "stage": 2,
+        "age": 2,
+        "task": "Congregations",
+        "goal": 5,
+        "cost": {},
+        "reward": {
+          "devotion": 24
+        }
+      },
+      {
+        "god": 6,
+        "name": "Gather the Faithful",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Light",
+        "goal": 1,
+        "cost": {
+          "devotion": 60
+        },
+        "reward": {
+          "devotion": 36
+        }
+      },
+      {
+        "god": 6,
+        "name": "Raise the Morning",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Dawn Without End",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "devotion": 60
+        }
+      },
+      {
+        "god": 7,
+        "name": "A Mask of Cedar",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Nymera",
+        "goal": 1,
+        "cost": {
+          "wood": 15
+        },
+        "reward": {
+          "mana": 6
+        }
+      },
+      {
+        "god": 7,
+        "name": "No Footprints",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Silent Path",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "mana": 12
+        }
+      },
+      {
+        "god": 7,
+        "name": "Road of Secrets",
+        "stage": 2,
+        "age": 2,
+        "task": "Foreign congregations",
+        "goal": 4,
+        "cost": {},
+        "reward": {
+          "mana": 24
+        }
+      },
+      {
+        "god": 7,
+        "name": "Hide a Star",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Shadow",
+        "goal": 1,
+        "cost": {
+          "mana": 60
+        },
+        "reward": {
+          "mana": 36
+        }
+      },
+      {
+        "god": 7,
+        "name": "A City in Shadow",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Night Caravan",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "mana": 60
+        }
+      },
+      {
+        "god": 8,
+        "name": "Water for Scribes",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Ilyon",
+        "goal": 1,
+        "cost": {
+          "water": 15
+        },
+        "reward": {
+          "knowledge": 6
+        }
+      },
+      {
+        "god": 8,
+        "name": "The First Question",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Gathered Thoughts",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "knowledge": 12
+        }
+      },
+      {
+        "god": 8,
+        "name": "The Third Thought",
+        "stage": 2,
+        "age": 2,
+        "task": "Magic discoveries",
+        "goal": 3,
+        "cost": {},
+        "reward": {
+          "knowledge": 24
+        }
+      },
+      {
+        "god": 8,
+        "name": "Library of Leaves",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Mind",
+        "goal": 1,
+        "cost": {
+          "culture": 60
+        },
+        "reward": {
+          "knowledge": 36
+        }
+      },
+      {
+        "god": 8,
+        "name": "All Minds as One",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete The Many Minds",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "knowledge": 60
+        }
+      },
+      {
+        "god": 9,
+        "name": "Place an Hourstone",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Chronael",
+        "goal": 1,
+        "cost": {
+          "stone": 15
+        },
+        "reward": {
+          "knowledge": 6
+        }
+      },
+      {
+        "god": 9,
+        "name": "Echoes at Dusk",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Long Dusk",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "knowledge": 12
+        }
+      },
+      {
+        "god": 9,
+        "name": "Borrowed Minutes",
+        "stage": 2,
+        "age": 2,
+        "task": "Active miracles",
+        "goal": 2,
+        "cost": {},
+        "reward": {
+          "knowledge": 24
+        }
+      },
+      {
+        "god": 9,
+        "name": "Keeper of Ages",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Time",
+        "goal": 1,
+        "cost": {
+          "knowledge": 60
+        },
+        "reward": {
+          "knowledge": 36
+        }
+      },
+      {
+        "god": 9,
+        "name": "Mend the Horizon",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Unbroken Hour",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "knowledge": 60
+        }
+      },
+      {
+        "god": 10,
+        "name": "Name the Lost",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Morven",
+        "goal": 1,
+        "cost": {
+          "gold": 15
+        },
+        "reward": {
+          "culture": 6
+        }
+      },
+      {
+        "god": 10,
+        "name": "The Table Set",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Feast of Ancestors",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "culture": 12
+        }
+      },
+      {
+        "god": 10,
+        "name": "Echoes of a People",
+        "stage": 2,
+        "age": 2,
+        "task": "Culture",
+        "goal": 75,
+        "cost": {},
+        "reward": {
+          "culture": 24
+        }
+      },
+      {
+        "god": 10,
+        "name": "The Names We Keep",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Death",
+        "goal": 1,
+        "cost": {
+          "culture": 60
+        },
+        "reward": {
+          "culture": 36
+        }
+      },
+      {
+        "god": 10,
+        "name": "Tonight They Walk",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Council of Ghosts",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "culture": 60
+        }
+      },
+      {
+        "god": 11,
+        "name": "Token of Iron",
+        "stage": 0,
+        "age": 1,
+        "task": "Carry an offering to Azhar",
+        "goal": 1,
+        "cost": {
+          "iron": 6
+        },
+        "reward": {
+          "mana": 6
+        }
+      },
+      {
+        "god": 11,
+        "name": "The Silent Circle",
+        "stage": 1,
+        "age": 1,
+        "task": "Complete Hollow Moon",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "mana": 12
+        }
+      },
+      {
+        "god": 11,
+        "name": "Ten Small Wonders",
+        "stage": 2,
+        "age": 2,
+        "task": "Completed rites",
+        "goal": 10,
+        "cost": {},
+        "reward": {
+          "mana": 24
+        }
+      },
+      {
+        "god": 11,
+        "name": "Tithe of Silence",
+        "stage": 3,
+        "age": 3,
+        "task": "Dedicate a treasury to Void",
+        "goal": 1,
+        "cost": {
+          "devotion": 60
+        },
+        "reward": {
+          "mana": 36
+        }
+      },
+      {
+        "god": 11,
+        "name": "At the Last Star",
+        "stage": 4,
+        "age": 4,
+        "task": "Complete Stars Unbound",
+        "goal": 1,
+        "cost": {},
+        "reward": {
+          "mana": 60
+        }
+      }
+    ],
+    "runes": [
+      "Empty",
+      "Earth",
+      "Wind",
+      "Star",
+      "Focus"
+    ],
+    "shrineModes": [
+      "Conduit",
+      "Distill",
+      "Reservoir",
+      "Hallow"
+    ],
+    "holidays": [
+      {
+        "id": 0,
+        "name": "First dawn",
+        "label": "+6 devotion",
+        "key": "devotion",
+        "amount": 6,
+        "offsetSeconds": 120
+      },
+      {
+        "id": 1,
+        "name": "Lantern vigil",
+        "label": "−12 tension",
+        "key": "tension",
+        "amount": 12,
+        "offsetSeconds": 300
+      },
+      {
+        "id": 2,
+        "name": "Starfall",
+        "label": "+8 mana",
+        "key": "mana",
+        "amount": 8,
+        "offsetSeconds": 420
+      }
+    ],
+    "dilemmas": [
+      {
+        "id": 0,
+        "name": "The borrowed bell",
+        "story": "A neighboring faith asks to share the bell tower.",
+        "choices": [
+          {
+            "label": "Build a second tower",
+            "cost": {
+              "stone": 12
+            },
+            "tension": -18,
+            "conviction": 12
+          },
+          {
+            "label": "Reserve it for worship",
+            "gain": {
+              "devotion": 24
+            },
+            "tension": 24,
+            "conviction": -6
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "name": "The bread line",
+        "story": "The granary council asks to feed pilgrims of all traditions.",
+        "choices": [
+          {
+            "label": "Open the granary",
+            "cost": {
+              "food": 12
+            },
+            "tension": -18,
+            "conviction": 12
+          },
+          {
+            "label": "Serve the initiated",
+            "gain": {
+              "gold": 24
+            },
+            "tension": 24,
+            "conviction": -6
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Script in exile",
+        "story": "Foreign teachers arrive with a rival translation.",
+        "choices": [
+          {
+            "label": "Sponsor their school",
+            "cost": {
+              "knowledge": 12
+            },
+            "tension": -18,
+            "conviction": 12
+          },
+          {
+            "label": "Canonize our texts",
+            "gain": {
+              "culture": 24
+            },
+            "tension": 24,
+            "conviction": -6
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Festival of sparks",
+        "story": "The guilds want an open holiday during the busiest week.",
+        "choices": [
+          {
+            "label": "Pay the guilds",
+            "cost": {
+              "gold": 12
+            },
+            "tension": -18,
+            "conviction": 12
+          },
+          {
+            "label": "Bless the workshops",
+            "gain": {
+              "iron": 24
+            },
+            "tension": 24,
+            "conviction": -6
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Water at the gate",
+        "story": "Travelers ask to bathe in the cloistered spring.",
+        "choices": [
+          {
+            "label": "Fill the public baths",
+            "cost": {
+              "water": 12
+            },
+            "tension": -18,
+            "conviction": 12
+          },
+          {
+            "label": "Guard the spring",
+            "gain": {
+              "mana": 24
+            },
+            "tension": 24,
+            "conviction": -6
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "A second altar",
+        "story": "A splinter group seeks its own place of worship.",
+        "choices": [
+          {
+            "label": "Raise a chapel",
+            "cost": {
+              "wood": 12
+            },
+            "tension": -18,
+            "conviction": 12
+          },
+          {
+            "label": "Unify the altars",
+            "gain": {
+              "devotion": 24
+            },
+            "tension": 24,
+            "conviction": -6
+          }
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "id": 0,
+        "name": "Blessing",
+        "effect": "growth",
+        "manaFactor": 1,
+        "intensityFactor": 1
+      },
+      {
+        "id": 1,
+        "name": "Curse",
+        "effect": "army",
+        "manaFactor": 1.15,
+        "intensityFactor": 1.2
+      },
+      {
+        "id": 2,
+        "name": "Aura",
+        "effect": "devotion",
+        "manaFactor": 1.05,
+        "intensityFactor": 1
+      },
+      {
+        "id": 3,
+        "name": "Transformation",
+        "effect": "industry",
+        "manaFactor": 1.2,
+        "intensityFactor": 1.25
+      },
+      {
+        "id": 4,
+        "name": "Summoning",
+        "effect": "essence",
+        "manaFactor": 1.3,
+        "intensityFactor": 1.45
+      },
+      {
+        "id": 5,
+        "name": "Ward",
+        "effect": "calm",
+        "manaFactor": 0.9,
+        "intensityFactor": 1
+      },
+      {
+        "id": 6,
+        "name": "Conjuration",
+        "effect": "mana",
+        "manaFactor": 1.05,
+        "intensityFactor": 1
+      },
+      {
+        "id": 7,
+        "name": "Revelation",
+        "effect": "ritual",
+        "manaFactor": 1.1,
+        "intensityFactor": 1.15
+      }
+    ],
+    "targets": [
+      {
+        "id": 0,
+        "name": "Households",
+        "effect": "growth",
+        "manaFactor": 1,
+        "intensityFactor": 1
+      },
+      {
+        "id": 1,
+        "name": "Workshops",
+        "effect": "industry",
+        "manaFactor": 1.2,
+        "intensityFactor": 1.2
+      },
+      {
+        "id": 2,
+        "name": "Formations",
+        "effect": "army",
+        "manaFactor": 1.2,
+        "intensityFactor": 1.2
+      },
+      {
+        "id": 3,
+        "name": "Emissaries",
+        "effect": "diplomacy",
+        "manaFactor": 1,
+        "intensityFactor": 1
+      },
+      {
+        "id": 4,
+        "name": "Pilgrims",
+        "effect": "mission",
+        "manaFactor": 0.9,
+        "intensityFactor": 0.9
+      },
+      {
+        "id": 5,
+        "name": "Shrines",
+        "effect": "mana",
+        "manaFactor": 1,
+        "intensityFactor": 1
+      },
+      {
+        "id": 6,
+        "name": "Clergy",
+        "effect": "devotion",
+        "manaFactor": 1,
+        "intensityFactor": 1
+      }
+    ],
+    "modifiers": [
+      {
+        "id": 0,
+        "name": "Plain",
+        "cost": 1,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": null
+      },
+      {
+        "id": 1,
+        "name": "Frugal",
+        "cost": 0.65,
+        "intensity": 0.8,
+        "duration": 1,
+        "strain": 1.35,
+        "effect": null
+      },
+      {
+        "id": 2,
+        "name": "Overcharged",
+        "cost": 1.3,
+        "intensity": 1.55,
+        "duration": 0.85,
+        "strain": 1.8,
+        "effect": null
+      },
+      {
+        "id": 3,
+        "name": "Quiet",
+        "cost": 1.15,
+        "intensity": 0.9,
+        "duration": 1,
+        "strain": 0.3,
+        "effect": null
+      },
+      {
+        "id": 4,
+        "name": "Lingering",
+        "cost": 1.2,
+        "intensity": 0.9,
+        "duration": 1.65,
+        "strain": 1,
+        "effect": null
+      },
+      {
+        "id": 5,
+        "name": "Fleeting",
+        "cost": 0.7,
+        "intensity": 1.3,
+        "duration": 0.5,
+        "strain": 0.85,
+        "effect": null
+      },
+      {
+        "id": 6,
+        "name": "Balanced",
+        "cost": 1.25,
+        "intensity": 1.1,
+        "duration": 1.1,
+        "strain": 0.75,
+        "effect": null
+      },
+      {
+        "id": 7,
+        "name": "Volatile",
+        "cost": 0.85,
+        "intensity": 1.45,
+        "duration": 1,
+        "strain": 3,
+        "effect": null
+      },
+      {
+        "id": 8,
+        "name": "Verdant",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "growth"
+      },
+      {
+        "id": 9,
+        "name": "Tempered",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "industry"
+      },
+      {
+        "id": 10,
+        "name": "Resolute",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "army"
+      },
+      {
+        "id": 11,
+        "name": "Gracious",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "diplomacy"
+      },
+      {
+        "id": 12,
+        "name": "Radiant",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "devotion"
+      },
+      {
+        "id": 13,
+        "name": "Fluid",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "mana"
+      },
+      {
+        "id": 14,
+        "name": "Guided",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "mission"
+      },
+      {
+        "id": 15,
+        "name": "Sublime",
+        "cost": 1.2,
+        "intensity": 1,
+        "duration": 1,
+        "strain": 1,
+        "effect": "essence"
+      }
+    ],
+    "durations": [
+      30,
+      60,
+      120,
+      300
+    ]
+  }
+}

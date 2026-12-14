@@ -1,0 +1,3870 @@
+{
+  "version": 1,
+  "family": "technologies",
+  "source": [
+    "src/progress.ts"
+  ],
+  "data": {
+    "disciplines": [
+      "Civilization",
+      "Industry",
+      "Military",
+      "Magic",
+      "Culture",
+      "Diplomacy"
+    ],
+    "technologies": [
+      {
+        "id": "agriculture",
+        "name": "Agriculture",
+        "age": 1,
+        "discipline": "Civilization",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "food",
+        "rate": 1,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "masonry",
+        "name": "Masonry",
+        "age": 1,
+        "discipline": "Civilization",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "stone",
+        "rate": 1,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "pottery",
+        "name": "Pottery",
+        "age": 1,
+        "discipline": "Civilization",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "gold",
+        "rate": 1,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "animal_husbandry",
+        "name": "Animal Husbandry",
+        "age": 1,
+        "discipline": "Civilization",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "water",
+        "rate": 2,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "basic_medicine",
+        "name": "Basic Medicine",
+        "age": 1,
+        "discipline": "Civilization",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "culture",
+        "rate": 2,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "settlement_planning",
+        "name": "Settlement Planning",
+        "age": 1,
+        "discipline": "Civilization",
+        "cost": 28,
+        "tier": "Keystone",
+        "requiresAny": [],
+        "resource": "knowledge",
+        "rate": 2,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "writing",
+        "name": "Writing",
+        "age": 2,
+        "discipline": "Civilization",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Agriculture",
+          "Masonry",
+          "Pottery",
+          "Animal Husbandry",
+          "Basic Medicine",
+          "Settlement Planning"
+        ],
+        "resource": "food",
+        "rate": 2,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "currency",
+        "name": "Currency",
+        "age": 2,
+        "discipline": "Civilization",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Agriculture",
+          "Masonry",
+          "Pottery",
+          "Animal Husbandry",
+          "Basic Medicine",
+          "Settlement Planning"
+        ],
+        "resource": "stone",
+        "rate": 2,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "public_law",
+        "name": "Public Law",
+        "age": 2,
+        "discipline": "Civilization",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Agriculture",
+          "Masonry",
+          "Pottery",
+          "Animal Husbandry",
+          "Basic Medicine",
+          "Settlement Planning"
+        ],
+        "resource": "gold",
+        "rate": 2,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "irrigation",
+        "name": "Irrigation",
+        "age": 2,
+        "discipline": "Civilization",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Agriculture",
+          "Masonry",
+          "Pottery",
+          "Animal Husbandry",
+          "Basic Medicine",
+          "Settlement Planning"
+        ],
+        "resource": "water",
+        "rate": 3,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "urban_planning",
+        "name": "Urban Planning",
+        "age": 2,
+        "discipline": "Civilization",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Agriculture",
+          "Masonry",
+          "Pottery",
+          "Animal Husbandry",
+          "Basic Medicine",
+          "Settlement Planning"
+        ],
+        "resource": "culture",
+        "rate": 3,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "formal_education",
+        "name": "Formal Education",
+        "age": 2,
+        "discipline": "Civilization",
+        "cost": 48,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Agriculture",
+          "Masonry",
+          "Pottery",
+          "Animal Husbandry",
+          "Basic Medicine",
+          "Settlement Planning"
+        ],
+        "resource": "knowledge",
+        "rate": 4,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "civil_engineering",
+        "name": "Civil Engineering",
+        "age": 3,
+        "discipline": "Civilization",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Writing",
+          "Currency",
+          "Public Law",
+          "Irrigation",
+          "Urban Planning",
+          "Formal Education"
+        ],
+        "resource": "food",
+        "rate": 3,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "banking",
+        "name": "Banking",
+        "age": 3,
+        "discipline": "Civilization",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Writing",
+          "Currency",
+          "Public Law",
+          "Irrigation",
+          "Urban Planning",
+          "Formal Education"
+        ],
+        "resource": "stone",
+        "rate": 3,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "public_sanitation",
+        "name": "Public Sanitation",
+        "age": 3,
+        "discipline": "Civilization",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Writing",
+          "Currency",
+          "Public Law",
+          "Irrigation",
+          "Urban Planning",
+          "Formal Education"
+        ],
+        "resource": "gold",
+        "rate": 3,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "regional_administration",
+        "name": "Regional Administration",
+        "age": 3,
+        "discipline": "Civilization",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Writing",
+          "Currency",
+          "Public Law",
+          "Irrigation",
+          "Urban Planning",
+          "Formal Education"
+        ],
+        "resource": "water",
+        "rate": 5,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "scientific_method",
+        "name": "Scientific Method",
+        "age": 3,
+        "discipline": "Civilization",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Writing",
+          "Currency",
+          "Public Law",
+          "Irrigation",
+          "Urban Planning",
+          "Formal Education"
+        ],
+        "resource": "culture",
+        "rate": 5,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "mass_education",
+        "name": "Mass Education",
+        "age": 3,
+        "discipline": "Civilization",
+        "cost": 80,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Writing",
+          "Currency",
+          "Public Law",
+          "Irrigation",
+          "Urban Planning",
+          "Formal Education"
+        ],
+        "resource": "knowledge",
+        "rate": 6,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "public_healthcare",
+        "name": "Public Healthcare",
+        "age": 4,
+        "discipline": "Civilization",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Civil Engineering",
+          "Banking",
+          "Public Sanitation",
+          "Regional Administration",
+          "Scientific Method",
+          "Mass Education"
+        ],
+        "resource": "food",
+        "rate": 4,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "telecommunications",
+        "name": "Telecommunications",
+        "age": 4,
+        "discipline": "Civilization",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Civil Engineering",
+          "Banking",
+          "Public Sanitation",
+          "Regional Administration",
+          "Scientific Method",
+          "Mass Education"
+        ],
+        "resource": "stone",
+        "rate": 4,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "urban_transit",
+        "name": "Urban Transit",
+        "age": 4,
+        "discipline": "Civilization",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Civil Engineering",
+          "Banking",
+          "Public Sanitation",
+          "Regional Administration",
+          "Scientific Method",
+          "Mass Education"
+        ],
+        "resource": "gold",
+        "rate": 4,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "modern_government",
+        "name": "Modern Government",
+        "age": 4,
+        "discipline": "Civilization",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Civil Engineering",
+          "Banking",
+          "Public Sanitation",
+          "Regional Administration",
+          "Scientific Method",
+          "Mass Education"
+        ],
+        "resource": "water",
+        "rate": 6,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "civil_statistics",
+        "name": "Civil Statistics",
+        "age": 4,
+        "discipline": "Civilization",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Civil Engineering",
+          "Banking",
+          "Public Sanitation",
+          "Regional Administration",
+          "Scientific Method",
+          "Mass Education"
+        ],
+        "resource": "culture",
+        "rate": 6,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "social_welfare",
+        "name": "Social Welfare",
+        "age": 4,
+        "discipline": "Civilization",
+        "cost": 140,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Civil Engineering",
+          "Banking",
+          "Public Sanitation",
+          "Regional Administration",
+          "Scientific Method",
+          "Mass Education"
+        ],
+        "resource": "knowledge",
+        "rate": 8,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "automated_administration",
+        "name": "Automated Administration",
+        "age": 5,
+        "discipline": "Civilization",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Public Healthcare",
+          "Telecommunications",
+          "Urban Transit",
+          "Modern Government",
+          "Civil Statistics",
+          "Social Welfare"
+        ],
+        "resource": "food",
+        "rate": 5,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "advanced_medicine",
+        "name": "Advanced Medicine",
+        "age": 5,
+        "discipline": "Civilization",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Public Healthcare",
+          "Telecommunications",
+          "Urban Transit",
+          "Modern Government",
+          "Civil Statistics",
+          "Social Welfare"
+        ],
+        "resource": "stone",
+        "rate": 5,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "climate_adaptation",
+        "name": "Climate Adaptation",
+        "age": 5,
+        "discipline": "Civilization",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Public Healthcare",
+          "Telecommunications",
+          "Urban Transit",
+          "Modern Government",
+          "Civil Statistics",
+          "Social Welfare"
+        ],
+        "resource": "gold",
+        "rate": 5,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "predictive_planning",
+        "name": "Predictive Planning",
+        "age": 5,
+        "discipline": "Civilization",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Public Healthcare",
+          "Telecommunications",
+          "Urban Transit",
+          "Modern Government",
+          "Civil Statistics",
+          "Social Welfare"
+        ],
+        "resource": "water",
+        "rate": 8,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "global_communication",
+        "name": "Global Communication",
+        "age": 5,
+        "discipline": "Civilization",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Public Healthcare",
+          "Telecommunications",
+          "Urban Transit",
+          "Modern Government",
+          "Civil Statistics",
+          "Social Welfare"
+        ],
+        "resource": "culture",
+        "rate": 8,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "sustainable_cities",
+        "name": "Sustainable Cities",
+        "age": 5,
+        "discipline": "Civilization",
+        "cost": 230,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Public Healthcare",
+          "Telecommunications",
+          "Urban Transit",
+          "Modern Government",
+          "Civil Statistics",
+          "Social Welfare"
+        ],
+        "resource": "knowledge",
+        "rate": 10,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "post_scarcity_governance",
+        "name": "Post-Scarcity Governance",
+        "age": 6,
+        "discipline": "Civilization",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Automated Administration",
+          "Advanced Medicine",
+          "Climate Adaptation",
+          "Predictive Planning",
+          "Global Communication",
+          "Sustainable Cities"
+        ],
+        "resource": "food",
+        "rate": 6,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "conscious_architecture",
+        "name": "Conscious Architecture",
+        "age": 6,
+        "discipline": "Civilization",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Automated Administration",
+          "Advanced Medicine",
+          "Climate Adaptation",
+          "Predictive Planning",
+          "Global Communication",
+          "Sustainable Cities"
+        ],
+        "resource": "stone",
+        "rate": 6,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "cosmic_citizenship",
+        "name": "Cosmic Citizenship",
+        "age": 6,
+        "discipline": "Civilization",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Automated Administration",
+          "Advanced Medicine",
+          "Climate Adaptation",
+          "Predictive Planning",
+          "Global Communication",
+          "Sustainable Cities"
+        ],
+        "resource": "gold",
+        "rate": 6,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "eternal_archives",
+        "name": "Eternal Archives",
+        "age": 6,
+        "discipline": "Civilization",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Automated Administration",
+          "Advanced Medicine",
+          "Climate Adaptation",
+          "Predictive Planning",
+          "Global Communication",
+          "Sustainable Cities"
+        ],
+        "resource": "water",
+        "rate": 9,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "planetary_coordination",
+        "name": "Planetary Coordination",
+        "age": 6,
+        "discipline": "Civilization",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Automated Administration",
+          "Advanced Medicine",
+          "Climate Adaptation",
+          "Predictive Planning",
+          "Global Communication",
+          "Sustainable Cities"
+        ],
+        "resource": "culture",
+        "rate": 9,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "civil_ascension",
+        "name": "Civil Ascension",
+        "age": 6,
+        "discipline": "Civilization",
+        "cost": 400,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Automated Administration",
+          "Advanced Medicine",
+          "Climate Adaptation",
+          "Predictive Planning",
+          "Global Communication",
+          "Sustainable Cities"
+        ],
+        "resource": "knowledge",
+        "rate": 12,
+        "perk": "+1% tax income"
+      },
+      {
+        "id": "mining",
+        "name": "Mining",
+        "age": 1,
+        "discipline": "Industry",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "iron",
+        "rate": 1,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "smelting",
+        "name": "Smelting",
+        "age": 1,
+        "discipline": "Industry",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "wood",
+        "rate": 1,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "mechanical_transfer",
+        "name": "Mechanical Transfer",
+        "age": 1,
+        "discipline": "Industry",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "gold",
+        "rate": 1,
+        "perk": "6 factory recipes · sorters"
+      },
+      {
+        "id": "conveyor_craft",
+        "name": "Conveyor Craft",
+        "age": 1,
+        "discipline": "Industry",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "knowledge",
+        "rate": 2,
+        "perk": "6 factory recipes · splitters and tunnels"
+      },
+      {
+        "id": "basic_manufacturing",
+        "name": "Basic Manufacturing",
+        "age": 1,
+        "discipline": "Industry",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "food",
+        "rate": 2,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "controlled_heat",
+        "name": "Controlled Heat",
+        "age": 1,
+        "discipline": "Industry",
+        "cost": 28,
+        "tier": "Keystone",
+        "requiresAny": [],
+        "resource": "stone",
+        "rate": 2,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "waterpower",
+        "name": "Waterpower",
+        "age": 2,
+        "discipline": "Industry",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mining",
+          "Smelting",
+          "Mechanical Transfer",
+          "Conveyor Craft",
+          "Basic Manufacturing",
+          "Controlled Heat"
+        ],
+        "resource": "iron",
+        "rate": 2,
+        "perk": "6 factory recipes · water power"
+      },
+      {
+        "id": "precision_crafting",
+        "name": "Precision Crafting",
+        "age": 2,
+        "discipline": "Industry",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mining",
+          "Smelting",
+          "Mechanical Transfer",
+          "Conveyor Craft",
+          "Basic Manufacturing",
+          "Controlled Heat"
+        ],
+        "resource": "wood",
+        "rate": 2,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "advanced_metallurgy",
+        "name": "Advanced Metallurgy",
+        "age": 2,
+        "discipline": "Industry",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mining",
+          "Smelting",
+          "Mechanical Transfer",
+          "Conveyor Craft",
+          "Basic Manufacturing",
+          "Controlled Heat"
+        ],
+        "resource": "gold",
+        "rate": 2,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "mechanical_assembly",
+        "name": "Mechanical Assembly",
+        "age": 2,
+        "discipline": "Industry",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Mining",
+          "Smelting",
+          "Mechanical Transfer",
+          "Conveyor Craft",
+          "Basic Manufacturing",
+          "Controlled Heat"
+        ],
+        "resource": "knowledge",
+        "rate": 3,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "industrial_agriculture",
+        "name": "Industrial Agriculture",
+        "age": 2,
+        "discipline": "Industry",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Mining",
+          "Smelting",
+          "Mechanical Transfer",
+          "Conveyor Craft",
+          "Basic Manufacturing",
+          "Controlled Heat"
+        ],
+        "resource": "food",
+        "rate": 3,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "warehousing",
+        "name": "Warehousing",
+        "age": 2,
+        "discipline": "Industry",
+        "cost": 48,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Mining",
+          "Smelting",
+          "Mechanical Transfer",
+          "Conveyor Craft",
+          "Basic Manufacturing",
+          "Controlled Heat"
+        ],
+        "resource": "stone",
+        "rate": 4,
+        "perk": "6 factory recipes · import hopper"
+      },
+      {
+        "id": "steam_engineering",
+        "name": "Steam Engineering",
+        "age": 3,
+        "discipline": "Industry",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Waterpower",
+          "Precision Crafting",
+          "Advanced Metallurgy",
+          "Mechanical Assembly",
+          "Industrial Agriculture",
+          "Warehousing"
+        ],
+        "resource": "iron",
+        "rate": 3,
+        "perk": "6 factory recipes · steam power"
+      },
+      {
+        "id": "rail_transport",
+        "name": "Rail Transport",
+        "age": 3,
+        "discipline": "Industry",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Waterpower",
+          "Precision Crafting",
+          "Advanced Metallurgy",
+          "Mechanical Assembly",
+          "Industrial Agriculture",
+          "Warehousing"
+        ],
+        "resource": "wood",
+        "rate": 3,
+        "perk": "6 factory recipes · freight"
+      },
+      {
+        "id": "fluid_systems",
+        "name": "Fluid Systems",
+        "age": 3,
+        "discipline": "Industry",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Waterpower",
+          "Precision Crafting",
+          "Advanced Metallurgy",
+          "Mechanical Assembly",
+          "Industrial Agriculture",
+          "Warehousing"
+        ],
+        "resource": "gold",
+        "rate": 3,
+        "perk": "6 factory recipes · piping"
+      },
+      {
+        "id": "industrial_chemistry",
+        "name": "Industrial Chemistry",
+        "age": 3,
+        "discipline": "Industry",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Waterpower",
+          "Precision Crafting",
+          "Advanced Metallurgy",
+          "Mechanical Assembly",
+          "Industrial Agriculture",
+          "Warehousing"
+        ],
+        "resource": "knowledge",
+        "rate": 5,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "heavy_manufacturing",
+        "name": "Heavy Manufacturing",
+        "age": 3,
+        "discipline": "Industry",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Waterpower",
+          "Precision Crafting",
+          "Advanced Metallurgy",
+          "Mechanical Assembly",
+          "Industrial Agriculture",
+          "Warehousing"
+        ],
+        "resource": "food",
+        "rate": 5,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "mass_production",
+        "name": "Mass Production",
+        "age": 3,
+        "discipline": "Industry",
+        "cost": 80,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Waterpower",
+          "Precision Crafting",
+          "Advanced Metallurgy",
+          "Mechanical Assembly",
+          "Industrial Agriculture",
+          "Warehousing"
+        ],
+        "resource": "stone",
+        "rate": 6,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "electrical_engineering",
+        "name": "Electrical Engineering",
+        "age": 4,
+        "discipline": "Industry",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Steam Engineering",
+          "Rail Transport",
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Heavy Manufacturing",
+          "Mass Production"
+        ],
+        "resource": "iron",
+        "rate": 4,
+        "perk": "6 factory recipes · solar array"
+      },
+      {
+        "id": "circuitry",
+        "name": "Circuitry",
+        "age": 4,
+        "discipline": "Industry",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Steam Engineering",
+          "Rail Transport",
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Heavy Manufacturing",
+          "Mass Production"
+        ],
+        "resource": "wood",
+        "rate": 4,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "petroleum_processing",
+        "name": "Petroleum Processing",
+        "age": 4,
+        "discipline": "Industry",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Steam Engineering",
+          "Rail Transport",
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Heavy Manufacturing",
+          "Mass Production"
+        ],
+        "resource": "gold",
+        "rate": 4,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "programmable_control",
+        "name": "Programmable Control",
+        "age": 4,
+        "discipline": "Industry",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Steam Engineering",
+          "Rail Transport",
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Heavy Manufacturing",
+          "Mass Production"
+        ],
+        "resource": "knowledge",
+        "rate": 6,
+        "perk": "6 factory recipes · thresholds"
+      },
+      {
+        "id": "robotics",
+        "name": "Robotics",
+        "age": 4,
+        "discipline": "Industry",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Steam Engineering",
+          "Rail Transport",
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Heavy Manufacturing",
+          "Mass Production"
+        ],
+        "resource": "food",
+        "rate": 6,
+        "perk": "6 factory recipes · auto exchange"
+      },
+      {
+        "id": "industrial_recycling",
+        "name": "Industrial Recycling",
+        "age": 4,
+        "discipline": "Industry",
+        "cost": 140,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Steam Engineering",
+          "Rail Transport",
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Heavy Manufacturing",
+          "Mass Production"
+        ],
+        "resource": "stone",
+        "rate": 8,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "microelectronics",
+        "name": "Microelectronics",
+        "age": 5,
+        "discipline": "Industry",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Electrical Engineering",
+          "Circuitry",
+          "Petroleum Processing",
+          "Programmable Control",
+          "Robotics",
+          "Industrial Recycling"
+        ],
+        "resource": "iron",
+        "rate": 5,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "advanced_robotics",
+        "name": "Advanced Robotics",
+        "age": 5,
+        "discipline": "Industry",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Electrical Engineering",
+          "Circuitry",
+          "Petroleum Processing",
+          "Programmable Control",
+          "Robotics",
+          "Industrial Recycling"
+        ],
+        "resource": "wood",
+        "rate": 5,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "composite_materials",
+        "name": "Composite Materials",
+        "age": 5,
+        "discipline": "Industry",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Electrical Engineering",
+          "Circuitry",
+          "Petroleum Processing",
+          "Programmable Control",
+          "Robotics",
+          "Industrial Recycling"
+        ],
+        "resource": "gold",
+        "rate": 5,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "quantum_computing",
+        "name": "Quantum Computing",
+        "age": 5,
+        "discipline": "Industry",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Electrical Engineering",
+          "Circuitry",
+          "Petroleum Processing",
+          "Programmable Control",
+          "Robotics",
+          "Industrial Recycling"
+        ],
+        "resource": "knowledge",
+        "rate": 8,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "exotic_extraction",
+        "name": "Exotic Extraction",
+        "age": 5,
+        "discipline": "Industry",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Electrical Engineering",
+          "Circuitry",
+          "Petroleum Processing",
+          "Programmable Control",
+          "Robotics",
+          "Industrial Recycling"
+        ],
+        "resource": "food",
+        "rate": 8,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "autonomous_production",
+        "name": "Autonomous Production",
+        "age": 5,
+        "discipline": "Industry",
+        "cost": 230,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Electrical Engineering",
+          "Circuitry",
+          "Petroleum Processing",
+          "Programmable Control",
+          "Robotics",
+          "Industrial Recycling"
+        ],
+        "resource": "stone",
+        "rate": 10,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "matter_compilation",
+        "name": "Matter Compilation",
+        "age": 6,
+        "discipline": "Industry",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Microelectronics",
+          "Advanced Robotics",
+          "Composite Materials",
+          "Quantum Computing",
+          "Exotic Extraction",
+          "Autonomous Production"
+        ],
+        "resource": "iron",
+        "rate": 6,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "molecular_assembly",
+        "name": "Molecular Assembly",
+        "age": 6,
+        "discipline": "Industry",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Microelectronics",
+          "Advanced Robotics",
+          "Composite Materials",
+          "Quantum Computing",
+          "Exotic Extraction",
+          "Autonomous Production"
+        ],
+        "resource": "wood",
+        "rate": 6,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "infinite_logistics",
+        "name": "Infinite Logistics",
+        "age": 6,
+        "discipline": "Industry",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Microelectronics",
+          "Advanced Robotics",
+          "Composite Materials",
+          "Quantum Computing",
+          "Exotic Extraction",
+          "Autonomous Production"
+        ],
+        "resource": "gold",
+        "rate": 6,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "stellar_energy",
+        "name": "Stellar Energy",
+        "age": 6,
+        "discipline": "Industry",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Microelectronics",
+          "Advanced Robotics",
+          "Composite Materials",
+          "Quantum Computing",
+          "Exotic Extraction",
+          "Autonomous Production"
+        ],
+        "resource": "knowledge",
+        "rate": 9,
+        "perk": "6 factory recipes · stellar power"
+      },
+      {
+        "id": "reality_engineering",
+        "name": "Reality Engineering",
+        "age": 6,
+        "discipline": "Industry",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Microelectronics",
+          "Advanced Robotics",
+          "Composite Materials",
+          "Quantum Computing",
+          "Exotic Extraction",
+          "Autonomous Production"
+        ],
+        "resource": "food",
+        "rate": 9,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "industrial_ascension",
+        "name": "Industrial Ascension",
+        "age": 6,
+        "discipline": "Industry",
+        "cost": 400,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Microelectronics",
+          "Advanced Robotics",
+          "Composite Materials",
+          "Quantum Computing",
+          "Exotic Extraction",
+          "Autonomous Production"
+        ],
+        "resource": "stone",
+        "rate": 12,
+        "perk": "6 factory recipes"
+      },
+      {
+        "id": "organized_service",
+        "name": "Organized Service",
+        "age": 1,
+        "discipline": "Military",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "iron",
+        "rate": 1,
+        "perk": "+6% power"
+      },
+      {
+        "id": "cohort_training",
+        "name": "Cohort Training",
+        "age": 1,
+        "discipline": "Military",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "knowledge",
+        "rate": 1,
+        "perk": "+2 command capacity"
+      },
+      {
+        "id": "exploration_doctrine",
+        "name": "Exploration Doctrine",
+        "age": 1,
+        "discipline": "Military",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "gold",
+        "rate": 1,
+        "perk": "+8% speed"
+      },
+      {
+        "id": "field_support",
+        "name": "Field Support",
+        "age": 1,
+        "discipline": "Military",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "food",
+        "rate": 2,
+        "perk": "+5% supply efficiency"
+      },
+      {
+        "id": "regional_watch",
+        "name": "Regional Watch",
+        "age": 1,
+        "discipline": "Military",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "water",
+        "rate": 2,
+        "perk": "+10% recovery"
+      },
+      {
+        "id": "command_standards",
+        "name": "Command Standards",
+        "age": 1,
+        "discipline": "Military",
+        "cost": 28,
+        "tier": "Keystone",
+        "requiresAny": [],
+        "resource": "culture",
+        "rate": 2,
+        "perk": "−5% training time"
+      },
+      {
+        "id": "professional_service",
+        "name": "Professional Service",
+        "age": 2,
+        "discipline": "Military",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Organized Service",
+          "Cohort Training",
+          "Exploration Doctrine",
+          "Field Support",
+          "Regional Watch",
+          "Command Standards"
+        ],
+        "resource": "iron",
+        "rate": 2,
+        "perk": "+6% power"
+      },
+      {
+        "id": "military_administration",
+        "name": "Military Administration",
+        "age": 2,
+        "discipline": "Military",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Organized Service",
+          "Cohort Training",
+          "Exploration Doctrine",
+          "Field Support",
+          "Regional Watch",
+          "Command Standards"
+        ],
+        "resource": "knowledge",
+        "rate": 2,
+        "perk": "+2 command capacity"
+      },
+      {
+        "id": "organized_mobility",
+        "name": "Organized Mobility",
+        "age": 2,
+        "discipline": "Military",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Organized Service",
+          "Cohort Training",
+          "Exploration Doctrine",
+          "Field Support",
+          "Regional Watch",
+          "Command Standards"
+        ],
+        "resource": "gold",
+        "rate": 2,
+        "perk": "+8% speed"
+      },
+      {
+        "id": "maritime_command",
+        "name": "Maritime Command",
+        "age": 2,
+        "discipline": "Military",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Organized Service",
+          "Cohort Training",
+          "Exploration Doctrine",
+          "Field Support",
+          "Regional Watch",
+          "Command Standards"
+        ],
+        "resource": "food",
+        "rate": 3,
+        "perk": "+5% supply efficiency"
+      },
+      {
+        "id": "fortified_settlements",
+        "name": "Fortified Settlements",
+        "age": 2,
+        "discipline": "Military",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Organized Service",
+          "Cohort Training",
+          "Exploration Doctrine",
+          "Field Support",
+          "Regional Watch",
+          "Command Standards"
+        ],
+        "resource": "water",
+        "rate": 3,
+        "perk": "+10% recovery"
+      },
+      {
+        "id": "officer_education",
+        "name": "Officer Education",
+        "age": 2,
+        "discipline": "Military",
+        "cost": 48,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Organized Service",
+          "Cohort Training",
+          "Exploration Doctrine",
+          "Field Support",
+          "Regional Watch",
+          "Command Standards"
+        ],
+        "resource": "culture",
+        "rate": 4,
+        "perk": "−5% training time"
+      },
+      {
+        "id": "modern_formations",
+        "name": "Modern Formations",
+        "age": 3,
+        "discipline": "Military",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Professional Service",
+          "Military Administration",
+          "Organized Mobility",
+          "Maritime Command",
+          "Fortified Settlements",
+          "Officer Education"
+        ],
+        "resource": "iron",
+        "rate": 3,
+        "perk": "+6% power"
+      },
+      {
+        "id": "expedition_logistics",
+        "name": "Expedition Logistics",
+        "age": 3,
+        "discipline": "Military",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Professional Service",
+          "Military Administration",
+          "Organized Mobility",
+          "Maritime Command",
+          "Fortified Settlements",
+          "Officer Education"
+        ],
+        "resource": "knowledge",
+        "rate": 3,
+        "perk": "+2 command capacity"
+      },
+      {
+        "id": "combined_organization",
+        "name": "Combined Organization",
+        "age": 3,
+        "discipline": "Military",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Professional Service",
+          "Military Administration",
+          "Organized Mobility",
+          "Maritime Command",
+          "Fortified Settlements",
+          "Officer Education"
+        ],
+        "resource": "gold",
+        "rate": 3,
+        "perk": "+8% speed"
+      },
+      {
+        "id": "field_medicine",
+        "name": "Field Medicine",
+        "age": 3,
+        "discipline": "Military",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Professional Service",
+          "Military Administration",
+          "Organized Mobility",
+          "Maritime Command",
+          "Fortified Settlements",
+          "Officer Education"
+        ],
+        "resource": "food",
+        "rate": 5,
+        "perk": "+5% supply efficiency"
+      },
+      {
+        "id": "naval_engineering",
+        "name": "Naval Engineering",
+        "age": 3,
+        "discipline": "Military",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Professional Service",
+          "Military Administration",
+          "Organized Mobility",
+          "Maritime Command",
+          "Fortified Settlements",
+          "Officer Education"
+        ],
+        "resource": "water",
+        "rate": 5,
+        "perk": "+10% recovery"
+      },
+      {
+        "id": "strategic_planning",
+        "name": "Strategic Planning",
+        "age": 3,
+        "discipline": "Military",
+        "cost": 80,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Professional Service",
+          "Military Administration",
+          "Organized Mobility",
+          "Maritime Command",
+          "Fortified Settlements",
+          "Officer Education"
+        ],
+        "resource": "culture",
+        "rate": 6,
+        "perk": "−5% training time"
+      },
+      {
+        "id": "mechanized_movement",
+        "name": "Mechanized Movement",
+        "age": 4,
+        "discipline": "Military",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Modern Formations",
+          "Expedition Logistics",
+          "Combined Organization",
+          "Field Medicine",
+          "Naval Engineering",
+          "Strategic Planning"
+        ],
+        "resource": "iron",
+        "rate": 4,
+        "perk": "+6% power"
+      },
+      {
+        "id": "aerial_operations",
+        "name": "Aerial Operations",
+        "age": 4,
+        "discipline": "Military",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Modern Formations",
+          "Expedition Logistics",
+          "Combined Organization",
+          "Field Medicine",
+          "Naval Engineering",
+          "Strategic Planning"
+        ],
+        "resource": "knowledge",
+        "rate": 4,
+        "perk": "+2 command capacity"
+      },
+      {
+        "id": "electronic_coordination",
+        "name": "Electronic Coordination",
+        "age": 4,
+        "discipline": "Military",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Modern Formations",
+          "Expedition Logistics",
+          "Combined Organization",
+          "Field Medicine",
+          "Naval Engineering",
+          "Strategic Planning"
+        ],
+        "resource": "gold",
+        "rate": 4,
+        "perk": "+8% speed"
+      },
+      {
+        "id": "rapid_deployment",
+        "name": "Rapid Deployment",
+        "age": 4,
+        "discipline": "Military",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Modern Formations",
+          "Expedition Logistics",
+          "Combined Organization",
+          "Field Medicine",
+          "Naval Engineering",
+          "Strategic Planning"
+        ],
+        "resource": "food",
+        "rate": 6,
+        "perk": "+5% supply efficiency"
+      },
+      {
+        "id": "advanced_recovery",
+        "name": "Advanced Recovery",
+        "age": 4,
+        "discipline": "Military",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Modern Formations",
+          "Expedition Logistics",
+          "Combined Organization",
+          "Field Medicine",
+          "Naval Engineering",
+          "Strategic Planning"
+        ],
+        "resource": "water",
+        "rate": 6,
+        "perk": "+10% recovery"
+      },
+      {
+        "id": "theater_command",
+        "name": "Theater Command",
+        "age": 4,
+        "discipline": "Military",
+        "cost": 140,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Modern Formations",
+          "Expedition Logistics",
+          "Combined Organization",
+          "Field Medicine",
+          "Naval Engineering",
+          "Strategic Planning"
+        ],
+        "resource": "culture",
+        "rate": 8,
+        "perk": "−5% training time"
+      },
+      {
+        "id": "autonomous_formations",
+        "name": "Autonomous Formations",
+        "age": 5,
+        "discipline": "Military",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mechanized Movement",
+          "Aerial Operations",
+          "Electronic Coordination",
+          "Rapid Deployment",
+          "Advanced Recovery",
+          "Theater Command"
+        ],
+        "resource": "iron",
+        "rate": 5,
+        "perk": "+6% power"
+      },
+      {
+        "id": "predictive_strategy",
+        "name": "Predictive Strategy",
+        "age": 5,
+        "discipline": "Military",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mechanized Movement",
+          "Aerial Operations",
+          "Electronic Coordination",
+          "Rapid Deployment",
+          "Advanced Recovery",
+          "Theater Command"
+        ],
+        "resource": "knowledge",
+        "rate": 5,
+        "perk": "+2 command capacity"
+      },
+      {
+        "id": "sky_fleets",
+        "name": "Sky Fleets",
+        "age": 5,
+        "discipline": "Military",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mechanized Movement",
+          "Aerial Operations",
+          "Electronic Coordination",
+          "Rapid Deployment",
+          "Advanced Recovery",
+          "Theater Command"
+        ],
+        "resource": "gold",
+        "rate": 5,
+        "perk": "+8% speed"
+      },
+      {
+        "id": "adaptive_organization",
+        "name": "Adaptive Organization",
+        "age": 5,
+        "discipline": "Military",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Mechanized Movement",
+          "Aerial Operations",
+          "Electronic Coordination",
+          "Rapid Deployment",
+          "Advanced Recovery",
+          "Theater Command"
+        ],
+        "resource": "food",
+        "rate": 8,
+        "perk": "+5% supply efficiency"
+      },
+      {
+        "id": "exotic_mobility",
+        "name": "Exotic Mobility",
+        "age": 5,
+        "discipline": "Military",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Mechanized Movement",
+          "Aerial Operations",
+          "Electronic Coordination",
+          "Rapid Deployment",
+          "Advanced Recovery",
+          "Theater Command"
+        ],
+        "resource": "water",
+        "rate": 8,
+        "perk": "+10% recovery"
+      },
+      {
+        "id": "advanced_command",
+        "name": "Advanced Command",
+        "age": 5,
+        "discipline": "Military",
+        "cost": 230,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Mechanized Movement",
+          "Aerial Operations",
+          "Electronic Coordination",
+          "Rapid Deployment",
+          "Advanced Recovery",
+          "Theater Command"
+        ],
+        "resource": "culture",
+        "rate": 10,
+        "perk": "−5% training time"
+      },
+      {
+        "id": "interrealm_operations",
+        "name": "Interrealm Operations",
+        "age": 6,
+        "discipline": "Military",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Autonomous Formations",
+          "Predictive Strategy",
+          "Sky Fleets",
+          "Adaptive Organization",
+          "Exotic Mobility",
+          "Advanced Command"
+        ],
+        "resource": "iron",
+        "rate": 6,
+        "perk": "+6% power"
+      },
+      {
+        "id": "ascendant_formations",
+        "name": "Ascendant Formations",
+        "age": 6,
+        "discipline": "Military",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Autonomous Formations",
+          "Predictive Strategy",
+          "Sky Fleets",
+          "Adaptive Organization",
+          "Exotic Mobility",
+          "Advanced Command"
+        ],
+        "resource": "knowledge",
+        "rate": 6,
+        "perk": "+2 command capacity"
+      },
+      {
+        "id": "quantum_coordination",
+        "name": "Quantum Coordination",
+        "age": 6,
+        "discipline": "Military",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Autonomous Formations",
+          "Predictive Strategy",
+          "Sky Fleets",
+          "Adaptive Organization",
+          "Exotic Mobility",
+          "Advanced Command"
+        ],
+        "resource": "gold",
+        "rate": 6,
+        "perk": "+8% speed"
+      },
+      {
+        "id": "strategic_worldships",
+        "name": "Strategic Worldships",
+        "age": 6,
+        "discipline": "Military",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Autonomous Formations",
+          "Predictive Strategy",
+          "Sky Fleets",
+          "Adaptive Organization",
+          "Exotic Mobility",
+          "Advanced Command"
+        ],
+        "resource": "food",
+        "rate": 9,
+        "perk": "+5% supply efficiency"
+      },
+      {
+        "id": "eternal_service",
+        "name": "Eternal Service",
+        "age": 6,
+        "discipline": "Military",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Autonomous Formations",
+          "Predictive Strategy",
+          "Sky Fleets",
+          "Adaptive Organization",
+          "Exotic Mobility",
+          "Advanced Command"
+        ],
+        "resource": "water",
+        "rate": 9,
+        "perk": "+10% recovery"
+      },
+      {
+        "id": "military_ascension",
+        "name": "Military Ascension",
+        "age": 6,
+        "discipline": "Military",
+        "cost": 400,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Autonomous Formations",
+          "Predictive Strategy",
+          "Sky Fleets",
+          "Adaptive Organization",
+          "Exotic Mobility",
+          "Advanced Command"
+        ],
+        "resource": "culture",
+        "rate": 12,
+        "perk": "−5% training time"
+      },
+      {
+        "id": "spirit_communion",
+        "name": "Spirit Communion",
+        "age": 1,
+        "discipline": "Magic",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "devotion",
+        "rate": 1,
+        "perk": "Devotion +12%"
+      },
+      {
+        "id": "sacred_rituals",
+        "name": "Sacred Rituals",
+        "age": 1,
+        "discipline": "Magic",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "mana",
+        "rate": 1,
+        "perk": "Rite speed +15%"
+      },
+      {
+        "id": "basic_channeling",
+        "name": "Basic Channeling",
+        "age": 1,
+        "discipline": "Magic",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "knowledge",
+        "rate": 1,
+        "perk": "Mana flow +10%"
+      },
+      {
+        "id": "natural_essence",
+        "name": "Natural Essence",
+        "age": 1,
+        "discipline": "Magic",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "mana",
+        "rate": 2,
+        "perk": "Essence flow +20%"
+      },
+      {
+        "id": "divine_patronage",
+        "name": "Divine Patronage",
+        "age": 1,
+        "discipline": "Magic",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "culture",
+        "rate": 2,
+        "perk": "Favor from gifts +20%"
+      },
+      {
+        "id": "spiritual_symbols",
+        "name": "Spiritual Symbols",
+        "age": 1,
+        "discipline": "Magic",
+        "cost": 28,
+        "tier": "Keystone",
+        "requiresAny": [],
+        "resource": "devotion",
+        "rate": 2,
+        "perk": "Spell strength +8%"
+      },
+      {
+        "id": "organized_worship",
+        "name": "Organized Worship",
+        "age": 2,
+        "discipline": "Magic",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Spirit Communion",
+          "Sacred Rituals",
+          "Basic Channeling",
+          "Natural Essence",
+          "Divine Patronage",
+          "Spiritual Symbols"
+        ],
+        "resource": "devotion",
+        "rate": 2,
+        "perk": "Devotion +12%"
+      },
+      {
+        "id": "priesthood",
+        "name": "Priesthood",
+        "age": 2,
+        "discipline": "Magic",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Spirit Communion",
+          "Sacred Rituals",
+          "Basic Channeling",
+          "Natural Essence",
+          "Divine Patronage",
+          "Spiritual Symbols"
+        ],
+        "resource": "mana",
+        "rate": 2,
+        "perk": "Pilgrim speed +10%"
+      },
+      {
+        "id": "divine_covenants",
+        "name": "Divine Covenants",
+        "age": 2,
+        "discipline": "Magic",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Spirit Communion",
+          "Sacred Rituals",
+          "Basic Channeling",
+          "Natural Essence",
+          "Divine Patronage",
+          "Spiritual Symbols"
+        ],
+        "resource": "knowledge",
+        "rate": 2,
+        "perk": "Favor from gifts +25%"
+      },
+      {
+        "id": "alchemy",
+        "name": "Alchemy",
+        "age": 2,
+        "discipline": "Magic",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Spirit Communion",
+          "Sacred Rituals",
+          "Basic Channeling",
+          "Natural Essence",
+          "Divine Patronage",
+          "Spiritual Symbols"
+        ],
+        "resource": "mana",
+        "rate": 3,
+        "perk": "Essence flow +20%"
+      },
+      {
+        "id": "sacred_architecture",
+        "name": "Sacred Architecture",
+        "age": 2,
+        "discipline": "Magic",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Spirit Communion",
+          "Sacred Rituals",
+          "Basic Channeling",
+          "Natural Essence",
+          "Divine Patronage",
+          "Spiritual Symbols"
+        ],
+        "resource": "culture",
+        "rate": 3,
+        "perk": "Mana flow +15%"
+      },
+      {
+        "id": "pilgrimage",
+        "name": "Pilgrimage",
+        "age": 2,
+        "discipline": "Magic",
+        "cost": 48,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Spirit Communion",
+          "Sacred Rituals",
+          "Basic Channeling",
+          "Natural Essence",
+          "Divine Patronage",
+          "Spiritual Symbols"
+        ],
+        "resource": "devotion",
+        "rate": 4,
+        "perk": "Pilgrim speed +20%"
+      },
+      {
+        "id": "ley_engineering",
+        "name": "Ley Engineering",
+        "age": 3,
+        "discipline": "Magic",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Organized Worship",
+          "Priesthood",
+          "Divine Covenants",
+          "Alchemy",
+          "Sacred Architecture",
+          "Pilgrimage"
+        ],
+        "resource": "devotion",
+        "rate": 3,
+        "perk": "Mana flow +15% · extended range"
+      },
+      {
+        "id": "runic_writing",
+        "name": "Runic Writing",
+        "age": 3,
+        "discipline": "Magic",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Organized Worship",
+          "Priesthood",
+          "Divine Covenants",
+          "Alchemy",
+          "Sacred Architecture",
+          "Pilgrimage"
+        ],
+        "resource": "mana",
+        "rate": 3,
+        "perk": "Rite speed +20%"
+      },
+      {
+        "id": "spell_composition",
+        "name": "Spell Composition",
+        "age": 3,
+        "discipline": "Magic",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Organized Worship",
+          "Priesthood",
+          "Divine Covenants",
+          "Alchemy",
+          "Sacred Architecture",
+          "Pilgrimage"
+        ],
+        "resource": "knowledge",
+        "rate": 3,
+        "perk": "Spell strength +10%"
+      },
+      {
+        "id": "enchantment",
+        "name": "Enchantment",
+        "age": 3,
+        "discipline": "Magic",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Organized Worship",
+          "Priesthood",
+          "Divine Covenants",
+          "Alchemy",
+          "Sacred Architecture",
+          "Pilgrimage"
+        ],
+        "resource": "mana",
+        "rate": 5,
+        "perk": "Spell duration +15%"
+      },
+      {
+        "id": "summoning",
+        "name": "Summoning",
+        "age": 3,
+        "discipline": "Magic",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Organized Worship",
+          "Priesthood",
+          "Divine Covenants",
+          "Alchemy",
+          "Sacred Architecture",
+          "Pilgrimage"
+        ],
+        "resource": "culture",
+        "rate": 5,
+        "perk": "Essence flow +20%"
+      },
+      {
+        "id": "ritual_geometry",
+        "name": "Ritual Geometry",
+        "age": 3,
+        "discipline": "Magic",
+        "cost": 80,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Organized Worship",
+          "Priesthood",
+          "Divine Covenants",
+          "Alchemy",
+          "Sacred Architecture",
+          "Pilgrimage"
+        ],
+        "resource": "devotion",
+        "rate": 6,
+        "perk": "Rite speed +25%"
+      },
+      {
+        "id": "advanced_pantheons",
+        "name": "Advanced Pantheons",
+        "age": 4,
+        "discipline": "Magic",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Ley Engineering",
+          "Runic Writing",
+          "Spell Composition",
+          "Enchantment",
+          "Summoning",
+          "Ritual Geometry"
+        ],
+        "resource": "devotion",
+        "rate": 4,
+        "perk": "Favor from gifts +25%"
+      },
+      {
+        "id": "magical_automation",
+        "name": "Magical Automation",
+        "age": 4,
+        "discipline": "Magic",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Ley Engineering",
+          "Runic Writing",
+          "Spell Composition",
+          "Enchantment",
+          "Summoning",
+          "Ritual Geometry"
+        ],
+        "resource": "mana",
+        "rate": 4,
+        "perk": "Spell duration +20%"
+      },
+      {
+        "id": "astral_projection",
+        "name": "Astral Projection",
+        "age": 4,
+        "discipline": "Magic",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Ley Engineering",
+          "Runic Writing",
+          "Spell Composition",
+          "Enchantment",
+          "Summoning",
+          "Ritual Geometry"
+        ],
+        "resource": "knowledge",
+        "rate": 4,
+        "perk": "Pilgrim speed +25%"
+      },
+      {
+        "id": "divine_manifestation",
+        "name": "Divine Manifestation",
+        "age": 4,
+        "discipline": "Magic",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Ley Engineering",
+          "Runic Writing",
+          "Spell Composition",
+          "Enchantment",
+          "Summoning",
+          "Ritual Geometry"
+        ],
+        "resource": "mana",
+        "rate": 6,
+        "perk": "Devotion +20%"
+      },
+      {
+        "id": "essence_synthesis",
+        "name": "Essence Synthesis",
+        "age": 4,
+        "discipline": "Magic",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Ley Engineering",
+          "Runic Writing",
+          "Spell Composition",
+          "Enchantment",
+          "Summoning",
+          "Ritual Geometry"
+        ],
+        "resource": "culture",
+        "rate": 6,
+        "perk": "Essence flow +30%"
+      },
+      {
+        "id": "arcane_networks",
+        "name": "Arcane Networks",
+        "age": 4,
+        "discipline": "Magic",
+        "cost": 140,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Ley Engineering",
+          "Runic Writing",
+          "Spell Composition",
+          "Enchantment",
+          "Summoning",
+          "Ritual Geometry"
+        ],
+        "resource": "devotion",
+        "rate": 8,
+        "perk": "Mana flow +20%"
+      },
+      {
+        "id": "temporal_studies",
+        "name": "Temporal Studies",
+        "age": 5,
+        "discipline": "Magic",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Advanced Pantheons",
+          "Magical Automation",
+          "Astral Projection",
+          "Divine Manifestation",
+          "Essence Synthesis",
+          "Arcane Networks"
+        ],
+        "resource": "devotion",
+        "rate": 5,
+        "perk": "Spell duration +20%"
+      },
+      {
+        "id": "spatial_folding",
+        "name": "Spatial Folding",
+        "age": 5,
+        "discipline": "Magic",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Advanced Pantheons",
+          "Magical Automation",
+          "Astral Projection",
+          "Divine Manifestation",
+          "Essence Synthesis",
+          "Arcane Networks"
+        ],
+        "resource": "mana",
+        "rate": 5,
+        "perk": "Pilgrim speed +30%"
+      },
+      {
+        "id": "living_magic",
+        "name": "Living Magic",
+        "age": 5,
+        "discipline": "Magic",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Advanced Pantheons",
+          "Magical Automation",
+          "Astral Projection",
+          "Divine Manifestation",
+          "Essence Synthesis",
+          "Arcane Networks"
+        ],
+        "resource": "knowledge",
+        "rate": 5,
+        "perk": "Mana flow +20%"
+      },
+      {
+        "id": "divine_engineering",
+        "name": "Divine Engineering",
+        "age": 5,
+        "discipline": "Magic",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Advanced Pantheons",
+          "Magical Automation",
+          "Astral Projection",
+          "Divine Manifestation",
+          "Essence Synthesis",
+          "Arcane Networks"
+        ],
+        "resource": "mana",
+        "rate": 8,
+        "perk": "Rite speed +35%"
+      },
+      {
+        "id": "cosmic_revelation",
+        "name": "Cosmic Revelation",
+        "age": 5,
+        "discipline": "Magic",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Advanced Pantheons",
+          "Magical Automation",
+          "Astral Projection",
+          "Divine Manifestation",
+          "Essence Synthesis",
+          "Arcane Networks"
+        ],
+        "resource": "culture",
+        "rate": 8,
+        "perk": "Spell strength +12%"
+      },
+      {
+        "id": "reality_stabilization",
+        "name": "Reality Stabilization",
+        "age": 5,
+        "discipline": "Magic",
+        "cost": 230,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Advanced Pantheons",
+          "Magical Automation",
+          "Astral Projection",
+          "Divine Manifestation",
+          "Essence Synthesis",
+          "Arcane Networks"
+        ],
+        "resource": "devotion",
+        "rate": 10,
+        "perk": "Recovery +60%"
+      },
+      {
+        "id": "world_rituals",
+        "name": "World Rituals",
+        "age": 6,
+        "discipline": "Magic",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Temporal Studies",
+          "Spatial Folding",
+          "Living Magic",
+          "Divine Engineering",
+          "Cosmic Revelation",
+          "Reality Stabilization"
+        ],
+        "resource": "devotion",
+        "rate": 6,
+        "perk": "Rite speed +35%"
+      },
+      {
+        "id": "cosmic_laws",
+        "name": "Cosmic Laws",
+        "age": 6,
+        "discipline": "Magic",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Temporal Studies",
+          "Spatial Folding",
+          "Living Magic",
+          "Divine Engineering",
+          "Cosmic Revelation",
+          "Reality Stabilization"
+        ],
+        "resource": "mana",
+        "rate": 6,
+        "perk": "Recovery +50%"
+      },
+      {
+        "id": "godhood",
+        "name": "Godhood",
+        "age": 6,
+        "discipline": "Magic",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Temporal Studies",
+          "Spatial Folding",
+          "Living Magic",
+          "Divine Engineering",
+          "Cosmic Revelation",
+          "Reality Stabilization"
+        ],
+        "resource": "knowledge",
+        "rate": 6,
+        "perk": "Favor from gifts +40%"
+      },
+      {
+        "id": "dimensional_travel",
+        "name": "Dimensional Travel",
+        "age": 6,
+        "discipline": "Magic",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Temporal Studies",
+          "Spatial Folding",
+          "Living Magic",
+          "Divine Engineering",
+          "Cosmic Revelation",
+          "Reality Stabilization"
+        ],
+        "resource": "mana",
+        "rate": 9,
+        "perk": "Pilgrim speed +30%"
+      },
+      {
+        "id": "eternal_enchantment",
+        "name": "Eternal Enchantment",
+        "age": 6,
+        "discipline": "Magic",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Temporal Studies",
+          "Spatial Folding",
+          "Living Magic",
+          "Divine Engineering",
+          "Cosmic Revelation",
+          "Reality Stabilization"
+        ],
+        "resource": "culture",
+        "rate": 9,
+        "perk": "Spell duration +25%"
+      },
+      {
+        "id": "magical_ascension",
+        "name": "Magical Ascension",
+        "age": 6,
+        "discipline": "Magic",
+        "cost": 400,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Temporal Studies",
+          "Spatial Folding",
+          "Living Magic",
+          "Divine Engineering",
+          "Cosmic Revelation",
+          "Reality Stabilization"
+        ],
+        "resource": "devotion",
+        "rate": 12,
+        "perk": "Spell strength +18%"
+      },
+      {
+        "id": "oral_traditions",
+        "name": "Oral Traditions",
+        "age": 1,
+        "discipline": "Culture",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "culture",
+        "rate": 1,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "music",
+        "name": "Music",
+        "age": 1,
+        "discipline": "Culture",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "gold",
+        "rate": 1,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "ceremonial_art",
+        "name": "Ceremonial Art",
+        "age": 1,
+        "discipline": "Culture",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "culture",
+        "rate": 2,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "storytelling",
+        "name": "Storytelling",
+        "age": 1,
+        "discipline": "Culture",
+        "cost": 28,
+        "tier": "Keystone",
+        "requiresAny": [],
+        "resource": "knowledge",
+        "rate": 2,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "literature",
+        "name": "Literature",
+        "age": 2,
+        "discipline": "Culture",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Oral Traditions",
+          "Music",
+          "Ceremonial Art",
+          "Storytelling"
+        ],
+        "resource": "culture",
+        "rate": 2,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "theater",
+        "name": "Theater",
+        "age": 2,
+        "discipline": "Culture",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Oral Traditions",
+          "Music",
+          "Ceremonial Art",
+          "Storytelling"
+        ],
+        "resource": "gold",
+        "rate": 2,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "monumental_art",
+        "name": "Monumental Art",
+        "age": 2,
+        "discipline": "Culture",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Oral Traditions",
+          "Music",
+          "Ceremonial Art",
+          "Storytelling"
+        ],
+        "resource": "culture",
+        "rate": 3,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "festivals",
+        "name": "Festivals",
+        "age": 2,
+        "discipline": "Culture",
+        "cost": 48,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Oral Traditions",
+          "Music",
+          "Ceremonial Art",
+          "Storytelling"
+        ],
+        "resource": "knowledge",
+        "rate": 4,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "printing",
+        "name": "Printing",
+        "age": 3,
+        "discipline": "Culture",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Literature",
+          "Theater",
+          "Monumental Art",
+          "Festivals"
+        ],
+        "resource": "culture",
+        "rate": 3,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "museums",
+        "name": "Museums",
+        "age": 3,
+        "discipline": "Culture",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Literature",
+          "Theater",
+          "Monumental Art",
+          "Festivals"
+        ],
+        "resource": "gold",
+        "rate": 3,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "public_libraries",
+        "name": "Public Libraries",
+        "age": 3,
+        "discipline": "Culture",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Literature",
+          "Theater",
+          "Monumental Art",
+          "Festivals"
+        ],
+        "resource": "culture",
+        "rate": 5,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "cultural_exchange",
+        "name": "Cultural Exchange",
+        "age": 3,
+        "discipline": "Culture",
+        "cost": 80,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Literature",
+          "Theater",
+          "Monumental Art",
+          "Festivals"
+        ],
+        "resource": "knowledge",
+        "rate": 6,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "mass_communication",
+        "name": "Mass Communication",
+        "age": 4,
+        "discipline": "Culture",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Printing",
+          "Museums",
+          "Public Libraries",
+          "Cultural Exchange"
+        ],
+        "resource": "culture",
+        "rate": 4,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "cinema",
+        "name": "Cinema",
+        "age": 4,
+        "discipline": "Culture",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "Printing",
+          "Museums",
+          "Public Libraries",
+          "Cultural Exchange"
+        ],
+        "resource": "gold",
+        "rate": 4,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "international_exhibitions",
+        "name": "International Exhibitions",
+        "age": 4,
+        "discipline": "Culture",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "Printing",
+          "Museums",
+          "Public Libraries",
+          "Cultural Exchange"
+        ],
+        "resource": "culture",
+        "rate": 6,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "cultural_preservation",
+        "name": "Cultural Preservation",
+        "age": 4,
+        "discipline": "Culture",
+        "cost": 140,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Printing",
+          "Museums",
+          "Public Libraries",
+          "Cultural Exchange"
+        ],
+        "resource": "knowledge",
+        "rate": 8,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "immersive_art",
+        "name": "Immersive Art",
+        "age": 5,
+        "discipline": "Culture",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mass Communication",
+          "Cinema",
+          "International Exhibitions",
+          "Cultural Preservation"
+        ],
+        "resource": "culture",
+        "rate": 5,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "collective_memory",
+        "name": "Collective Memory",
+        "age": 5,
+        "discipline": "Culture",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Mass Communication",
+          "Cinema",
+          "International Exhibitions",
+          "Cultural Preservation"
+        ],
+        "resource": "gold",
+        "rate": 5,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "universal_translation",
+        "name": "Universal Translation",
+        "age": 5,
+        "discipline": "Culture",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Mass Communication",
+          "Cinema",
+          "International Exhibitions",
+          "Cultural Preservation"
+        ],
+        "resource": "culture",
+        "rate": 8,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "living_heritage",
+        "name": "Living Heritage",
+        "age": 5,
+        "discipline": "Culture",
+        "cost": 230,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Mass Communication",
+          "Cinema",
+          "International Exhibitions",
+          "Cultural Preservation"
+        ],
+        "resource": "knowledge",
+        "rate": 10,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "eternal_masterpieces",
+        "name": "Eternal Masterpieces",
+        "age": 6,
+        "discipline": "Culture",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Immersive Art",
+          "Collective Memory",
+          "Universal Translation",
+          "Living Heritage"
+        ],
+        "resource": "culture",
+        "rate": 6,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "planetary_identity",
+        "name": "Planetary Identity",
+        "age": 6,
+        "discipline": "Culture",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Immersive Art",
+          "Collective Memory",
+          "Universal Translation",
+          "Living Heritage"
+        ],
+        "resource": "gold",
+        "rate": 6,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "conscious_art",
+        "name": "Conscious Art",
+        "age": 6,
+        "discipline": "Culture",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Immersive Art",
+          "Collective Memory",
+          "Universal Translation",
+          "Living Heritage"
+        ],
+        "resource": "culture",
+        "rate": 9,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "cultural_ascension",
+        "name": "Cultural Ascension",
+        "age": 6,
+        "discipline": "Culture",
+        "cost": 400,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Immersive Art",
+          "Collective Memory",
+          "Universal Translation",
+          "Living Heritage"
+        ],
+        "resource": "knowledge",
+        "rate": 12,
+        "perk": "+1% culture output"
+      },
+      {
+        "id": "gift_exchange",
+        "name": "Gift Exchange",
+        "age": 1,
+        "discipline": "Diplomacy",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "gold",
+        "rate": 1,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "hospitality",
+        "name": "Hospitality",
+        "age": 1,
+        "discipline": "Diplomacy",
+        "cost": 8,
+        "tier": "Minor",
+        "requiresAny": [],
+        "resource": "food",
+        "rate": 1,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "border_agreements",
+        "name": "Border Agreements",
+        "age": 1,
+        "discipline": "Diplomacy",
+        "cost": 16,
+        "tier": "Major",
+        "requiresAny": [],
+        "resource": "culture",
+        "rate": 2,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "tribal_cooperation",
+        "name": "Tribal Cooperation",
+        "age": 1,
+        "discipline": "Diplomacy",
+        "cost": 28,
+        "tier": "Keystone",
+        "requiresAny": [],
+        "resource": "gold",
+        "rate": 2,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "embassies",
+        "name": "Embassies",
+        "age": 2,
+        "discipline": "Diplomacy",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Gift Exchange",
+          "Hospitality",
+          "Border Agreements",
+          "Tribal Cooperation"
+        ],
+        "resource": "gold",
+        "rate": 2,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "trade_treaties",
+        "name": "Trade Treaties",
+        "age": 2,
+        "discipline": "Diplomacy",
+        "cost": 16,
+        "tier": "Minor",
+        "requiresAny": [
+          "Gift Exchange",
+          "Hospitality",
+          "Border Agreements",
+          "Tribal Cooperation"
+        ],
+        "resource": "food",
+        "rate": 2,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "arbitration",
+        "name": "Arbitration",
+        "age": 2,
+        "discipline": "Diplomacy",
+        "cost": 30,
+        "tier": "Major",
+        "requiresAny": [
+          "Gift Exchange",
+          "Hospitality",
+          "Border Agreements",
+          "Tribal Cooperation"
+        ],
+        "resource": "culture",
+        "rate": 3,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "alliances",
+        "name": "Alliances",
+        "age": 2,
+        "discipline": "Diplomacy",
+        "cost": 48,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Gift Exchange",
+          "Hospitality",
+          "Border Agreements",
+          "Tribal Cooperation"
+        ],
+        "resource": "gold",
+        "rate": 4,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "international_law",
+        "name": "International Law",
+        "age": 3,
+        "discipline": "Diplomacy",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Embassies",
+          "Trade Treaties",
+          "Arbitration",
+          "Alliances"
+        ],
+        "resource": "gold",
+        "rate": 3,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "commercial_leagues",
+        "name": "Commercial Leagues",
+        "age": 3,
+        "discipline": "Diplomacy",
+        "cost": 30,
+        "tier": "Minor",
+        "requiresAny": [
+          "Embassies",
+          "Trade Treaties",
+          "Arbitration",
+          "Alliances"
+        ],
+        "resource": "food",
+        "rate": 3,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "intelligence_networks",
+        "name": "Intelligence Networks",
+        "age": 3,
+        "discipline": "Diplomacy",
+        "cost": 50,
+        "tier": "Major",
+        "requiresAny": [
+          "Embassies",
+          "Trade Treaties",
+          "Arbitration",
+          "Alliances"
+        ],
+        "resource": "culture",
+        "rate": 5,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "peace_conferences",
+        "name": "Peace Conferences",
+        "age": 3,
+        "discipline": "Diplomacy",
+        "cost": 80,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Embassies",
+          "Trade Treaties",
+          "Arbitration",
+          "Alliances"
+        ],
+        "resource": "gold",
+        "rate": 6,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "global_organizations",
+        "name": "Global Organizations",
+        "age": 4,
+        "discipline": "Diplomacy",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "International Law",
+          "Commercial Leagues",
+          "Intelligence Networks",
+          "Peace Conferences"
+        ],
+        "resource": "gold",
+        "rate": 4,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "international_aid",
+        "name": "International Aid",
+        "age": 4,
+        "discipline": "Diplomacy",
+        "cost": 55,
+        "tier": "Minor",
+        "requiresAny": [
+          "International Law",
+          "Commercial Leagues",
+          "Intelligence Networks",
+          "Peace Conferences"
+        ],
+        "resource": "food",
+        "rate": 4,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "collective_security",
+        "name": "Collective Security",
+        "age": 4,
+        "discipline": "Diplomacy",
+        "cost": 90,
+        "tier": "Major",
+        "requiresAny": [
+          "International Law",
+          "Commercial Leagues",
+          "Intelligence Networks",
+          "Peace Conferences"
+        ],
+        "resource": "culture",
+        "rate": 6,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "economic_cooperation",
+        "name": "Economic Cooperation",
+        "age": 4,
+        "discipline": "Diplomacy",
+        "cost": 140,
+        "tier": "Keystone",
+        "requiresAny": [
+          "International Law",
+          "Commercial Leagues",
+          "Intelligence Networks",
+          "Peace Conferences"
+        ],
+        "resource": "gold",
+        "rate": 8,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "planetary_assembly",
+        "name": "Planetary Assembly",
+        "age": 5,
+        "discipline": "Diplomacy",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Global Organizations",
+          "International Aid",
+          "Collective Security",
+          "Economic Cooperation"
+        ],
+        "resource": "gold",
+        "rate": 5,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "predictive_diplomacy",
+        "name": "Predictive Diplomacy",
+        "age": 5,
+        "discipline": "Diplomacy",
+        "cost": 95,
+        "tier": "Minor",
+        "requiresAny": [
+          "Global Organizations",
+          "International Aid",
+          "Collective Security",
+          "Economic Cooperation"
+        ],
+        "resource": "food",
+        "rate": 5,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "universal_charters",
+        "name": "Universal Charters",
+        "age": 5,
+        "discipline": "Diplomacy",
+        "cost": 150,
+        "tier": "Major",
+        "requiresAny": [
+          "Global Organizations",
+          "International Aid",
+          "Collective Security",
+          "Economic Cooperation"
+        ],
+        "resource": "culture",
+        "rate": 8,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "global_projects",
+        "name": "Global Projects",
+        "age": 5,
+        "discipline": "Diplomacy",
+        "cost": 230,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Global Organizations",
+          "International Aid",
+          "Collective Security",
+          "Economic Cooperation"
+        ],
+        "resource": "gold",
+        "rate": 10,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "unified_world_council",
+        "name": "Unified World Council",
+        "age": 6,
+        "discipline": "Diplomacy",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Planetary Assembly",
+          "Predictive Diplomacy",
+          "Universal Charters",
+          "Global Projects"
+        ],
+        "resource": "gold",
+        "rate": 6,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "interrealm_diplomacy",
+        "name": "Interrealm Diplomacy",
+        "age": 6,
+        "discipline": "Diplomacy",
+        "cost": 160,
+        "tier": "Minor",
+        "requiresAny": [
+          "Planetary Assembly",
+          "Predictive Diplomacy",
+          "Universal Charters",
+          "Global Projects"
+        ],
+        "resource": "food",
+        "rate": 6,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "cosmic_federation",
+        "name": "Cosmic Federation",
+        "age": 6,
+        "discipline": "Diplomacy",
+        "cost": 250,
+        "tier": "Major",
+        "requiresAny": [
+          "Planetary Assembly",
+          "Predictive Diplomacy",
+          "Universal Charters",
+          "Global Projects"
+        ],
+        "resource": "culture",
+        "rate": 9,
+        "perk": "+1% favor"
+      },
+      {
+        "id": "diplomatic_ascension",
+        "name": "Diplomatic Ascension",
+        "age": 6,
+        "discipline": "Diplomacy",
+        "cost": 400,
+        "tier": "Keystone",
+        "requiresAny": [
+          "Planetary Assembly",
+          "Predictive Diplomacy",
+          "Universal Charters",
+          "Global Projects"
+        ],
+        "resource": "gold",
+        "rate": 12,
+        "perk": "+1% favor"
+      }
+    ],
+    "hybridRule": "One discovery in each named discipline in the hybrid’s age.",
+    "hybrids": [
+      {
+        "id": 0,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Enchanted Furnace",
+        "age": 1,
+        "price": 16,
+        "input": {
+          "mana": 2
+        },
+        "output": {
+          "iron": 5
+        }
+      },
+      {
+        "id": 1,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Living Belt",
+        "age": 1,
+        "price": 16,
+        "input": {
+          "mana": 2
+        },
+        "output": {
+          "wood": 6
+        }
+      },
+      {
+        "id": 2,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Rune Processor",
+        "age": 2,
+        "price": 30,
+        "input": {
+          "mana": 3
+        },
+        "output": {
+          "knowledge": 6
+        }
+      },
+      {
+        "id": 3,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Mana Dynamo",
+        "age": 2,
+        "price": 30,
+        "input": {
+          "mana": 3
+        },
+        "output": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 4,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Crystal Battery",
+        "age": 3,
+        "price": 50,
+        "input": {
+          "mana": 4
+        },
+        "output": {
+          "culture": 7
+        }
+      },
+      {
+        "id": 5,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Weather Engine",
+        "age": 3,
+        "price": 50,
+        "input": {
+          "mana": 4
+        },
+        "output": {
+          "water": 8
+        }
+      },
+      {
+        "id": 6,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Spirit Automaton",
+        "age": 4,
+        "price": 90,
+        "input": {
+          "mana": 5
+        },
+        "output": {
+          "food": 8
+        }
+      },
+      {
+        "id": 7,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Arcane Refinery",
+        "age": 4,
+        "price": 90,
+        "input": {
+          "mana": 5
+        },
+        "output": {
+          "iron": 9
+        }
+      },
+      {
+        "id": 8,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Portal Warehouse",
+        "age": 5,
+        "price": 150,
+        "input": {
+          "mana": 6
+        },
+        "output": {
+          "stone": 9
+        }
+      },
+      {
+        "id": 9,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Temporal Assembler",
+        "age": 5,
+        "price": 150,
+        "input": {
+          "mana": 6
+        },
+        "output": {
+          "knowledge": 10
+        }
+      },
+      {
+        "id": 10,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Reality Compiler",
+        "age": 6,
+        "price": 250,
+        "input": {
+          "mana": 7
+        },
+        "output": {
+          "gold": 10
+        }
+      },
+      {
+        "id": 11,
+        "first": "Industry",
+        "second": "Magic",
+        "name": "Aether Loom",
+        "age": 6,
+        "price": 250,
+        "input": {
+          "mana": 7
+        },
+        "output": {
+          "iron": 11
+        }
+      },
+      {
+        "id": 12,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Standard Equipment",
+        "age": 1,
+        "price": 16,
+        "input": {
+          "iron": 2
+        },
+        "output": {
+          "food": 5
+        }
+      },
+      {
+        "id": 13,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Modular Transport",
+        "age": 1,
+        "price": 16,
+        "input": {
+          "iron": 2
+        },
+        "output": {
+          "wood": 6
+        }
+      },
+      {
+        "id": 14,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Mobile Workshop",
+        "age": 2,
+        "price": 30,
+        "input": {
+          "iron": 3
+        },
+        "output": {
+          "stone": 6
+        }
+      },
+      {
+        "id": 15,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Fleet Provision",
+        "age": 2,
+        "price": 30,
+        "input": {
+          "iron": 3
+        },
+        "output": {
+          "water": 7
+        }
+      },
+      {
+        "id": 16,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Rail Mobilization",
+        "age": 3,
+        "price": 50,
+        "input": {
+          "iron": 4
+        },
+        "output": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 17,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Production Contracts",
+        "age": 3,
+        "price": 50,
+        "input": {
+          "iron": 4
+        },
+        "output": {
+          "culture": 8
+        }
+      },
+      {
+        "id": 18,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Recovery Corps",
+        "age": 4,
+        "price": 90,
+        "input": {
+          "iron": 5
+        },
+        "output": {
+          "knowledge": 8
+        }
+      },
+      {
+        "id": 19,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Auto Quartermaster",
+        "age": 4,
+        "price": 90,
+        "input": {
+          "iron": 5
+        },
+        "output": {
+          "food": 9
+        }
+      },
+      {
+        "id": 20,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Autonomous Supply",
+        "age": 5,
+        "price": 150,
+        "input": {
+          "iron": 6
+        },
+        "output": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 21,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Expeditionary Academy",
+        "age": 5,
+        "price": 150,
+        "input": {
+          "iron": 6
+        },
+        "output": {
+          "culture": 10
+        }
+      },
+      {
+        "id": 22,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Sky Supply",
+        "age": 6,
+        "price": 250,
+        "input": {
+          "iron": 7
+        },
+        "output": {
+          "food": 10
+        }
+      },
+      {
+        "id": 23,
+        "first": "Industry",
+        "second": "Military",
+        "name": "Stellar Arsenal",
+        "age": 6,
+        "price": 250,
+        "input": {
+          "iron": 7
+        },
+        "output": {
+          "knowledge": 11
+        }
+      },
+      {
+        "id": 24,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Pilgrim Escort",
+        "age": 1,
+        "price": 16,
+        "input": {
+          "devotion": 2
+        },
+        "output": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 25,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Spirit Watch",
+        "age": 1,
+        "price": 16,
+        "input": {
+          "devotion": 2
+        },
+        "output": {
+          "knowledge": 6
+        }
+      },
+      {
+        "id": 26,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Sacred Standard",
+        "age": 2,
+        "price": 30,
+        "input": {
+          "devotion": 3
+        },
+        "output": {
+          "culture": 6
+        }
+      },
+      {
+        "id": 27,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Guardian Covenant",
+        "age": 2,
+        "price": 30,
+        "input": {
+          "devotion": 3
+        },
+        "output": {
+          "stone": 7
+        }
+      },
+      {
+        "id": 28,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Healing Sanctuary",
+        "age": 3,
+        "price": 50,
+        "input": {
+          "devotion": 4
+        },
+        "output": {
+          "food": 7
+        }
+      },
+      {
+        "id": 29,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Ancestor Academy",
+        "age": 3,
+        "price": 50,
+        "input": {
+          "devotion": 4
+        },
+        "output": {
+          "knowledge": 8
+        }
+      },
+      {
+        "id": 30,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Divine Guard",
+        "age": 4,
+        "price": 90,
+        "input": {
+          "devotion": 5
+        },
+        "output": {
+          "iron": 8
+        }
+      },
+      {
+        "id": 31,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Arcane Cohort",
+        "age": 4,
+        "price": 90,
+        "input": {
+          "devotion": 5
+        },
+        "output": {
+          "mana": 9
+        }
+      },
+      {
+        "id": 32,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Ethereal Transport",
+        "age": 5,
+        "price": 150,
+        "input": {
+          "devotion": 6
+        },
+        "output": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 33,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Celestial Command",
+        "age": 5,
+        "price": 150,
+        "input": {
+          "devotion": 6
+        },
+        "output": {
+          "culture": 10
+        }
+      },
+      {
+        "id": 34,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Realm Pilots",
+        "age": 6,
+        "price": 250,
+        "input": {
+          "devotion": 7
+        },
+        "output": {
+          "water": 10
+        }
+      },
+      {
+        "id": 35,
+        "first": "Military",
+        "second": "Magic",
+        "name": "Ascendant Standard",
+        "age": 6,
+        "price": 250,
+        "input": {
+          "devotion": 7
+        },
+        "output": {
+          "knowledge": 11
+        }
+      }
+    ]
+  }
+}

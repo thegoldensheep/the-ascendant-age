@@ -1,0 +1,6457 @@
+{
+  "version": 1,
+  "family": "recipes",
+  "source": [
+    "src/industryCatalog.ts",
+    "src/industryProcesses.ts"
+  ],
+  "data": {
+    "recipes": [
+      {
+        "id": "logs.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [],
+        "inputs": {},
+        "outputs": {
+          "Logs": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "rubble.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [],
+        "inputs": {},
+        "outputs": {
+          "Rubble": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "spring_water.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [],
+        "inputs": {},
+        "outputs": {
+          "Spring Water": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "wild_grain.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [],
+        "inputs": {},
+        "outputs": {
+          "Wild Grain": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "flax.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [],
+        "inputs": {},
+        "outputs": {
+          "Flax": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "clay.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [],
+        "inputs": {},
+        "outputs": {
+          "Clay": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "planks.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [],
+        "inputs": {
+          "Logs": 1
+        },
+        "outputs": {
+          "Planks": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "planks.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Logs": 2,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Planks": 2
+        },
+        "baseSeconds": 20,
+        "power": 1
+      },
+      {
+        "id": "planks.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Pulp": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Planks": 1
+        },
+        "baseSeconds": 22,
+        "power": 1
+      },
+      {
+        "id": "cut_stone.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [],
+        "inputs": {
+          "Rubble": 1
+        },
+        "outputs": {
+          "Cut Stone": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "cut_stone.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat",
+          "Smelting"
+        ],
+        "inputs": {
+          "Rubble": 1,
+          "Clay": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Cut Stone": 2
+        },
+        "baseSeconds": 17,
+        "power": 3
+      },
+      {
+        "id": "linen.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [],
+        "inputs": {
+          "Flax": 1
+        },
+        "outputs": {
+          "Linen": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "linen.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Flax": 2,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Linen": 2
+        },
+        "baseSeconds": 20,
+        "power": 1
+      },
+      {
+        "id": "linen.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Recycled Sheet": 1
+        },
+        "outputs": {
+          "Linen": 1
+        },
+        "baseSeconds": 22,
+        "power": 1
+      },
+      {
+        "id": "bread.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [],
+        "inputs": {
+          "Wild Grain": 1
+        },
+        "outputs": {
+          "Bread": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "bread.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Flour": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Bread": 2
+        },
+        "baseSeconds": 20,
+        "power": 1
+      },
+      {
+        "id": "bread.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly",
+          "Waterpower"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Flour": 1
+        },
+        "outputs": {
+          "Bread": 3
+        },
+        "baseSeconds": 26,
+        "power": 6
+      },
+      {
+        "id": "brick.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [],
+        "inputs": {
+          "Clay": 1
+        },
+        "outputs": {
+          "Brick": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "brick.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Clay": 2,
+          "Logs": 1
+        },
+        "outputs": {
+          "Brick": 2
+        },
+        "baseSeconds": 17,
+        "power": 3
+      },
+      {
+        "id": "offering.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [],
+        "inputs": {
+          "Linen": 1,
+          "Bread": 1
+        },
+        "outputs": {
+          "Offering": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "copper_ore.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Mining"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Copper Ore": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "iron_ore.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Mining"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Iron Ore": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "coal.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Mining"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Coal": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "tin_ore.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Mining"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Tin Ore": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "crystal.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Mining"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Crystal": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "salt.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Mining"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Salt": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "charcoal.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting"
+        ],
+        "inputs": {
+          "Logs": 1
+        },
+        "outputs": {
+          "Charcoal": 1
+        },
+        "baseSeconds": 10,
+        "power": 2
+      },
+      {
+        "id": "iron_ingot.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Mining"
+        ],
+        "inputs": {
+          "Iron Ore": 1
+        },
+        "outputs": {
+          "Iron Ingot": 1
+        },
+        "baseSeconds": 11,
+        "power": 2
+      },
+      {
+        "id": "iron_ingot.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Controlled Heat",
+          "Mining"
+        ],
+        "inputs": {
+          "Iron Ore": 2,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Iron Ingot": 2
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "iron_ingot.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Scrap": 1
+        },
+        "outputs": {
+          "Iron Ingot": 1
+        },
+        "baseSeconds": 16,
+        "power": 1
+      },
+      {
+        "id": "copper_ingot.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Mining"
+        ],
+        "inputs": {
+          "Copper Ore": 1
+        },
+        "outputs": {
+          "Copper Ingot": 1
+        },
+        "baseSeconds": 12,
+        "power": 2
+      },
+      {
+        "id": "copper_ingot.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Controlled Heat",
+          "Mining"
+        ],
+        "inputs": {
+          "Copper Ore": 2,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Copper Ingot": 2
+        },
+        "baseSeconds": 14,
+        "power": 3
+      },
+      {
+        "id": "copper_ingot.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Industrial Recycling",
+          "Mining"
+        ],
+        "inputs": {
+          "Scrap": 1,
+          "Salt": 1
+        },
+        "outputs": {
+          "Copper Ingot": 1
+        },
+        "baseSeconds": 17,
+        "power": 1
+      },
+      {
+        "id": "tin_ingot.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Mining"
+        ],
+        "inputs": {
+          "Tin Ore": 1
+        },
+        "outputs": {
+          "Tin Ingot": 1
+        },
+        "baseSeconds": 13,
+        "power": 2
+      },
+      {
+        "id": "tin_ingot.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Controlled Heat",
+          "Mining"
+        ],
+        "inputs": {
+          "Tin Ore": 2,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Tin Ingot": 2
+        },
+        "baseSeconds": 15,
+        "power": 3
+      },
+      {
+        "id": "tin_ingot.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Scrap": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Tin Ingot": 1
+        },
+        "baseSeconds": 19,
+        "power": 1
+      },
+      {
+        "id": "bronze.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting"
+        ],
+        "inputs": {
+          "Tin Ingot": 1,
+          "Copper Ingot": 1
+        },
+        "outputs": {
+          "Bronze": 1
+        },
+        "baseSeconds": 14,
+        "power": 2
+      },
+      {
+        "id": "bronze.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Advanced Metallurgy",
+          "Mining"
+        ],
+        "inputs": {
+          "Copper Ore": 2,
+          "Tin Ore": 1
+        },
+        "outputs": {
+          "Bronze": 2
+        },
+        "baseSeconds": 20,
+        "power": 4
+      },
+      {
+        "id": "glass.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting"
+        ],
+        "inputs": {
+          "Rubble": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Glass": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "glass.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Smelting",
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Rubble": 2,
+          "Cinder": 1
+        },
+        "outputs": {
+          "Glass": 2
+        },
+        "baseSeconds": 17,
+        "power": 3
+      },
+      {
+        "id": "axle.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Planks": 1
+        },
+        "outputs": {
+          "Axle": 1
+        },
+        "baseSeconds": 10,
+        "power": 2
+      },
+      {
+        "id": "axle.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer",
+          "Mass Production"
+        ],
+        "inputs": {
+          "Logs": 2
+        },
+        "outputs": {
+          "Axle": 3
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "wheel.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Planks": 1,
+          "Axle": 1
+        },
+        "outputs": {
+          "Wheel": 1
+        },
+        "baseSeconds": 11,
+        "power": 2
+      },
+      {
+        "id": "wheel.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Planks": 3
+        },
+        "outputs": {
+          "Wheel": 3
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "cord.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Flax": 1
+        },
+        "outputs": {
+          "Cord": 1
+        },
+        "baseSeconds": 12,
+        "power": 2
+      },
+      {
+        "id": "cord.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer",
+          "Waterpower"
+        ],
+        "inputs": {
+          "Flax": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Cord": 2
+        },
+        "baseSeconds": 16,
+        "power": 1
+      },
+      {
+        "id": "pulley.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Wheel": 1,
+          "Cord": 1
+        },
+        "outputs": {
+          "Pulley": 1
+        },
+        "baseSeconds": 13,
+        "power": 2
+      },
+      {
+        "id": "windlass.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Pulley": 1,
+          "Axle": 1
+        },
+        "outputs": {
+          "Windlass": 1
+        },
+        "baseSeconds": 14,
+        "power": 2
+      },
+      {
+        "id": "crane.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Windlass": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Crane": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "canvas.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Linen": 1
+        },
+        "outputs": {
+          "Canvas": 1
+        },
+        "baseSeconds": 10,
+        "power": 2
+      },
+      {
+        "id": "canvas.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft",
+          "Waterpower"
+        ],
+        "inputs": {
+          "Flax": 1,
+          "Linen": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Canvas": 2
+        },
+        "baseSeconds": 13,
+        "power": 1
+      },
+      {
+        "id": "slat.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Planks": 1
+        },
+        "outputs": {
+          "Slat": 1
+        },
+        "baseSeconds": 11,
+        "power": 2
+      },
+      {
+        "id": "slat.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Planks": 2
+        },
+        "outputs": {
+          "Slat": 3
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "belt_strip.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Canvas": 1,
+          "Slat": 1
+        },
+        "outputs": {
+          "Belt Strip": 1
+        },
+        "baseSeconds": 12,
+        "power": 2
+      },
+      {
+        "id": "belt_strip.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Canvas": 2,
+          "Planks": 1
+        },
+        "outputs": {
+          "Belt Strip": 3
+        },
+        "baseSeconds": 19,
+        "power": 5
+      },
+      {
+        "id": "roller.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Slat": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Roller": 1
+        },
+        "baseSeconds": 13,
+        "power": 2
+      },
+      {
+        "id": "roller.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Planks": 1,
+          "Cut Stone": 2
+        },
+        "outputs": {
+          "Roller": 3
+        },
+        "baseSeconds": 21,
+        "power": 5
+      },
+      {
+        "id": "chute.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Slat": 2
+        },
+        "outputs": {
+          "Chute": 1
+        },
+        "baseSeconds": 14,
+        "power": 2
+      },
+      {
+        "id": "chute.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft",
+          "Mechanical Assembly",
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Planks": 2,
+          "Cord": 1
+        },
+        "outputs": {
+          "Chute": 3
+        },
+        "baseSeconds": 22,
+        "power": 5
+      },
+      {
+        "id": "counterweight.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Canvas": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Counterweight": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "iron_plate.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Smelting"
+        ],
+        "inputs": {
+          "Iron Ingot": 1
+        },
+        "outputs": {
+          "Iron Plate": 1
+        },
+        "baseSeconds": 10,
+        "power": 2
+      },
+      {
+        "id": "iron_plate.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Advanced Metallurgy",
+          "Smelting"
+        ],
+        "inputs": {
+          "Pig Iron": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Iron Plate": 2
+        },
+        "baseSeconds": 14,
+        "power": 4
+      },
+      {
+        "id": "iron_plate.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Scrap": 1,
+          "Salvage": 1
+        },
+        "outputs": {
+          "Iron Plate": 1
+        },
+        "baseSeconds": 15,
+        "power": 1
+      },
+      {
+        "id": "gear.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Iron Plate": 1
+        },
+        "outputs": {
+          "Gear": 1
+        },
+        "baseSeconds": 11,
+        "power": 2
+      },
+      {
+        "id": "gear.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Advanced Metallurgy",
+          "Mining"
+        ],
+        "inputs": {
+          "Pig Iron": 1,
+          "Coal": 1
+        },
+        "outputs": {
+          "Gear": 2
+        },
+        "baseSeconds": 15,
+        "power": 4
+      },
+      {
+        "id": "tools.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Iron Plate": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Tools": 1
+        },
+        "baseSeconds": 12,
+        "power": 2
+      },
+      {
+        "id": "tools.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Mass Production"
+        ],
+        "inputs": {
+          "Iron Plate": 2,
+          "Logs": 1
+        },
+        "outputs": {
+          "Tools": 3
+        },
+        "baseSeconds": 22,
+        "power": 5
+      },
+      {
+        "id": "wire.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Smelting"
+        ],
+        "inputs": {
+          "Copper Ingot": 1
+        },
+        "outputs": {
+          "Wire": 1
+        },
+        "baseSeconds": 13,
+        "power": 2
+      },
+      {
+        "id": "fasteners.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Smelting"
+        ],
+        "inputs": {
+          "Iron Ingot": 1
+        },
+        "outputs": {
+          "Fasteners": 1
+        },
+        "baseSeconds": 14,
+        "power": 2
+      },
+      {
+        "id": "fasteners.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Advanced Metallurgy",
+          "Mining",
+          "Smelting"
+        ],
+        "inputs": {
+          "Iron Ore": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Fasteners": 2
+        },
+        "baseSeconds": 20,
+        "power": 4
+      },
+      {
+        "id": "fasteners.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing",
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Scrap": 1
+        },
+        "outputs": {
+          "Fasteners": 1
+        },
+        "baseSeconds": 20,
+        "power": 1
+      },
+      {
+        "id": "ledger.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Linen": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Ledger": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "pottery.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Clay": 1
+        },
+        "outputs": {
+          "Pottery": 1
+        },
+        "baseSeconds": 10,
+        "power": 2
+      },
+      {
+        "id": "pottery.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Clay": 2,
+          "Cinder": 1
+        },
+        "outputs": {
+          "Pottery": 2
+        },
+        "baseSeconds": 12,
+        "power": 3
+      },
+      {
+        "id": "censer.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Pottery": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Censer": 1
+        },
+        "baseSeconds": 11,
+        "power": 2
+      },
+      {
+        "id": "censer.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Clay": 1,
+          "Flax": 1,
+          "Cinder": 1
+        },
+        "outputs": {
+          "Censer": 2
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "cinder.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Logs": 1
+        },
+        "outputs": {
+          "Cinder": 1
+        },
+        "baseSeconds": 12,
+        "power": 2
+      },
+      {
+        "id": "coke.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat",
+          "Mining"
+        ],
+        "inputs": {
+          "Coal": 1,
+          "Cinder": 1
+        },
+        "outputs": {
+          "Coke": 1
+        },
+        "baseSeconds": 13,
+        "power": 2
+      },
+      {
+        "id": "firebrick.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Brick": 1,
+          "Cinder": 1
+        },
+        "outputs": {
+          "Firebrick": 1
+        },
+        "baseSeconds": 14,
+        "power": 2
+      },
+      {
+        "id": "firebrick.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat",
+          "Smelting"
+        ],
+        "inputs": {
+          "Clay": 1,
+          "Brick": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Firebrick": 2
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "votive_lamp.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Censer": 1,
+          "Cinder": 1
+        },
+        "outputs": {
+          "Votive Lamp": 1
+        },
+        "baseSeconds": 15,
+        "power": 2
+      },
+      {
+        "id": "votive_lamp.kiln",
+        "method": "kiln",
+        "label": "Kiln firing",
+        "device": "mill",
+        "requiresAll": [
+          "Controlled Heat",
+          "Smelting"
+        ],
+        "inputs": {
+          "Pottery": 1,
+          "Flax": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Votive Lamp": 2
+        },
+        "baseSeconds": 17,
+        "power": 3
+      },
+      {
+        "id": "waterwheel.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Planks": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Waterwheel": 1
+        },
+        "baseSeconds": 11,
+        "power": 3
+      },
+      {
+        "id": "millstone.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Millstone": 1
+        },
+        "baseSeconds": 12,
+        "power": 3
+      },
+      {
+        "id": "sluice.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Waterwheel": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Sluice": 1
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "flour.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Wild Grain": 1,
+          "Millstone": 1
+        },
+        "outputs": {
+          "Flour": 1
+        },
+        "baseSeconds": 14,
+        "power": 3
+      },
+      {
+        "id": "flour.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Wild Grain": 2,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Flour": 2
+        },
+        "baseSeconds": 18,
+        "power": 2
+      },
+      {
+        "id": "mill_cloth.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower"
+        ],
+        "inputs": {
+          "Flax": 1,
+          "Waterwheel": 1
+        },
+        "outputs": {
+          "Mill Cloth": 1
+        },
+        "baseSeconds": 15,
+        "power": 3
+      },
+      {
+        "id": "water_clock.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Waterpower",
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Spring Water": 1,
+          "Pottery": 1
+        },
+        "outputs": {
+          "Water Clock": 1
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "stylus.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Cut Stone": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Stylus": 1
+        },
+        "baseSeconds": 11,
+        "power": 3
+      },
+      {
+        "id": "compass.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Stylus": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Compass": 1
+        },
+        "baseSeconds": 12,
+        "power": 3
+      },
+      {
+        "id": "lens.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Precision Crafting",
+          "Smelting"
+        ],
+        "inputs": {
+          "Glass": 1,
+          "Stylus": 1
+        },
+        "outputs": {
+          "Lens": 1
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "bearings.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Precision Crafting",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Iron Plate": 1,
+          "Gear": 1
+        },
+        "outputs": {
+          "Bearings": 1
+        },
+        "baseSeconds": 14,
+        "power": 3
+      },
+      {
+        "id": "bearings.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Precision Crafting",
+          "Advanced Metallurgy",
+          "Smelting"
+        ],
+        "inputs": {
+          "Iron Ingot": 1,
+          "Copper Ingot": 1
+        },
+        "outputs": {
+          "Bearings": 2
+        },
+        "baseSeconds": 20,
+        "power": 5
+      },
+      {
+        "id": "fine_wire.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Precision Crafting",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Wire": 1,
+          "Stylus": 1
+        },
+        "outputs": {
+          "Fine Wire": 1
+        },
+        "baseSeconds": 15,
+        "power": 3
+      },
+      {
+        "id": "astrolabe.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Compass": 1,
+          "Lens": 1
+        },
+        "outputs": {
+          "Astrolabe": 1
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "pig_iron.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy",
+          "Mining"
+        ],
+        "inputs": {
+          "Iron Ore": 1,
+          "Logs": 1
+        },
+        "outputs": {
+          "Pig Iron": 1
+        },
+        "baseSeconds": 11,
+        "power": 3
+      },
+      {
+        "id": "steel.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy",
+          "Smelting"
+        ],
+        "inputs": {
+          "Pig Iron": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Steel": 1
+        },
+        "baseSeconds": 12,
+        "power": 3
+      },
+      {
+        "id": "steel.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy",
+          "Mining",
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Iron Ore": 2,
+          "Coke": 1
+        },
+        "outputs": {
+          "Steel": 2
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "spring.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Steel": 1
+        },
+        "outputs": {
+          "Spring": 1
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "spring.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy",
+          "Mining"
+        ],
+        "inputs": {
+          "Iron Ore": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Spring": 2
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "steel_beam.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Steel": 2
+        },
+        "outputs": {
+          "Steel Beam": 1
+        },
+        "baseSeconds": 14,
+        "power": 3
+      },
+      {
+        "id": "steel_beam.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Steel": 2,
+          "Pig Iron": 1
+        },
+        "outputs": {
+          "Steel Beam": 2
+        },
+        "baseSeconds": 20,
+        "power": 5
+      },
+      {
+        "id": "rivet.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Pig Iron": 1
+        },
+        "outputs": {
+          "Rivet": 1
+        },
+        "baseSeconds": 15,
+        "power": 3
+      },
+      {
+        "id": "rivet.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy",
+          "Smelting",
+          "Mining"
+        ],
+        "inputs": {
+          "Iron Ingot": 1,
+          "Coal": 1
+        },
+        "outputs": {
+          "Rivet": 2
+        },
+        "baseSeconds": 21,
+        "power": 5
+      },
+      {
+        "id": "bell.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy",
+          "Smelting"
+        ],
+        "inputs": {
+          "Bronze": 1,
+          "Rivet": 1
+        },
+        "outputs": {
+          "Bell": 1
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "bell.foundry",
+        "method": "foundry",
+        "label": "Alloy casting",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Metallurgy",
+          "Smelting"
+        ],
+        "inputs": {
+          "Bronze": 1,
+          "Tin Ingot": 1
+        },
+        "outputs": {
+          "Bell": 2
+        },
+        "baseSeconds": 22,
+        "power": 5
+      },
+      {
+        "id": "frame.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Planks": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Frame": 1
+        },
+        "baseSeconds": 11,
+        "power": 3
+      },
+      {
+        "id": "frame.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Planks": 2,
+          "Fasteners": 1
+        },
+        "outputs": {
+          "Frame": 3
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "pump.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Frame": 1,
+          "Gear": 1
+        },
+        "outputs": {
+          "Pump": 1
+        },
+        "baseSeconds": 12,
+        "power": 3
+      },
+      {
+        "id": "pump.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly",
+          "Mass Production",
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Frame": 1,
+          "Pipe": 1,
+          "Valve": 1
+        },
+        "outputs": {
+          "Pump": 3
+        },
+        "baseSeconds": 22,
+        "power": 6
+      },
+      {
+        "id": "pump.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly",
+          "Matter Compilation",
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Pipe": 1
+        },
+        "outputs": {
+          "Pump": 2
+        },
+        "baseSeconds": 11,
+        "power": 11
+      },
+      {
+        "id": "press.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Frame": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Press": 1
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "flywheel.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Frame": 1,
+          "Bearings": 1
+        },
+        "outputs": {
+          "Flywheel": 1
+        },
+        "baseSeconds": 14,
+        "power": 3
+      },
+      {
+        "id": "loom.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Frame": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Loom": 1
+        },
+        "baseSeconds": 15,
+        "power": 3
+      },
+      {
+        "id": "loom.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly",
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Planks": 2,
+          "Cord": 1
+        },
+        "outputs": {
+          "Loom": 3
+        },
+        "baseSeconds": 24,
+        "power": 6
+      },
+      {
+        "id": "treadle.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mechanical Assembly",
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Loom": 1,
+          "Slat": 1
+        },
+        "outputs": {
+          "Treadle": 1
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "compost.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture"
+        ],
+        "inputs": {
+          "Wild Grain": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Compost": 1
+        },
+        "baseSeconds": 11,
+        "power": 3
+      },
+      {
+        "id": "compost.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Waterpower"
+        ],
+        "inputs": {
+          "Wild Grain": 2,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Compost": 2
+        },
+        "baseSeconds": 14,
+        "power": 2
+      },
+      {
+        "id": "compost.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Wild Grain": 1
+        },
+        "outputs": {
+          "Compost": 3
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "orchard_seed.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture"
+        ],
+        "inputs": {
+          "Compost": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Orchard Seed": 1
+        },
+        "baseSeconds": 12,
+        "power": 3
+      },
+      {
+        "id": "orchard_seed.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Orchard Seed": 3
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "fruit.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture"
+        ],
+        "inputs": {
+          "Orchard Seed": 1
+        },
+        "outputs": {
+          "Fruit": 1
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "fruit.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Fruit": 3
+        },
+        "baseSeconds": 22,
+        "power": 7
+      },
+      {
+        "id": "preserves.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Controlled Heat"
+        ],
+        "inputs": {
+          "Fruit": 1,
+          "Pottery": 1
+        },
+        "outputs": {
+          "Preserves": 1
+        },
+        "baseSeconds": 14,
+        "power": 3
+      },
+      {
+        "id": "preserves.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Industrial Chemistry",
+          "Mining"
+        ],
+        "inputs": {
+          "Fruit": 2,
+          "Salt": 1
+        },
+        "outputs": {
+          "Preserves": 2
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "irrigator.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Compost": 1,
+          "Pump": 1
+        },
+        "outputs": {
+          "Irrigator": 1
+        },
+        "baseSeconds": 15,
+        "power": 3
+      },
+      {
+        "id": "incense.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture"
+        ],
+        "inputs": {
+          "Fruit": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Incense": 1
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "incense.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Agriculture",
+          "Industrial Chemistry",
+          "Smelting"
+        ],
+        "inputs": {
+          "Flax": 1,
+          "Charcoal": 1,
+          "Reagent": 1
+        },
+        "outputs": {
+          "Incense": 2
+        },
+        "baseSeconds": 20,
+        "power": 5
+      },
+      {
+        "id": "crate.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing"
+        ],
+        "inputs": {
+          "Planks": 2
+        },
+        "outputs": {
+          "Crate": 1
+        },
+        "baseSeconds": 11,
+        "power": 3
+      },
+      {
+        "id": "crate.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Planks": 2,
+          "Linen": 1
+        },
+        "outputs": {
+          "Crate": 3
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "crate.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing",
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Pulp": 1,
+          "Recycled Sheet": 1
+        },
+        "outputs": {
+          "Crate": 1
+        },
+        "baseSeconds": 16,
+        "power": 1
+      },
+      {
+        "id": "barrel.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing"
+        ],
+        "inputs": {
+          "Crate": 1,
+          "Linen": 1
+        },
+        "outputs": {
+          "Barrel": 1
+        },
+        "baseSeconds": 12,
+        "power": 3
+      },
+      {
+        "id": "barrel.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing",
+          "Mechanical Assembly",
+          "Smelting"
+        ],
+        "inputs": {
+          "Planks": 2,
+          "Bronze": 1
+        },
+        "outputs": {
+          "Barrel": 3
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "pallet.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing"
+        ],
+        "inputs": {
+          "Crate": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Pallet": 1
+        },
+        "baseSeconds": 13,
+        "power": 3
+      },
+      {
+        "id": "pallet.press",
+        "method": "press",
+        "label": "Press forming",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing",
+          "Mechanical Assembly",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Planks": 2,
+          "Fasteners": 1
+        },
+        "outputs": {
+          "Pallet": 3
+        },
+        "baseSeconds": 21,
+        "power": 6
+      },
+      {
+        "id": "silo_kit.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing"
+        ],
+        "inputs": {
+          "Crate": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Silo Kit": 1
+        },
+        "baseSeconds": 14,
+        "power": 3
+      },
+      {
+        "id": "silo_kit.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing",
+          "Composite Materials"
+        ],
+        "inputs": {
+          "Ceramic Matrix": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Silo Kit": 2
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "manifest.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing"
+        ],
+        "inputs": {
+          "Linen": 1,
+          "Crate": 1
+        },
+        "outputs": {
+          "Manifest": 1
+        },
+        "baseSeconds": 15,
+        "power": 3
+      },
+      {
+        "id": "manifest.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing",
+          "Industrial Recycling",
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Recycled Sheet": 1,
+          "Slat": 1
+        },
+        "outputs": {
+          "Manifest": 1
+        },
+        "baseSeconds": 22,
+        "power": 1
+      },
+      {
+        "id": "bond.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Warehousing",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Manifest": 1,
+          "Tools": 1
+        },
+        "outputs": {
+          "Bond": 1
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "boiler.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Steam Engineering"
+        ],
+        "inputs": {
+          "Brick": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Boiler": 1
+        },
+        "baseSeconds": 12,
+        "power": 4
+      },
+      {
+        "id": "steam.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Steam Engineering"
+        ],
+        "inputs": {
+          "Spring Water": 1,
+          "Boiler": 1
+        },
+        "outputs": {
+          "Steam": 1
+        },
+        "baseSeconds": 13,
+        "power": 4
+      },
+      {
+        "id": "piston.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Steam Engineering",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Boiler": 1,
+          "Iron Plate": 1
+        },
+        "outputs": {
+          "Piston": 1
+        },
+        "baseSeconds": 14,
+        "power": 4
+      },
+      {
+        "id": "piston.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Steam Engineering",
+          "Mass Production",
+          "Basic Manufacturing",
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Iron Plate": 2,
+          "Pipe": 1
+        },
+        "outputs": {
+          "Piston": 3
+        },
+        "baseSeconds": 25,
+        "power": 7
+      },
+      {
+        "id": "governor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Steam Engineering",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Piston": 1,
+          "Gear": 1
+        },
+        "outputs": {
+          "Governor": 1
+        },
+        "baseSeconds": 15,
+        "power": 4
+      },
+      {
+        "id": "dynamo.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Steam Engineering",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Piston": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Dynamo": 1
+        },
+        "baseSeconds": 16,
+        "power": 4
+      },
+      {
+        "id": "steam_motor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Steam Engineering"
+        ],
+        "inputs": {
+          "Governor": 1,
+          "Boiler": 1
+        },
+        "outputs": {
+          "Steam Motor": 1
+        },
+        "baseSeconds": 17,
+        "power": 4
+      },
+      {
+        "id": "sleeper.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport"
+        ],
+        "inputs": {
+          "Logs": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Sleeper": 1
+        },
+        "baseSeconds": 12,
+        "power": 4
+      },
+      {
+        "id": "track.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Sleeper": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Track": 1
+        },
+        "baseSeconds": 13,
+        "power": 4
+      },
+      {
+        "id": "switch.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Track": 1,
+          "Gear": 1
+        },
+        "outputs": {
+          "Switch": 1
+        },
+        "baseSeconds": 14,
+        "power": 4
+      },
+      {
+        "id": "freight_car.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport",
+          "Warehousing"
+        ],
+        "inputs": {
+          "Track": 1,
+          "Crate": 1
+        },
+        "outputs": {
+          "Freight Car": 1
+        },
+        "baseSeconds": 15,
+        "power": 4
+      },
+      {
+        "id": "freight_car.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport",
+          "Composite Materials",
+          "Mechanical Transfer"
+        ],
+        "inputs": {
+          "Laminate": 1,
+          "Wheel": 2
+        },
+        "outputs": {
+          "Freight Car": 2
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "signal_lamp.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport",
+          "Smelting"
+        ],
+        "inputs": {
+          "Sleeper": 1,
+          "Glass": 1
+        },
+        "outputs": {
+          "Signal Lamp": 1
+        },
+        "baseSeconds": 16,
+        "power": 4
+      },
+      {
+        "id": "signal_lamp.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport",
+          "Mass Production",
+          "Smelting",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Glass": 2,
+          "Wire": 1
+        },
+        "outputs": {
+          "Signal Lamp": 3
+        },
+        "baseSeconds": 29,
+        "power": 7
+      },
+      {
+        "id": "express_kit.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Rail Transport"
+        ],
+        "inputs": {
+          "Switch": 1,
+          "Freight Car": 1
+        },
+        "outputs": {
+          "Express Kit": 1
+        },
+        "baseSeconds": 17,
+        "power": 4
+      },
+      {
+        "id": "pipe.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Clay": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Pipe": 1
+        },
+        "baseSeconds": 12,
+        "power": 4
+      },
+      {
+        "id": "pipe.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems",
+          "Waterpower"
+        ],
+        "inputs": {
+          "Clay": 2,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Pipe": 2
+        },
+        "baseSeconds": 16,
+        "power": 3
+      },
+      {
+        "id": "coolant.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Spring Water": 1,
+          "Pipe": 1
+        },
+        "outputs": {
+          "Coolant": 1
+        },
+        "baseSeconds": 13,
+        "power": 4
+      },
+      {
+        "id": "coolant.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems",
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Spring Water": 2,
+          "Lime": 1
+        },
+        "outputs": {
+          "Coolant": 2
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "valve.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems",
+          "Smelting"
+        ],
+        "inputs": {
+          "Pipe": 1,
+          "Iron Ingot": 1
+        },
+        "outputs": {
+          "Valve": 1
+        },
+        "baseSeconds": 14,
+        "power": 4
+      },
+      {
+        "id": "valve.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems",
+          "Mass Production",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Pipe": 2,
+          "Steel": 1
+        },
+        "outputs": {
+          "Valve": 3
+        },
+        "baseSeconds": 25,
+        "power": 7
+      },
+      {
+        "id": "hydraulic_ram.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Valve": 1,
+          "Coolant": 1
+        },
+        "outputs": {
+          "Hydraulic Ram": 1
+        },
+        "baseSeconds": 15,
+        "power": 4
+      },
+      {
+        "id": "filter.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Pipe": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Filter": 1
+        },
+        "baseSeconds": 16,
+        "power": 4
+      },
+      {
+        "id": "filter.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Smelting"
+        ],
+        "inputs": {
+          "Charcoal": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Filter": 2
+        },
+        "baseSeconds": 20,
+        "power": 6
+      },
+      {
+        "id": "distillate.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Filter": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Distillate": 1
+        },
+        "baseSeconds": 17,
+        "power": 4
+      },
+      {
+        "id": "distillate.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Fluid Systems",
+          "Industrial Chemistry",
+          "Mining"
+        ],
+        "inputs": {
+          "Spring Water": 2,
+          "Salt": 1
+        },
+        "outputs": {
+          "Distillate": 2
+        },
+        "baseSeconds": 21,
+        "power": 6
+      },
+      {
+        "id": "lime.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Rubble": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Lime": 1
+        },
+        "baseSeconds": 12,
+        "power": 4
+      },
+      {
+        "id": "concrete.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Lime": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Concrete": 1
+        },
+        "baseSeconds": 13,
+        "power": 4
+      },
+      {
+        "id": "concrete.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Rubble": 1,
+          "Clay": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Concrete": 2
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "dye.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Flax": 1,
+          "Lime": 1
+        },
+        "outputs": {
+          "Dye": 1
+        },
+        "baseSeconds": 14,
+        "power": 4
+      },
+      {
+        "id": "dye.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry",
+          "Waterpower"
+        ],
+        "inputs": {
+          "Flax": 2,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Dye": 2
+        },
+        "baseSeconds": 18,
+        "power": 3
+      },
+      {
+        "id": "reagent.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Lime": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Reagent": 1
+        },
+        "baseSeconds": 15,
+        "power": 4
+      },
+      {
+        "id": "reagent.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry",
+          "Mining"
+        ],
+        "inputs": {
+          "Salt": 1,
+          "Lime": 1
+        },
+        "outputs": {
+          "Reagent": 2
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "elixir.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Reagent": 1,
+          "Offering": 1
+        },
+        "outputs": {
+          "Elixir": 1
+        },
+        "baseSeconds": 16,
+        "power": 4
+      },
+      {
+        "id": "elixir.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry",
+          "Industrial Agriculture"
+        ],
+        "inputs": {
+          "Incense": 1,
+          "Spring Water": 1,
+          "Reagent": 1
+        },
+        "outputs": {
+          "Elixir": 2
+        },
+        "baseSeconds": 20,
+        "power": 6
+      },
+      {
+        "id": "solvent.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Reagent": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Solvent": 1
+        },
+        "baseSeconds": 17,
+        "power": 4
+      },
+      {
+        "id": "stone_mold.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing"
+        ],
+        "inputs": {
+          "Cut Stone": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Stone Mold": 1
+        },
+        "baseSeconds": 12,
+        "power": 4
+      },
+      {
+        "id": "casting.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Smelting"
+        ],
+        "inputs": {
+          "Stone Mold": 1,
+          "Iron Ingot": 1
+        },
+        "outputs": {
+          "Casting": 1
+        },
+        "baseSeconds": 13,
+        "power": 4
+      },
+      {
+        "id": "casting.salvage",
+        "method": "salvage",
+        "label": "Reclaimed feedstock",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Scrap": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Casting": 1
+        },
+        "baseSeconds": 19,
+        "power": 2
+      },
+      {
+        "id": "girder.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Casting": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Girder": 1
+        },
+        "baseSeconds": 14,
+        "power": 4
+      },
+      {
+        "id": "girder.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Composite Materials",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Smart Alloy": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Girder": 2
+        },
+        "baseSeconds": 17,
+        "power": 6
+      },
+      {
+        "id": "turbine.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Girder": 1,
+          "Pump": 1
+        },
+        "outputs": {
+          "Turbine": 1
+        },
+        "baseSeconds": 15,
+        "power": 4
+      },
+      {
+        "id": "turbine.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Composite Materials",
+          "Precision Crafting",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Carbon Mesh": 1,
+          "Bearings": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Turbine": 2
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "pile_driver.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Stone Mold": 1,
+          "Frame": 1
+        },
+        "outputs": {
+          "Pile Driver": 1
+        },
+        "baseSeconds": 16,
+        "power": 4
+      },
+      {
+        "id": "freight_lift.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Heavy Manufacturing",
+          "Warehousing"
+        ],
+        "inputs": {
+          "Casting": 1,
+          "Crate": 1
+        },
+        "outputs": {
+          "Freight Lift": 1
+        },
+        "baseSeconds": 17,
+        "power": 4
+      },
+      {
+        "id": "pattern.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production"
+        ],
+        "inputs": {
+          "Linen": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Pattern": 1
+        },
+        "baseSeconds": 12,
+        "power": 4
+      },
+      {
+        "id": "jig.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production"
+        ],
+        "inputs": {
+          "Pattern": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Jig": 1
+        },
+        "baseSeconds": 13,
+        "power": 4
+      },
+      {
+        "id": "spare_parts.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Jig": 1,
+          "Gear": 1
+        },
+        "outputs": {
+          "Spare Parts": 1
+        },
+        "baseSeconds": 14,
+        "power": 4
+      },
+      {
+        "id": "spare_parts.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Iron Plate": 1,
+          "Gear": 2
+        },
+        "outputs": {
+          "Spare Parts": 3
+        },
+        "baseSeconds": 25,
+        "power": 7
+      },
+      {
+        "id": "die.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Jig": 1,
+          "Iron Plate": 1
+        },
+        "outputs": {
+          "Die": 1
+        },
+        "baseSeconds": 15,
+        "power": 4
+      },
+      {
+        "id": "die.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production",
+          "Advanced Metallurgy",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Steel": 1,
+          "Iron Plate": 2
+        },
+        "outputs": {
+          "Die": 3
+        },
+        "baseSeconds": 27,
+        "power": 7
+      },
+      {
+        "id": "stamped_case.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Die": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Stamped Case": 1
+        },
+        "baseSeconds": 16,
+        "power": 4
+      },
+      {
+        "id": "stamped_case.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production",
+          "Composite Materials"
+        ],
+        "inputs": {
+          "Laminate": 1,
+          "Carbon Mesh": 1
+        },
+        "outputs": {
+          "Stamped Case": 2
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "printing_plate.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Mass Production",
+          "Smelting"
+        ],
+        "inputs": {
+          "Pattern": 1,
+          "Bronze": 1
+        },
+        "outputs": {
+          "Printing Plate": 1
+        },
+        "baseSeconds": 17,
+        "power": 4
+      },
+      {
+        "id": "insulator.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering"
+        ],
+        "inputs": {
+          "Brick": 1,
+          "Linen": 1
+        },
+        "outputs": {
+          "Insulator": 1
+        },
+        "baseSeconds": 13,
+        "power": 5
+      },
+      {
+        "id": "insulator.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering",
+          "Composite Materials"
+        ],
+        "inputs": {
+          "Ceramic Matrix": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Insulator": 2
+        },
+        "baseSeconds": 16,
+        "power": 7
+      },
+      {
+        "id": "coil.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Insulator": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Coil": 1
+        },
+        "baseSeconds": 14,
+        "power": 5
+      },
+      {
+        "id": "motor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Coil": 1,
+          "Gear": 1
+        },
+        "outputs": {
+          "Motor": 1
+        },
+        "baseSeconds": 15,
+        "power": 5
+      },
+      {
+        "id": "motor.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering",
+          "Mass Production",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Coil": 2,
+          "Bearings": 1
+        },
+        "outputs": {
+          "Motor": 3
+        },
+        "baseSeconds": 27,
+        "power": 8
+      },
+      {
+        "id": "motor.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering",
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Coil": 1
+        },
+        "outputs": {
+          "Motor": 2
+        },
+        "baseSeconds": 14,
+        "power": 13
+      },
+      {
+        "id": "battery.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering",
+          "Mining"
+        ],
+        "inputs": {
+          "Coil": 1,
+          "Salt": 1
+        },
+        "outputs": {
+          "Battery": 1
+        },
+        "baseSeconds": 16,
+        "power": 5
+      },
+      {
+        "id": "relay.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Insulator": 1,
+          "Iron Plate": 1
+        },
+        "outputs": {
+          "Relay": 1
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "alternator.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Electrical Engineering"
+        ],
+        "inputs": {
+          "Motor": 1,
+          "Coil": 1
+        },
+        "outputs": {
+          "Alternator": 1
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "substrate.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry"
+        ],
+        "inputs": {
+          "Clay": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Substrate": 1
+        },
+        "baseSeconds": 13,
+        "power": 5
+      },
+      {
+        "id": "substrate.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Microelectronics",
+          "Smelting"
+        ],
+        "inputs": {
+          "Silica": 1,
+          "Glass": 1
+        },
+        "outputs": {
+          "Substrate": 2
+        },
+        "baseSeconds": 15,
+        "power": 8
+      },
+      {
+        "id": "etched_board.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Substrate": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Etched Board": 1
+        },
+        "baseSeconds": 14,
+        "power": 5
+      },
+      {
+        "id": "etched_board.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Microelectronics",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Silica": 1,
+          "Wire": 2
+        },
+        "outputs": {
+          "Etched Board": 2
+        },
+        "baseSeconds": 16,
+        "power": 8
+      },
+      {
+        "id": "circuits.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Etched Board": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Circuits": 1
+        },
+        "baseSeconds": 15,
+        "power": 5
+      },
+      {
+        "id": "circuits.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Microelectronics",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Wafer": 1,
+          "Fine Wire": 1
+        },
+        "outputs": {
+          "Circuits": 2
+        },
+        "baseSeconds": 17,
+        "power": 8
+      },
+      {
+        "id": "resistor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Mining"
+        ],
+        "inputs": {
+          "Substrate": 1,
+          "Coal": 1
+        },
+        "outputs": {
+          "Resistor": 1
+        },
+        "baseSeconds": 16,
+        "power": 5
+      },
+      {
+        "id": "resistor.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Microelectronics",
+          "Smelting"
+        ],
+        "inputs": {
+          "Silica": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Resistor": 2
+        },
+        "baseSeconds": 18,
+        "power": 8
+      },
+      {
+        "id": "capacitor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Resistor": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Capacitor": 1
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "capacitor.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Microelectronics",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Wafer": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Capacitor": 2
+        },
+        "baseSeconds": 20,
+        "power": 8
+      },
+      {
+        "id": "controller.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry"
+        ],
+        "inputs": {
+          "Circuits": 1,
+          "Capacitor": 1
+        },
+        "outputs": {
+          "Controller": 1
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "controller.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Microelectronics",
+          "Programmable Control"
+        ],
+        "inputs": {
+          "Chip": 1,
+          "Sensor": 1
+        },
+        "outputs": {
+          "Controller": 2
+        },
+        "baseSeconds": 21,
+        "power": 8
+      },
+      {
+        "id": "controller.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Circuitry",
+          "Quantum Computing"
+        ],
+        "inputs": {
+          "Quantum Dust": 1,
+          "Circuits": 1
+        },
+        "outputs": {
+          "Controller": 1
+        },
+        "baseSeconds": 10,
+        "power": 10
+      },
+      {
+        "id": "crude_oil.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Petroleum Processing"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Crude Oil": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "heavy_oil.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing"
+        ],
+        "inputs": {
+          "Crude Oil": 2
+        },
+        "outputs": {
+          "Heavy Oil": 1
+        },
+        "baseSeconds": 14,
+        "power": 5
+      },
+      {
+        "id": "lubricant.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing"
+        ],
+        "inputs": {
+          "Heavy Oil": 1
+        },
+        "outputs": {
+          "Lubricant": 1
+        },
+        "baseSeconds": 15,
+        "power": 5
+      },
+      {
+        "id": "lubricant.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing",
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Crude Oil": 1,
+          "Reagent": 1
+        },
+        "outputs": {
+          "Lubricant": 2
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "resin.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing"
+        ],
+        "inputs": {
+          "Crude Oil": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Resin": 1
+        },
+        "baseSeconds": 16,
+        "power": 5
+      },
+      {
+        "id": "resin.chemistry",
+        "method": "chemistry",
+        "label": "Chemical process",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing",
+          "Industrial Chemistry"
+        ],
+        "inputs": {
+          "Heavy Oil": 1,
+          "Lime": 1
+        },
+        "outputs": {
+          "Resin": 2
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "polymer.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing"
+        ],
+        "inputs": {
+          "Resin": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Polymer": 1
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "polymer.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing",
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Resin": 1
+        },
+        "outputs": {
+          "Polymer": 3
+        },
+        "baseSeconds": 29,
+        "power": 9
+      },
+      {
+        "id": "synthetic_silk.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing"
+        ],
+        "inputs": {
+          "Polymer": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Synthetic Silk": 1
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "synthetic_silk.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Petroleum Processing",
+          "Molecular Assembly",
+          "Composite Materials"
+        ],
+        "inputs": {
+          "Tissue": 1,
+          "Fiber": 1
+        },
+        "outputs": {
+          "Synthetic Silk": 3
+        },
+        "baseSeconds": 31,
+        "power": 9
+      },
+      {
+        "id": "punch_card.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control"
+        ],
+        "inputs": {
+          "Linen": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Punch Card": 1
+        },
+        "baseSeconds": 13,
+        "power": 5
+      },
+      {
+        "id": "program.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control"
+        ],
+        "inputs": {
+          "Punch Card": 2
+        },
+        "outputs": {
+          "Program": 1
+        },
+        "baseSeconds": 14,
+        "power": 5
+      },
+      {
+        "id": "sensor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Program": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Sensor": 1
+        },
+        "baseSeconds": 15,
+        "power": 5
+      },
+      {
+        "id": "sensor.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control",
+          "Quantum Computing",
+          "Mining",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Crystal": 1,
+          "Fine Wire": 1
+        },
+        "outputs": {
+          "Sensor": 1
+        },
+        "baseSeconds": 8,
+        "power": 10
+      },
+      {
+        "id": "regulator.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control",
+          "Circuitry"
+        ],
+        "inputs": {
+          "Sensor": 1,
+          "Circuits": 1
+        },
+        "outputs": {
+          "Regulator": 1
+        },
+        "baseSeconds": 16,
+        "power": 5
+      },
+      {
+        "id": "logic_gate.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control",
+          "Circuitry"
+        ],
+        "inputs": {
+          "Program": 1,
+          "Circuits": 1
+        },
+        "outputs": {
+          "Logic Gate": 1
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "logic_gate.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control",
+          "Microelectronics",
+          "Circuitry",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Etched Board": 1,
+          "Fine Wire": 1
+        },
+        "outputs": {
+          "Logic Gate": 2
+        },
+        "baseSeconds": 20,
+        "power": 8
+      },
+      {
+        "id": "sequencer.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Programmable Control"
+        ],
+        "inputs": {
+          "Logic Gate": 1,
+          "Sensor": 1
+        },
+        "outputs": {
+          "Sequencer": 1
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "gripper.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics"
+        ],
+        "inputs": {
+          "Planks": 1,
+          "Linen": 1
+        },
+        "outputs": {
+          "Gripper": 1
+        },
+        "baseSeconds": 13,
+        "power": 5
+      },
+      {
+        "id": "gripper.mass",
+        "method": "mass",
+        "label": "Assembly line",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics",
+          "Mass Production",
+          "Advanced Metallurgy",
+          "Conveyor Craft"
+        ],
+        "inputs": {
+          "Spring": 1,
+          "Slat": 2
+        },
+        "outputs": {
+          "Gripper": 3
+        },
+        "baseSeconds": 23,
+        "power": 8
+      },
+      {
+        "id": "actuator.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics",
+          "Electrical Engineering"
+        ],
+        "inputs": {
+          "Gripper": 1,
+          "Motor": 1
+        },
+        "outputs": {
+          "Actuator": 1
+        },
+        "baseSeconds": 14,
+        "power": 5
+      },
+      {
+        "id": "actuator.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics",
+          "Composite Materials",
+          "Electrical Engineering"
+        ],
+        "inputs": {
+          "Carbon Mesh": 1,
+          "Coil": 1
+        },
+        "outputs": {
+          "Actuator": 2
+        },
+        "baseSeconds": 17,
+        "power": 7
+      },
+      {
+        "id": "servo.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics",
+          "Programmable Control"
+        ],
+        "inputs": {
+          "Actuator": 1,
+          "Sensor": 1
+        },
+        "outputs": {
+          "Servo": 1
+        },
+        "baseSeconds": 15,
+        "power": 5
+      },
+      {
+        "id": "servo.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics",
+          "Composite Materials",
+          "Electrical Engineering",
+          "Programmable Control"
+        ],
+        "inputs": {
+          "Laminate": 1,
+          "Coil": 1,
+          "Sensor": 1
+        },
+        "outputs": {
+          "Servo": 2
+        },
+        "baseSeconds": 18,
+        "power": 7
+      },
+      {
+        "id": "courier.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics"
+        ],
+        "inputs": {
+          "Servo": 1,
+          "Gripper": 1
+        },
+        "outputs": {
+          "Courier": 1
+        },
+        "baseSeconds": 16,
+        "power": 5
+      },
+      {
+        "id": "drone_frame.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Gripper": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Drone Frame": 1
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "drone_frame.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics",
+          "Composite Materials",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Laminate": 1,
+          "Fasteners": 1
+        },
+        "outputs": {
+          "Drone Frame": 2
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "repair_drone.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Robotics"
+        ],
+        "inputs": {
+          "Drone Frame": 1,
+          "Servo": 1
+        },
+        "outputs": {
+          "Repair Drone": 1
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "salvage.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Brick": 1,
+          "Rubble": 1
+        },
+        "outputs": {
+          "Salvage": 1
+        },
+        "baseSeconds": 13,
+        "power": 5
+      },
+      {
+        "id": "scrap.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling",
+          "Mining"
+        ],
+        "inputs": {
+          "Salvage": 1,
+          "Iron Ore": 1
+        },
+        "outputs": {
+          "Scrap": 1
+        },
+        "baseSeconds": 14,
+        "power": 5
+      },
+      {
+        "id": "pulp.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Salvage": 1,
+          "Logs": 1
+        },
+        "outputs": {
+          "Pulp": 1
+        },
+        "baseSeconds": 15,
+        "power": 5
+      },
+      {
+        "id": "pulp.water",
+        "method": "water",
+        "label": "Water mill",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling",
+          "Waterpower"
+        ],
+        "inputs": {
+          "Logs": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Pulp": 2
+        },
+        "baseSeconds": 20,
+        "power": 4
+      },
+      {
+        "id": "recycled_sheet.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Pulp": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Recycled Sheet": 1
+        },
+        "baseSeconds": 16,
+        "power": 5
+      },
+      {
+        "id": "reclaimed_water.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Salvage": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Reclaimed Water": 1
+        },
+        "baseSeconds": 17,
+        "power": 5
+      },
+      {
+        "id": "catalyst.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Recycling"
+        ],
+        "inputs": {
+          "Reclaimed Water": 1,
+          "Scrap": 1
+        },
+        "outputs": {
+          "Catalyst": 1
+        },
+        "baseSeconds": 18,
+        "power": 5
+      },
+      {
+        "id": "silica.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Cut Stone": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Silica": 1
+        },
+        "baseSeconds": 14,
+        "power": 6
+      },
+      {
+        "id": "wafer.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Silica": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Wafer": 1
+        },
+        "baseSeconds": 15,
+        "power": 6
+      },
+      {
+        "id": "chip.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Wafer": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Chip": 1
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "processor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Circuitry"
+        ],
+        "inputs": {
+          "Chip": 1,
+          "Circuits": 1
+        },
+        "outputs": {
+          "Processor": 1
+        },
+        "baseSeconds": 17,
+        "power": 6
+      },
+      {
+        "id": "processor.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Chip": 2,
+          "Fine Wire": 1
+        },
+        "outputs": {
+          "Processor": 2
+        },
+        "baseSeconds": 20,
+        "power": 9
+      },
+      {
+        "id": "processor.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Chip": 1
+        },
+        "outputs": {
+          "Processor": 2
+        },
+        "baseSeconds": 15,
+        "power": 14
+      },
+      {
+        "id": "memory.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Chip": 2
+        },
+        "outputs": {
+          "Memory": 1
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "memory.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Circuitry"
+        ],
+        "inputs": {
+          "Wafer": 1,
+          "Circuits": 1
+        },
+        "outputs": {
+          "Memory": 2
+        },
+        "baseSeconds": 21,
+        "power": 9
+      },
+      {
+        "id": "memory.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Quantum Computing"
+        ],
+        "inputs": {
+          "Qubit": 1,
+          "Chip": 1
+        },
+        "outputs": {
+          "Memory": 1
+        },
+        "baseSeconds": 10,
+        "power": 11
+      },
+      {
+        "id": "optical_bus.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Wafer": 1,
+          "Lens": 1
+        },
+        "outputs": {
+          "Optical Bus": 1
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "optical_bus.micro",
+        "method": "micro",
+        "label": "Precision etching",
+        "device": "mill",
+        "requiresAll": [
+          "Microelectronics",
+          "Smelting",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Silica": 1,
+          "Glass": 1,
+          "Lens": 1
+        },
+        "outputs": {
+          "Optical Bus": 2
+        },
+        "baseSeconds": 22,
+        "power": 9
+      },
+      {
+        "id": "flexor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics"
+        ],
+        "inputs": {
+          "Linen": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Flexor": 1
+        },
+        "baseSeconds": 14,
+        "power": 6
+      },
+      {
+        "id": "synthetic_joint.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Flexor": 1,
+          "Gear": 1
+        },
+        "outputs": {
+          "Synthetic Joint": 1
+        },
+        "baseSeconds": 15,
+        "power": 6
+      },
+      {
+        "id": "synthetic_joint.composite",
+        "method": "composite",
+        "label": "Composite molding",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics",
+          "Composite Materials",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Laminate": 1,
+          "Bearings": 1
+        },
+        "outputs": {
+          "Synthetic Joint": 2
+        },
+        "baseSeconds": 18,
+        "power": 8
+      },
+      {
+        "id": "dexterous_hand.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics",
+          "Robotics"
+        ],
+        "inputs": {
+          "Synthetic Joint": 1,
+          "Servo": 1
+        },
+        "outputs": {
+          "Dexterous Hand": 1
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "autonomous_core.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics",
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Processor": 1,
+          "Memory": 1
+        },
+        "outputs": {
+          "Autonomous Core": 1
+        },
+        "baseSeconds": 17,
+        "power": 6
+      },
+      {
+        "id": "autonomous_core.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics",
+          "Quantum Computing",
+          "Circuitry"
+        ],
+        "inputs": {
+          "Entangled Pair": 1,
+          "Circuits": 1
+        },
+        "outputs": {
+          "Autonomous Core": 1
+        },
+        "baseSeconds": 10,
+        "power": 11
+      },
+      {
+        "id": "autonomous_core.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics",
+          "Matter Compilation",
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Processor": 1
+        },
+        "outputs": {
+          "Autonomous Core": 2
+        },
+        "baseSeconds": 15,
+        "power": 14
+      },
+      {
+        "id": "surveyor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics"
+        ],
+        "inputs": {
+          "Autonomous Core": 1,
+          "Dexterous Hand": 1
+        },
+        "outputs": {
+          "Surveyor": 1
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "caretaker.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Advanced Robotics"
+        ],
+        "inputs": {
+          "Autonomous Core": 1,
+          "Flexor": 1
+        },
+        "outputs": {
+          "Caretaker": 1
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "fiber.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Composite Materials"
+        ],
+        "inputs": {
+          "Flax": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Fiber": 1
+        },
+        "baseSeconds": 14,
+        "power": 6
+      },
+      {
+        "id": "carbon_mesh.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Composite Materials",
+          "Smelting"
+        ],
+        "inputs": {
+          "Fiber": 1,
+          "Charcoal": 1
+        },
+        "outputs": {
+          "Carbon Mesh": 1
+        },
+        "baseSeconds": 15,
+        "power": 6
+      },
+      {
+        "id": "laminate.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Composite Materials",
+          "Petroleum Processing"
+        ],
+        "inputs": {
+          "Fiber": 1,
+          "Resin": 1
+        },
+        "outputs": {
+          "Laminate": 1
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "ceramic_matrix.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Composite Materials"
+        ],
+        "inputs": {
+          "Fiber": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Ceramic Matrix": 1
+        },
+        "baseSeconds": 17,
+        "power": 6
+      },
+      {
+        "id": "aerogel.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Composite Materials",
+          "Smelting"
+        ],
+        "inputs": {
+          "Ceramic Matrix": 1,
+          "Glass": 1
+        },
+        "outputs": {
+          "Aerogel": 1
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "aerogel.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Composite Materials",
+          "Molecular Assembly",
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Silica": 1
+        },
+        "outputs": {
+          "Aerogel": 3
+        },
+        "baseSeconds": 31,
+        "power": 10
+      },
+      {
+        "id": "smart_alloy.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Composite Materials",
+          "Advanced Metallurgy"
+        ],
+        "inputs": {
+          "Laminate": 1,
+          "Steel": 1
+        },
+        "outputs": {
+          "Smart Alloy": 1
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "quantum_dust.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing"
+        ],
+        "inputs": {
+          "Clay": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Quantum Dust": 1
+        },
+        "baseSeconds": 14,
+        "power": 6
+      },
+      {
+        "id": "qubit.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Mining"
+        ],
+        "inputs": {
+          "Quantum Dust": 1,
+          "Crystal": 1
+        },
+        "outputs": {
+          "Qubit": 1
+        },
+        "baseSeconds": 15,
+        "power": 6
+      },
+      {
+        "id": "qubit.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Mining",
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Crystal": 1,
+          "Silica": 1
+        },
+        "outputs": {
+          "Qubit": 1
+        },
+        "baseSeconds": 8,
+        "power": 11
+      },
+      {
+        "id": "entangled_pair.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing"
+        ],
+        "inputs": {
+          "Qubit": 2
+        },
+        "outputs": {
+          "Entangled Pair": 1
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "quantum_core.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Entangled Pair": 1,
+          "Processor": 1
+        },
+        "outputs": {
+          "Quantum Core": 1
+        },
+        "baseSeconds": 17,
+        "power": 6
+      },
+      {
+        "id": "quantum_core.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Microelectronics"
+        ],
+        "inputs": {
+          "Entangled Pair": 1,
+          "Memory": 1
+        },
+        "outputs": {
+          "Quantum Core": 1
+        },
+        "baseSeconds": 10,
+        "power": 11
+      },
+      {
+        "id": "cryostat.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Fluid Systems"
+        ],
+        "inputs": {
+          "Quantum Dust": 1,
+          "Coolant": 1
+        },
+        "outputs": {
+          "Cryostat": 1
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "cryostat.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Smelting"
+        ],
+        "inputs": {
+          "Glass": 1,
+          "Quantum Dust": 1
+        },
+        "outputs": {
+          "Cryostat": 1
+        },
+        "baseSeconds": 10,
+        "power": 11
+      },
+      {
+        "id": "superconductor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Basic Manufacturing"
+        ],
+        "inputs": {
+          "Cryostat": 1,
+          "Wire": 1
+        },
+        "outputs": {
+          "Superconductor": 1
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "superconductor.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Quantum Computing",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Fine Wire": 1,
+          "Quantum Dust": 1
+        },
+        "outputs": {
+          "Superconductor": 1
+        },
+        "baseSeconds": 11,
+        "power": 11
+      },
+      {
+        "id": "star_sand.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Exotic Extraction"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Star Sand": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "sky_salt.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "gather",
+        "requiresAll": [
+          "Exotic Extraction"
+        ],
+        "inputs": {},
+        "outputs": {
+          "Sky Salt": 1
+        },
+        "baseSeconds": 6,
+        "power": 1
+      },
+      {
+        "id": "void_gem.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Exotic Extraction"
+        ],
+        "inputs": {
+          "Star Sand": 1,
+          "Sky Salt": 1
+        },
+        "outputs": {
+          "Void Gem": 1
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "flux.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Exotic Extraction"
+        ],
+        "inputs": {
+          "Sky Salt": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Flux": 1
+        },
+        "baseSeconds": 17,
+        "power": 6
+      },
+      {
+        "id": "stardust.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Exotic Extraction"
+        ],
+        "inputs": {
+          "Star Sand": 1,
+          "Flux": 1
+        },
+        "outputs": {
+          "Stardust": 1
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "stardust.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Exotic Extraction",
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Dust": 1,
+          "Star Sand": 1
+        },
+        "outputs": {
+          "Stardust": 2
+        },
+        "baseSeconds": 16,
+        "power": 14
+      },
+      {
+        "id": "sun_gold.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Exotic Extraction"
+        ],
+        "inputs": {
+          "Void Gem": 1,
+          "Star Sand": 1
+        },
+        "outputs": {
+          "Sun Gold": 1
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "model.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production"
+        ],
+        "inputs": {
+          "Brick": 1,
+          "Bread": 1
+        },
+        "outputs": {
+          "Model": 1
+        },
+        "baseSeconds": 14,
+        "power": 6
+      },
+      {
+        "id": "simulation.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production"
+        ],
+        "inputs": {
+          "Model": 2
+        },
+        "outputs": {
+          "Simulation": 1
+        },
+        "baseSeconds": 15,
+        "power": 6
+      },
+      {
+        "id": "simulation.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production",
+          "Quantum Computing"
+        ],
+        "inputs": {
+          "Qubit": 1,
+          "Model": 1
+        },
+        "outputs": {
+          "Simulation": 1
+        },
+        "baseSeconds": 8,
+        "power": 11
+      },
+      {
+        "id": "planner.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production",
+          "Programmable Control"
+        ],
+        "inputs": {
+          "Simulation": 1,
+          "Program": 1
+        },
+        "outputs": {
+          "Planner": 1
+        },
+        "baseSeconds": 16,
+        "power": 6
+      },
+      {
+        "id": "optical_brain.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Planner": 1,
+          "Lens": 1
+        },
+        "outputs": {
+          "Optical Brain": 1
+        },
+        "baseSeconds": 17,
+        "power": 6
+      },
+      {
+        "id": "optical_brain.quantum",
+        "method": "quantum",
+        "label": "Crystal channeling",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production",
+          "Quantum Computing",
+          "Precision Crafting"
+        ],
+        "inputs": {
+          "Qubit": 1,
+          "Lens": 1
+        },
+        "outputs": {
+          "Optical Brain": 1
+        },
+        "baseSeconds": 10,
+        "power": 11
+      },
+      {
+        "id": "constructor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production",
+          "Advanced Robotics"
+        ],
+        "inputs": {
+          "Optical Brain": 1,
+          "Autonomous Core": 1
+        },
+        "outputs": {
+          "Constructor": 1
+        },
+        "baseSeconds": 18,
+        "power": 6
+      },
+      {
+        "id": "seed_factory.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Autonomous Production"
+        ],
+        "inputs": {
+          "Constructor": 1,
+          "Model": 1
+        },
+        "outputs": {
+          "Seed Factory": 1
+        },
+        "baseSeconds": 19,
+        "power": 6
+      },
+      {
+        "id": "matter_dust.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Rubble": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Matter Dust": 1
+        },
+        "baseSeconds": 15,
+        "power": 7
+      },
+      {
+        "id": "matter_lattice.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Dust": 2
+        },
+        "outputs": {
+          "Matter Lattice": 1
+        },
+        "baseSeconds": 16,
+        "power": 7
+      },
+      {
+        "id": "matter_lattice.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Matter Compilation",
+          "Exotic Extraction"
+        ],
+        "inputs": {
+          "Matter Dust": 1,
+          "Star Sand": 1
+        },
+        "outputs": {
+          "Matter Lattice": 2
+        },
+        "baseSeconds": 14,
+        "power": 15
+      },
+      {
+        "id": "blueprint_thread.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Blueprint Thread": 1
+        },
+        "baseSeconds": 17,
+        "power": 7
+      },
+      {
+        "id": "pattern_cube.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Pattern Cube": 1
+        },
+        "baseSeconds": 18,
+        "power": 7
+      },
+      {
+        "id": "atom_ink.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Dust": 1,
+          "Linen": 1
+        },
+        "outputs": {
+          "Atom Ink": 1
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "world_seed.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Pattern Cube": 1,
+          "Atom Ink": 1
+        },
+        "outputs": {
+          "World Seed": 1
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "cell.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Flax": 1,
+          "Wild Grain": 1
+        },
+        "outputs": {
+          "Cell": 1
+        },
+        "baseSeconds": 15,
+        "power": 7
+      },
+      {
+        "id": "tissue.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 2
+        },
+        "outputs": {
+          "Tissue": 1
+        },
+        "baseSeconds": 16,
+        "power": 7
+      },
+      {
+        "id": "cultured_feast.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Tissue": 1,
+          "Bread": 1
+        },
+        "outputs": {
+          "Cultured Feast": 1
+        },
+        "baseSeconds": 17,
+        "power": 7
+      },
+      {
+        "id": "cultured_feast.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly",
+          "Industrial Agriculture",
+          "Mining"
+        ],
+        "inputs": {
+          "Tissue": 1,
+          "Fruit": 1,
+          "Salt": 1
+        },
+        "outputs": {
+          "Cultured Feast": 3
+        },
+        "baseSeconds": 29,
+        "power": 11
+      },
+      {
+        "id": "living_wood.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Tissue": 1,
+          "Logs": 1
+        },
+        "outputs": {
+          "Living Wood": 1
+        },
+        "baseSeconds": 18,
+        "power": 7
+      },
+      {
+        "id": "living_wood.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Logs": 2
+        },
+        "outputs": {
+          "Living Wood": 3
+        },
+        "baseSeconds": 31,
+        "power": 11
+      },
+      {
+        "id": "living_stone.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Tissue": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Living Stone": 1
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "living_stone.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Rubble": 2
+        },
+        "outputs": {
+          "Living Stone": 3
+        },
+        "baseSeconds": 32,
+        "power": 11
+      },
+      {
+        "id": "healing_mist.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Cell": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Healing Mist": 1
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "healing_mist.molecular",
+        "method": "molecular",
+        "label": "Cell culture",
+        "device": "mill",
+        "requiresAll": [
+          "Molecular Assembly"
+        ],
+        "inputs": {
+          "Tissue": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Healing Mist": 3
+        },
+        "baseSeconds": 34,
+        "power": 11
+      },
+      {
+        "id": "waystone.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Infinite Logistics"
+        ],
+        "inputs": {
+          "Cut Stone": 1,
+          "Linen": 1
+        },
+        "outputs": {
+          "Waystone": 1
+        },
+        "baseSeconds": 15,
+        "power": 7
+      },
+      {
+        "id": "warp_key.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Infinite Logistics"
+        ],
+        "inputs": {
+          "Waystone": 1,
+          "Offering": 1
+        },
+        "outputs": {
+          "Warp Key": 1
+        },
+        "baseSeconds": 16,
+        "power": 7
+      },
+      {
+        "id": "folded_space.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Infinite Logistics"
+        ],
+        "inputs": {
+          "Warp Key": 1,
+          "Waystone": 1
+        },
+        "outputs": {
+          "Folded Space": 1
+        },
+        "baseSeconds": 17,
+        "power": 7
+      },
+      {
+        "id": "gate_frame.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Infinite Logistics",
+          "Mechanical Assembly"
+        ],
+        "inputs": {
+          "Folded Space": 1,
+          "Frame": 1
+        },
+        "outputs": {
+          "Gate Frame": 1
+        },
+        "baseSeconds": 18,
+        "power": 7
+      },
+      {
+        "id": "gate_frame.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Infinite Logistics",
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Waystone": 1
+        },
+        "outputs": {
+          "Gate Frame": 2
+        },
+        "baseSeconds": 16,
+        "power": 15
+      },
+      {
+        "id": "portal.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Infinite Logistics"
+        ],
+        "inputs": {
+          "Gate Frame": 1,
+          "Warp Key": 1
+        },
+        "outputs": {
+          "Portal": 1
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "infinite_cache.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Infinite Logistics",
+          "Warehousing"
+        ],
+        "inputs": {
+          "Portal": 1,
+          "Crate": 1
+        },
+        "outputs": {
+          "Infinite Cache": 1
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "sunseed.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Stellar Energy"
+        ],
+        "inputs": {
+          "Spring Water": 1,
+          "Brick": 1
+        },
+        "outputs": {
+          "Sunseed": 1
+        },
+        "baseSeconds": 15,
+        "power": 7
+      },
+      {
+        "id": "radiant_cell.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Stellar Energy"
+        ],
+        "inputs": {
+          "Sunseed": 2
+        },
+        "outputs": {
+          "Radiant Cell": 1
+        },
+        "baseSeconds": 16,
+        "power": 7
+      },
+      {
+        "id": "star_mirror.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Stellar Energy",
+          "Smelting"
+        ],
+        "inputs": {
+          "Sunseed": 1,
+          "Glass": 1
+        },
+        "outputs": {
+          "Star Mirror": 1
+        },
+        "baseSeconds": 17,
+        "power": 7
+      },
+      {
+        "id": "plasma.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Stellar Energy"
+        ],
+        "inputs": {
+          "Radiant Cell": 1,
+          "Spring Water": 1
+        },
+        "outputs": {
+          "Plasma": 1
+        },
+        "baseSeconds": 18,
+        "power": 7
+      },
+      {
+        "id": "star_engine.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Stellar Energy",
+          "Electrical Engineering"
+        ],
+        "inputs": {
+          "Plasma": 1,
+          "Motor": 1
+        },
+        "outputs": {
+          "Star Engine": 1
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "star_engine.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Stellar Energy",
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Radiant Cell": 1
+        },
+        "outputs": {
+          "Star Engine": 2
+        },
+        "baseSeconds": 17,
+        "power": 15
+      },
+      {
+        "id": "orbital_choir.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Stellar Energy"
+        ],
+        "inputs": {
+          "Star Mirror": 1,
+          "Offering": 1
+        },
+        "outputs": {
+          "Orbital Choir": 1
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "reality_shard.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering"
+        ],
+        "inputs": {
+          "Offering": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Reality Shard": 1
+        },
+        "baseSeconds": 15,
+        "power": 7
+      },
+      {
+        "id": "phase_glass.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering"
+        ],
+        "inputs": {
+          "Reality Shard": 1,
+          "Clay": 1
+        },
+        "outputs": {
+          "Phase Glass": 1
+        },
+        "baseSeconds": 16,
+        "power": 7
+      },
+      {
+        "id": "phase_glass.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering",
+          "Matter Compilation",
+          "Smelting"
+        ],
+        "inputs": {
+          "Matter Dust": 1,
+          "Glass": 1
+        },
+        "outputs": {
+          "Phase Glass": 2
+        },
+        "baseSeconds": 14,
+        "power": 15
+      },
+      {
+        "id": "time_thread.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering"
+        ],
+        "inputs": {
+          "Reality Shard": 1,
+          "Flax": 1
+        },
+        "outputs": {
+          "Time Thread": 1
+        },
+        "baseSeconds": 17,
+        "power": 7
+      },
+      {
+        "id": "time_thread.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering",
+          "Matter Compilation",
+          "Mining"
+        ],
+        "inputs": {
+          "Blueprint Thread": 1,
+          "Crystal": 1
+        },
+        "outputs": {
+          "Time Thread": 2
+        },
+        "baseSeconds": 15,
+        "power": 15
+      },
+      {
+        "id": "reality_anchor.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering"
+        ],
+        "inputs": {
+          "Phase Glass": 1,
+          "Time Thread": 1
+        },
+        "outputs": {
+          "Reality Anchor": 1
+        },
+        "baseSeconds": 18,
+        "power": 7
+      },
+      {
+        "id": "reality_anchor.compile",
+        "method": "compile",
+        "label": "Matter printing",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering",
+          "Matter Compilation"
+        ],
+        "inputs": {
+          "Matter Lattice": 1,
+          "Reality Shard": 1
+        },
+        "outputs": {
+          "Reality Anchor": 2
+        },
+        "baseSeconds": 16,
+        "power": 15
+      },
+      {
+        "id": "chronicle.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering"
+        ],
+        "inputs": {
+          "Time Thread": 1,
+          "Linen": 1
+        },
+        "outputs": {
+          "Chronicle": 1
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "horizon.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Reality Engineering"
+        ],
+        "inputs": {
+          "Reality Anchor": 1,
+          "Chronicle": 1
+        },
+        "outputs": {
+          "Horizon": 1
+        },
+        "baseSeconds": 20,
+        "power": 7
+      },
+      {
+        "id": "keystone.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Ascension"
+        ],
+        "inputs": {
+          "Brick": 1,
+          "Offering": 1
+        },
+        "outputs": {
+          "Keystone": 1
+        },
+        "baseSeconds": 15,
+        "power": 7
+      },
+      {
+        "id": "crown_mold.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Ascension"
+        ],
+        "inputs": {
+          "Keystone": 1,
+          "Cut Stone": 1
+        },
+        "outputs": {
+          "Crown Mold": 1
+        },
+        "baseSeconds": 16,
+        "power": 7
+      },
+      {
+        "id": "sky_palace.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Ascension"
+        ],
+        "inputs": {
+          "Crown Mold": 1,
+          "Planks": 1
+        },
+        "outputs": {
+          "Sky Palace": 1
+        },
+        "baseSeconds": 17,
+        "power": 7
+      },
+      {
+        "id": "throne.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Ascension"
+        ],
+        "inputs": {
+          "Sky Palace": 1,
+          "Keystone": 1
+        },
+        "outputs": {
+          "Throne": 1
+        },
+        "baseSeconds": 18,
+        "power": 7
+      },
+      {
+        "id": "celestial_crown.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Ascension"
+        ],
+        "inputs": {
+          "Throne": 1,
+          "Crown Mold": 1
+        },
+        "outputs": {
+          "Celestial Crown": 1
+        },
+        "baseSeconds": 19,
+        "power": 7
+      },
+      {
+        "id": "ascendant_seal.standard",
+        "method": "",
+        "label": "Standard",
+        "device": "mill",
+        "requiresAll": [
+          "Industrial Ascension",
+          "Reality Engineering"
+        ],
+        "inputs": {
+          "Celestial Crown": 1,
+          "Reality Anchor": 1
+        },
+        "outputs": {
+          "Ascendant Seal": 1
+        },
+        "baseSeconds": 20,
+        "power": 7
+      }
+    ]
+  }
+}

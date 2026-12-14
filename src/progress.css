@@ -1,0 +1,273 @@
+.scholar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.scholar .scholar-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  position: relative;
+}
+.scholar .scholar-nav button,
+.scholar .ages button {
+  padding: 3px 0;
+  min-width: 0;
+  min-height: 44px;
+  font-size: 12px;
+}
+.scholar .scholar-nav button {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.scholar button[aria-pressed='true'] {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: linear-gradient(#bd945128, #bd945110);
+}
+.scholar .scholar-bright {
+  color: var(--gold);
+}
+.scholar .ages {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3px;
+}
+.scholar .ages button {
+  font-size: 14px;
+  gap: 3px;
+}
+.scholar .ages button[aria-pressed='false']:has(svg) {
+  color: var(--dim);
+}
+.scholar .scholar-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold);
+}
+.scholar section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+.scholar :is(h3, p) {
+  margin: 0;
+}
+.scholar .scholar-card {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+}
+.scholar .scholar-card + .scholar-card {
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+}
+.scholar .scholar-details {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.scholar .scholar-details small {
+  display: block;
+}
+.scholar .scholar-details b {
+  font-size: 14px;
+}
+.scholar .scholar-card button {
+  font-size: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px 8px;
+}
+.scholar .scholar-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 70px;
+}
+.scholar summary {
+  cursor: pointer;
+  min-height: 40px;
+  line-height: 1.45;
+  padding: 10px 0;
+}
+.scholar .scholar-meter {
+  height: 7px;
+  width: 100%;
+  border-radius: 4px;
+  background: #07121d;
+  overflow: hidden;
+}
+.scholar .scholar-meter span {
+  height: 100%;
+  display: block;
+  background: linear-gradient(90deg, #ab7435, var(--gold));
+  border-radius: 4px;
+}
+.scholar .scholar-result {
+  background: linear-gradient(135deg, #be8a372a, #1d354e66);
+  border-color: var(--gold);
+}
+.scholar .scholar-cost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-variant-numeric: tabular-nums;
+}
+.scholar .scholar-winner {
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  color: var(--gold);
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+.scholar .scholar-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.scholar .scholar-summary > * {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.scholar .scholar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.scholar .scholar-tiny {
+  font-size: 12px;
+}
+.scholar .scholar-tabs {
+  display: flex;
+  overflow: auto;
+  gap: 5px;
+}
+.scholar .scholar-tabs button {
+  font-size: 12px;
+  flex: 1;
+}
+.scholar select {
+  width: 100%;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+.scholar option {
+  background: var(--panel);
+  color: var(--ink);
+}
+.scholar .scholar-content {
+  display: contents;
+}
+.realm-map {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.realm-sky {
+  position: relative;
+  aspect-ratio: 320/292;
+  border: 1px solid #b38c4e88;
+  border-radius: 8px;
+  background: #082c3b;
+  overflow: hidden;
+  margin-inline: -5px;
+}
+.realm-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.scholar .realm-sky button.realm-hex {
+  position: absolute;
+  width: 17%;
+  height: 18%;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  min-height: 44px;
+  min-width: 44px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 25px;
+  display: grid;
+  place-items: center;
+}
+.realm-sky button.realm-hex:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -1px;
+}
+.realm-hex .sprite {
+  transform: translateY(-10%);
+  filter: drop-shadow(0 4px 3px #060c17b0);
+}
+.realm-hex .realm-spot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  height: 20px;
+  width: 20px;
+  background: #0a2331;
+  color: var(--gold);
+  border-radius: 100%;
+  border: 1px solid #e2c380;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  box-shadow: 0 2px 4px #18334277;
+}
+.realm-hex .realm-spot.waiting {
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  height: 28px;
+  width: 28px;
+  font-size: 14px;
+}
+.realm-hex[aria-pressed='true'] .realm-spot {
+  background: var(--gold);
+  color: #0e2739;
+}
+.realm-map .realm-plans {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.realm-map .realm-plans button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  padding: 7px;
+  gap: 8px;
+}
+.realm-map .realm-plans b {
+  font-size: 13px;
+}
+.realm-map .realm-task {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 9px 0;
+  border-block: 1px solid var(--line);
+}
+.realm-map .scholar-row .scholar-name {
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.realm-map button {
+  font-size: 13px;
+}

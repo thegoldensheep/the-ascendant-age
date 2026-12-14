@@ -1,0 +1,2517 @@
+{
+  "version": 1,
+  "family": "spell-examples",
+  "source": [
+    "src/magicLore.ts",
+    "src/magic.ts"
+  ],
+  "data": {
+    "reference": "Generated combinations at zero favor without other buffs. Echo -1 denotes a single patron. A player must acquire the indicated patrons.",
+    "spells": [
+      {
+        "id": "0/-1/0/0/1/30/0",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 0,
+          "target": 0,
+          "modifier": 0,
+          "duration": 30,
+          "level": 1
+        },
+        "base": {
+          "name": "Life Blessing · Households",
+          "cost": 6,
+          "seconds": 30,
+          "strain": 4,
+          "gifts": {
+            "growth": 0.144
+          }
+        }
+      },
+      {
+        "id": "0/-1/1/1/2/60/1",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 1,
+          "target": 1,
+          "modifier": 1,
+          "duration": 60,
+          "level": 2
+        },
+        "base": {
+          "name": "Life Curse · Workshops",
+          "cost": 24,
+          "seconds": 60,
+          "strain": 11,
+          "gifts": {
+            "growth": 0.13824,
+            "army": 0.09676799999999999,
+            "industry": 0.09676799999999999
+          }
+        }
+      },
+      {
+        "id": "0/-1/2/2/3/120/2",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 2,
+          "target": 2,
+          "modifier": 2,
+          "duration": 120,
+          "level": 3
+        },
+        "base": {
+          "name": "Life Aura · Formations",
+          "cost": 129,
+          "seconds": 102,
+          "strain": 22,
+          "gifts": {
+            "growth": 0.3348,
+            "devotion": 0.23435999999999998,
+            "army": 0.23435999999999998
+          }
+        }
+      },
+      {
+        "id": "0/-1/3/3/4/300/3",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 3,
+          "target": 3,
+          "modifier": 3,
+          "duration": 300,
+          "level": 4
+        },
+        "base": {
+          "name": "Life Transformation · Emissaries",
+          "cost": 322,
+          "seconds": 300,
+          "strain": 5,
+          "gifts": {
+            "growth": 0.27,
+            "industry": 0.189,
+            "diplomacy": 0.189
+          }
+        }
+      },
+      {
+        "id": "0/-1/4/4/5/30/4",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 4,
+          "target": 4,
+          "modifier": 4,
+          "duration": 30,
+          "level": 5
+        },
+        "base": {
+          "name": "Life Summoning · Pilgrims",
+          "cost": 80,
+          "seconds": 50,
+          "strain": 20,
+          "gifts": {
+            "growth": 0.35235,
+            "essence": 0.24664499999999998,
+            "mission": 0.24664499999999998
+          }
+        }
+      },
+      {
+        "id": "0/-1/5/5/1/60/5",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 5,
+          "target": 5,
+          "modifier": 5,
+          "duration": 60,
+          "level": 1
+        },
+        "base": {
+          "name": "Life Ward · Shrines",
+          "cost": 7,
+          "seconds": 30,
+          "strain": 4,
+          "gifts": {
+            "growth": 0.078,
+            "calm": 0.054599999999999996,
+            "mana": 0.054599999999999996
+          }
+        }
+      },
+      {
+        "id": "0/-1/6/6/2/120/6",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 6,
+          "target": 6,
+          "modifier": 6,
+          "duration": 120,
+          "level": 2
+        },
+        "base": {
+          "name": "Life Conjuration · Clergy",
+          "cost": 59,
+          "seconds": 132,
+          "strain": 6,
+          "gifts": {
+            "growth": 0.132,
+            "mana": 0.0924,
+            "devotion": 0.0924
+          }
+        }
+      },
+      {
+        "id": "0/-1/7/0/3/300/7",
+        "weave": {
+          "god": 0,
+          "echo": -1,
+          "form": 7,
+          "target": 0,
+          "modifier": 7,
+          "duration": 300,
+          "level": 3
+        },
+        "base": {
+          "name": "Life Revelation · Households",
+          "cost": 146,
+          "seconds": 300,
+          "strain": 36,
+          "gifts": {
+            "growth": 0.5102549999999999,
+            "ritual": 0.21010499999999996
+          }
+        }
+      },
+      {
+        "id": "0/1/0/1/4/30/8",
+        "weave": {
+          "god": 0,
+          "echo": 1,
+          "form": 0,
+          "target": 1,
+          "modifier": 8,
+          "duration": 30,
+          "level": 4
+        },
+        "base": {
+          "name": "Life & Flame Blessing · Workshops",
+          "cost": 78,
+          "seconds": 30,
+          "strain": 19,
+          "gifts": {
+            "growth": 0.6911999999999999,
+            "industry": 0.41759999999999997
+          }
+        }
+      },
+      {
+        "id": "1/-1/0/1/1/60/3",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 0,
+          "target": 1,
+          "modifier": 3,
+          "duration": 60,
+          "level": 1
+        },
+        "base": {
+          "name": "Flame Blessing · Workshops",
+          "cost": 14,
+          "seconds": 60,
+          "strain": 2,
+          "gifts": {
+            "industry": 0.11016,
+            "growth": 0.04536
+          }
+        }
+      },
+      {
+        "id": "1/-1/1/2/2/120/4",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 1,
+          "target": 2,
+          "modifier": 4,
+          "duration": 120,
+          "level": 2
+        },
+        "base": {
+          "name": "Flame Curse · Formations",
+          "cost": 74,
+          "seconds": 198,
+          "strain": 8,
+          "gifts": {
+            "industry": 0.15552,
+            "army": 0.21772799999999998
+          }
+        }
+      },
+      {
+        "id": "1/-1/2/3/3/300/5",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 2,
+          "target": 3,
+          "modifier": 5,
+          "duration": 300,
+          "level": 3
+        },
+        "base": {
+          "name": "Flame Aura · Emissaries",
+          "cost": 115,
+          "seconds": 150,
+          "strain": 11,
+          "gifts": {
+            "industry": 0.23399999999999999,
+            "devotion": 0.16379999999999997,
+            "diplomacy": 0.16379999999999997
+          }
+        }
+      },
+      {
+        "id": "1/-1/3/4/4/30/6",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 3,
+          "target": 4,
+          "modifier": 6,
+          "duration": 30,
+          "level": 4
+        },
+        "base": {
+          "name": "Flame Transformation · Pilgrims",
+          "cost": 56,
+          "seconds": 33,
+          "strain": 12,
+          "gifts": {
+            "industry": 0.5049000000000001,
+            "mission": 0.20790000000000003
+          }
+        }
+      },
+      {
+        "id": "1/-1/4/5/5/60/7",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 4,
+          "target": 5,
+          "modifier": 7,
+          "duration": 60,
+          "level": 5
+        },
+        "base": {
+          "name": "Flame Summoning · Shrines",
+          "cost": 106,
+          "seconds": 60,
+          "strain": 60,
+          "gifts": {
+            "industry": 0.63075,
+            "essence": 0.441525,
+            "mana": 0.441525
+          }
+        }
+      },
+      {
+        "id": "1/-1/5/6/1/120/8",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 5,
+          "target": 6,
+          "modifier": 8,
+          "duration": 120,
+          "level": 1
+        },
+        "base": {
+          "name": "Flame Ward · Clergy",
+          "cost": 19,
+          "seconds": 120,
+          "strain": 4,
+          "gifts": {
+            "industry": 0.06,
+            "calm": 0.041999999999999996,
+            "devotion": 0.041999999999999996,
+            "growth": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "1/-1/6/0/2/300/9",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 6,
+          "target": 0,
+          "modifier": 9,
+          "duration": 300,
+          "level": 2
+        },
+        "base": {
+          "name": "Flame Conjuration · Households",
+          "cost": 112,
+          "seconds": 300,
+          "strain": 8,
+          "gifts": {
+            "industry": 0.204,
+            "mana": 0.08399999999999999,
+            "growth": 0.08399999999999999
+          }
+        }
+      },
+      {
+        "id": "1/-1/7/1/3/30/10",
+        "weave": {
+          "god": 1,
+          "echo": -1,
+          "form": 7,
+          "target": 1,
+          "modifier": 10,
+          "duration": 30,
+          "level": 3
+        },
+        "base": {
+          "name": "Flame Revelation · Workshops",
+          "cost": 44,
+          "seconds": 30,
+          "strain": 12,
+          "gifts": {
+            "industry": 0.42228,
+            "ritual": 0.17387999999999998,
+            "army": 0.17387999999999998
+          }
+        }
+      },
+      {
+        "id": "1/2/0/2/4/60/11",
+        "weave": {
+          "god": 1,
+          "echo": 2,
+          "form": 0,
+          "target": 2,
+          "modifier": 11,
+          "duration": 60,
+          "level": 4
+        },
+        "base": {
+          "name": "Flame & Tide Blessing · Formations",
+          "cost": 131,
+          "seconds": 60,
+          "strain": 19,
+          "gifts": {
+            "industry": 0.288,
+            "mana": 0.21599999999999997,
+            "growth": 0.20159999999999997,
+            "army": 0.20159999999999997,
+            "diplomacy": 0.20159999999999997
+          }
+        }
+      },
+      {
+        "id": "2/-1/0/2/1/120/6",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 0,
+          "target": 2,
+          "modifier": 6,
+          "duration": 120,
+          "level": 1
+        },
+        "base": {
+          "name": "Tide Blessing · Formations",
+          "cost": 26,
+          "seconds": 132,
+          "strain": 3,
+          "gifts": {
+            "mana": 0.0792,
+            "growth": 0.05544,
+            "army": 0.05544
+          }
+        }
+      },
+      {
+        "id": "2/-1/1/3/2/300/7",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 1,
+          "target": 3,
+          "modifier": 7,
+          "duration": 300,
+          "level": 2
+        },
+        "base": {
+          "name": "Tide Curse · Emissaries",
+          "cost": 87,
+          "seconds": 300,
+          "strain": 24,
+          "gifts": {
+            "mana": 0.20879999999999999,
+            "army": 0.14615999999999998,
+            "diplomacy": 0.14615999999999998
+          }
+        }
+      },
+      {
+        "id": "2/-1/2/4/3/30/8",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 2,
+          "target": 4,
+          "modifier": 8,
+          "duration": 30,
+          "level": 3
+        },
+        "base": {
+          "name": "Tide Aura · Pilgrims",
+          "cost": 32,
+          "seconds": 30,
+          "strain": 12,
+          "gifts": {
+            "mana": 0.162,
+            "devotion": 0.1134,
+            "mission": 0.1134,
+            "growth": 0.1134
+          }
+        }
+      },
+      {
+        "id": "2/-1/3/5/4/60/9",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 3,
+          "target": 5,
+          "modifier": 9,
+          "duration": 60,
+          "level": 4
+        },
+        "base": {
+          "name": "Tide Transformation · Shrines",
+          "cost": 101,
+          "seconds": 60,
+          "strain": 16,
+          "gifts": {
+            "mana": 0.51,
+            "industry": 0.42
+          }
+        }
+      },
+      {
+        "id": "2/-1/4/6/5/120/10",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 4,
+          "target": 6,
+          "modifier": 10,
+          "duration": 120,
+          "level": 5
+        },
+        "base": {
+          "name": "Tide Summoning · Clergy",
+          "cost": 250,
+          "seconds": 120,
+          "strain": 20,
+          "gifts": {
+            "mana": 0.435,
+            "essence": 0.3045,
+            "devotion": 0.3045,
+            "army": 0.3045
+          }
+        }
+      },
+      {
+        "id": "2/-1/5/0/1/300/11",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 5,
+          "target": 0,
+          "modifier": 11,
+          "duration": 300,
+          "level": 1
+        },
+        "base": {
+          "name": "Tide Ward · Households",
+          "cost": 37,
+          "seconds": 300,
+          "strain": 4,
+          "gifts": {
+            "mana": 0.06,
+            "calm": 0.041999999999999996,
+            "growth": 0.041999999999999996,
+            "diplomacy": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "2/-1/6/1/2/30/12",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 6,
+          "target": 1,
+          "modifier": 12,
+          "duration": 30,
+          "level": 2
+        },
+        "base": {
+          "name": "Tide Conjuration · Workshops",
+          "cost": 24,
+          "seconds": 30,
+          "strain": 8,
+          "gifts": {
+            "mana": 0.24479999999999996,
+            "industry": 0.10079999999999999,
+            "devotion": 0.10079999999999999
+          }
+        }
+      },
+      {
+        "id": "2/-1/7/2/3/60/13",
+        "weave": {
+          "god": 2,
+          "echo": -1,
+          "form": 7,
+          "target": 2,
+          "modifier": 13,
+          "duration": 60,
+          "level": 3
+        },
+        "base": {
+          "name": "Tide Revelation · Formations",
+          "cost": 74,
+          "seconds": 60,
+          "strain": 12,
+          "gifts": {
+            "mana": 0.42228,
+            "ritual": 0.17387999999999998,
+            "army": 0.17387999999999998
+          }
+        }
+      },
+      {
+        "id": "2/3/0/3/4/120/14",
+        "weave": {
+          "god": 2,
+          "echo": 3,
+          "form": 0,
+          "target": 3,
+          "modifier": 14,
+          "duration": 120,
+          "level": 4
+        },
+        "base": {
+          "name": "Tide & Stone Blessing · Emissaries",
+          "cost": 183,
+          "seconds": 120,
+          "strain": 19,
+          "gifts": {
+            "mana": 0.24,
+            "calm": 0.18,
+            "growth": 0.16799999999999998,
+            "diplomacy": 0.16799999999999998,
+            "mission": 0.16799999999999998
+          }
+        }
+      },
+      {
+        "id": "3/-1/0/3/1/300/9",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 0,
+          "target": 3,
+          "modifier": 9,
+          "duration": 300,
+          "level": 1
+        },
+        "base": {
+          "name": "Stone Blessing · Emissaries",
+          "cost": 41,
+          "seconds": 300,
+          "strain": 4,
+          "gifts": {
+            "calm": 0.06,
+            "growth": 0.041999999999999996,
+            "diplomacy": 0.041999999999999996,
+            "industry": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "3/-1/1/4/2/30/10",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 1,
+          "target": 4,
+          "modifier": 10,
+          "duration": 30,
+          "level": 2
+        },
+        "base": {
+          "name": "Stone Curse · Pilgrims",
+          "cost": 20,
+          "seconds": 30,
+          "strain": 8,
+          "gifts": {
+            "calm": 0.1296,
+            "army": 0.18144,
+            "mission": 0.09072
+          }
+        }
+      },
+      {
+        "id": "3/-1/2/5/3/60/11",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 2,
+          "target": 5,
+          "modifier": 11,
+          "duration": 60,
+          "level": 3
+        },
+        "base": {
+          "name": "Stone Aura · Shrines",
+          "cost": 59,
+          "seconds": 60,
+          "strain": 12,
+          "gifts": {
+            "calm": 0.18,
+            "devotion": 0.126,
+            "mana": 0.126,
+            "diplomacy": 0.126
+          }
+        }
+      },
+      {
+        "id": "3/-1/3/6/4/120/12",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 3,
+          "target": 6,
+          "modifier": 12,
+          "duration": 120,
+          "level": 4
+        },
+        "base": {
+          "name": "Stone Transformation · Clergy",
+          "cost": 169,
+          "seconds": 120,
+          "strain": 16,
+          "gifts": {
+            "calm": 0.3,
+            "industry": 0.21,
+            "devotion": 0.42
+          }
+        }
+      },
+      {
+        "id": "3/-1/4/0/5/300/13",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 4,
+          "target": 0,
+          "modifier": 13,
+          "duration": 300,
+          "level": 5
+        },
+        "base": {
+          "name": "Stone Summoning · Households",
+          "cost": 497,
+          "seconds": 300,
+          "strain": 20,
+          "gifts": {
+            "calm": 0.435,
+            "essence": 0.3045,
+            "growth": 0.3045,
+            "mana": 0.3045
+          }
+        }
+      },
+      {
+        "id": "3/-1/5/1/1/30/14",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 5,
+          "target": 1,
+          "modifier": 14,
+          "duration": 30,
+          "level": 1
+        },
+        "base": {
+          "name": "Stone Ward · Workshops",
+          "cost": 8,
+          "seconds": 30,
+          "strain": 4,
+          "gifts": {
+            "calm": 0.12239999999999998,
+            "industry": 0.05039999999999999,
+            "mission": 0.05039999999999999
+          }
+        }
+      },
+      {
+        "id": "3/-1/6/2/2/60/15",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 6,
+          "target": 2,
+          "modifier": 15,
+          "duration": 60,
+          "level": 2
+        },
+        "base": {
+          "name": "Stone Conjuration · Formations",
+          "cost": 40,
+          "seconds": 60,
+          "strain": 8,
+          "gifts": {
+            "calm": 0.144,
+            "mana": 0.10079999999999999,
+            "army": 0.10079999999999999,
+            "essence": 0.10079999999999999
+          }
+        }
+      },
+      {
+        "id": "3/-1/7/3/3/120/0",
+        "weave": {
+          "god": 3,
+          "echo": -1,
+          "form": 7,
+          "target": 3,
+          "modifier": 0,
+          "duration": 120,
+          "level": 3
+        },
+        "base": {
+          "name": "Stone Revelation · Emissaries",
+          "cost": 87,
+          "seconds": 120,
+          "strain": 12,
+          "gifts": {
+            "calm": 0.207,
+            "ritual": 0.14489999999999997,
+            "diplomacy": 0.14489999999999997
+          }
+        }
+      },
+      {
+        "id": "3/4/0/4/4/300/1",
+        "weave": {
+          "god": 3,
+          "echo": 4,
+          "form": 0,
+          "target": 4,
+          "modifier": 1,
+          "duration": 300,
+          "level": 4
+        },
+        "base": {
+          "name": "Stone & Storm Blessing · Pilgrims",
+          "cost": 178,
+          "seconds": 300,
+          "strain": 25,
+          "gifts": {
+            "calm": 0.1728,
+            "army": 0.1296,
+            "growth": 0.12096,
+            "mission": 0.12096
+          }
+        }
+      },
+      {
+        "id": "4/-1/0/4/1/30/12",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 0,
+          "target": 4,
+          "modifier": 12,
+          "duration": 30,
+          "level": 1
+        },
+        "base": {
+          "name": "Storm Blessing · Pilgrims",
+          "cost": 7,
+          "seconds": 30,
+          "strain": 4,
+          "gifts": {
+            "army": 0.054,
+            "growth": 0.0378,
+            "mission": 0.0378,
+            "devotion": 0.0378
+          }
+        }
+      },
+      {
+        "id": "4/-1/1/5/2/60/13",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 1,
+          "target": 5,
+          "modifier": 13,
+          "duration": 60,
+          "level": 2
+        },
+        "base": {
+          "name": "Storm Curse · Shrines",
+          "cost": 37,
+          "seconds": 60,
+          "strain": 8,
+          "gifts": {
+            "army": 0.24479999999999996,
+            "mana": 0.20159999999999997
+          }
+        }
+      },
+      {
+        "id": "4/-1/2/6/3/120/14",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 2,
+          "target": 6,
+          "modifier": 14,
+          "duration": 120,
+          "level": 3
+        },
+        "base": {
+          "name": "Storm Aura · Clergy",
+          "cost": 99,
+          "seconds": 120,
+          "strain": 12,
+          "gifts": {
+            "army": 0.18,
+            "devotion": 0.252,
+            "mission": 0.126
+          }
+        }
+      },
+      {
+        "id": "4/-1/3/0/4/300/15",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 3,
+          "target": 0,
+          "modifier": 15,
+          "duration": 300,
+          "level": 4
+        },
+        "base": {
+          "name": "Storm Transformation · Households",
+          "cost": 336,
+          "seconds": 300,
+          "strain": 16,
+          "gifts": {
+            "army": 0.3,
+            "industry": 0.21,
+            "growth": 0.21,
+            "essence": 0.21
+          }
+        }
+      },
+      {
+        "id": "4/-1/4/1/5/30/0",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 4,
+          "target": 1,
+          "modifier": 0,
+          "duration": 30,
+          "level": 5
+        },
+        "base": {
+          "name": "Storm Summoning · Workshops",
+          "cost": 89,
+          "seconds": 30,
+          "strain": 20,
+          "gifts": {
+            "army": 0.522,
+            "essence": 0.3654,
+            "industry": 0.3654
+          }
+        }
+      },
+      {
+        "id": "4/-1/5/2/1/60/1",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 5,
+          "target": 2,
+          "modifier": 1,
+          "duration": 60,
+          "level": 1
+        },
+        "base": {
+          "name": "Storm Ward · Formations",
+          "cost": 8,
+          "seconds": 60,
+          "strain": 6,
+          "gifts": {
+            "army": 0.09792,
+            "calm": 0.040319999999999995
+          }
+        }
+      },
+      {
+        "id": "4/-1/6/3/2/120/2",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 6,
+          "target": 3,
+          "modifier": 2,
+          "duration": 120,
+          "level": 2
+        },
+        "base": {
+          "name": "Storm Conjuration · Emissaries",
+          "cost": 61,
+          "seconds": 102,
+          "strain": 15,
+          "gifts": {
+            "army": 0.186,
+            "mana": 0.13019999999999998,
+            "diplomacy": 0.13019999999999998
+          }
+        }
+      },
+      {
+        "id": "4/-1/7/4/3/300/3",
+        "weave": {
+          "god": 4,
+          "echo": -1,
+          "form": 7,
+          "target": 4,
+          "modifier": 3,
+          "duration": 300,
+          "level": 3
+        },
+        "base": {
+          "name": "Storm Revelation · Pilgrims",
+          "cost": 178,
+          "seconds": 300,
+          "strain": 4,
+          "gifts": {
+            "army": 0.16766999999999999,
+            "ritual": 0.11736899999999999,
+            "mission": 0.11736899999999999
+          }
+        }
+      },
+      {
+        "id": "4/5/0/5/4/30/4",
+        "weave": {
+          "god": 4,
+          "echo": 5,
+          "form": 0,
+          "target": 5,
+          "modifier": 4,
+          "duration": 30,
+          "level": 4
+        },
+        "base": {
+          "name": "Storm & Nature Blessing · Shrines",
+          "cost": 65,
+          "seconds": 50,
+          "strain": 19,
+          "gifts": {
+            "army": 0.216,
+            "essence": 0.162,
+            "growth": 0.1512,
+            "mana": 0.1512
+          }
+        }
+      },
+      {
+        "id": "5/-1/0/5/1/60/15",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 0,
+          "target": 5,
+          "modifier": 15,
+          "duration": 60,
+          "level": 1
+        },
+        "base": {
+          "name": "Nature Blessing · Shrines",
+          "cost": 12,
+          "seconds": 60,
+          "strain": 4,
+          "gifts": {
+            "essence": 0.102,
+            "growth": 0.041999999999999996,
+            "mana": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "5/-1/1/6/2/120/0",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 1,
+          "target": 6,
+          "modifier": 0,
+          "duration": 120,
+          "level": 2
+        },
+        "base": {
+          "name": "Nature Curse · Clergy",
+          "cost": 52,
+          "seconds": 120,
+          "strain": 8,
+          "gifts": {
+            "essence": 0.144,
+            "army": 0.10079999999999999,
+            "devotion": 0.10079999999999999
+          }
+        }
+      },
+      {
+        "id": "5/-1/2/0/3/300/1",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 2,
+          "target": 0,
+          "modifier": 1,
+          "duration": 300,
+          "level": 3
+        },
+        "base": {
+          "name": "Nature Aura · Households",
+          "cost": 107,
+          "seconds": 300,
+          "strain": 17,
+          "gifts": {
+            "essence": 0.144,
+            "devotion": 0.10079999999999999,
+            "growth": 0.10079999999999999
+          }
+        }
+      },
+      {
+        "id": "5/-1/3/1/4/30/2",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 3,
+          "target": 1,
+          "modifier": 2,
+          "duration": 30,
+          "level": 4
+        },
+        "base": {
+          "name": "Nature Transformation · Workshops",
+          "cost": 78,
+          "seconds": 26,
+          "strain": 29,
+          "gifts": {
+            "essence": 0.5579999999999999,
+            "industry": 0.7811999999999999
+          }
+        }
+      },
+      {
+        "id": "5/-1/4/2/5/60/3",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 4,
+          "target": 2,
+          "modifier": 3,
+          "duration": 60,
+          "level": 5
+        },
+        "base": {
+          "name": "Nature Summoning · Formations",
+          "cost": 171,
+          "seconds": 60,
+          "strain": 6,
+          "gifts": {
+            "essence": 0.7986600000000001,
+            "army": 0.32886000000000004
+          }
+        }
+      },
+      {
+        "id": "5/-1/5/3/1/120/4",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 5,
+          "target": 3,
+          "modifier": 4,
+          "duration": 120,
+          "level": 1
+        },
+        "base": {
+          "name": "Nature Ward · Emissaries",
+          "cost": 19,
+          "seconds": 198,
+          "strain": 4,
+          "gifts": {
+            "essence": 0.054,
+            "calm": 0.0378,
+            "diplomacy": 0.0378
+          }
+        }
+      },
+      {
+        "id": "5/-1/6/4/2/300/5",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 6,
+          "target": 4,
+          "modifier": 5,
+          "duration": 300,
+          "level": 2
+        },
+        "base": {
+          "name": "Nature Conjuration · Pilgrims",
+          "cost": 59,
+          "seconds": 150,
+          "strain": 7,
+          "gifts": {
+            "essence": 0.1404,
+            "mana": 0.09827999999999999,
+            "mission": 0.09827999999999999
+          }
+        }
+      },
+      {
+        "id": "5/-1/7/5/3/30/6",
+        "weave": {
+          "god": 5,
+          "echo": -1,
+          "form": 7,
+          "target": 5,
+          "modifier": 6,
+          "duration": 30,
+          "level": 3
+        },
+        "base": {
+          "name": "Nature Revelation · Shrines",
+          "cost": 39,
+          "seconds": 33,
+          "strain": 9,
+          "gifts": {
+            "essence": 0.2277,
+            "ritual": 0.15939,
+            "mana": 0.15939
+          }
+        }
+      },
+      {
+        "id": "5/6/0/6/4/60/7",
+        "weave": {
+          "god": 5,
+          "echo": 6,
+          "form": 0,
+          "target": 6,
+          "modifier": 7,
+          "duration": 60,
+          "level": 4
+        },
+        "base": {
+          "name": "Nature & Light Blessing · Clergy",
+          "cost": 77,
+          "seconds": 60,
+          "strain": 51,
+          "gifts": {
+            "essence": 0.348,
+            "devotion": 0.5045999999999999,
+            "growth": 0.24359999999999996
+          }
+        }
+      },
+      {
+        "id": "6/-1/0/6/1/120/2",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 0,
+          "target": 6,
+          "modifier": 2,
+          "duration": 120,
+          "level": 1
+        },
+        "base": {
+          "name": "Light Blessing · Clergy",
+          "cost": 22,
+          "seconds": 102,
+          "strain": 8,
+          "gifts": {
+            "devotion": 0.1581,
+            "growth": 0.06509999999999999
+          }
+        }
+      },
+      {
+        "id": "6/-1/1/0/2/300/3",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 1,
+          "target": 0,
+          "modifier": 3,
+          "duration": 300,
+          "level": 2
+        },
+        "base": {
+          "name": "Light Curse · Households",
+          "cost": 117,
+          "seconds": 300,
+          "strain": 3,
+          "gifts": {
+            "devotion": 0.1296,
+            "army": 0.09072,
+            "growth": 0.09072
+          }
+        }
+      },
+      {
+        "id": "6/-1/2/1/3/30/4",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 2,
+          "target": 1,
+          "modifier": 4,
+          "duration": 30,
+          "level": 3
+        },
+        "base": {
+          "name": "Light Aura · Workshops",
+          "cost": 42,
+          "seconds": 50,
+          "strain": 12,
+          "gifts": {
+            "devotion": 0.33048,
+            "industry": 0.13607999999999998
+          }
+        }
+      },
+      {
+        "id": "6/-1/3/2/4/60/5",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 3,
+          "target": 2,
+          "modifier": 5,
+          "duration": 60,
+          "level": 4
+        },
+        "base": {
+          "name": "Light Transformation · Formations",
+          "cost": 71,
+          "seconds": 30,
+          "strain": 14,
+          "gifts": {
+            "devotion": 0.46799999999999997,
+            "industry": 0.32759999999999995,
+            "army": 0.32759999999999995
+          }
+        }
+      },
+      {
+        "id": "6/-1/4/3/5/120/6",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 4,
+          "target": 3,
+          "modifier": 6,
+          "duration": 120,
+          "level": 5
+        },
+        "base": {
+          "name": "Light Summoning · Emissaries",
+          "cost": 261,
+          "seconds": 132,
+          "strain": 15,
+          "gifts": {
+            "devotion": 0.47850000000000004,
+            "essence": 0.33495,
+            "diplomacy": 0.33495
+          }
+        }
+      },
+      {
+        "id": "6/-1/5/4/1/300/7",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 5,
+          "target": 4,
+          "modifier": 7,
+          "duration": 300,
+          "level": 1
+        },
+        "base": {
+          "name": "Light Ward · Pilgrims",
+          "cost": 24,
+          "seconds": 300,
+          "strain": 12,
+          "gifts": {
+            "devotion": 0.0783,
+            "calm": 0.05480999999999999,
+            "mission": 0.05480999999999999
+          }
+        }
+      },
+      {
+        "id": "6/-1/6/5/2/30/8",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 6,
+          "target": 5,
+          "modifier": 8,
+          "duration": 30,
+          "level": 2
+        },
+        "base": {
+          "name": "Light Conjuration · Shrines",
+          "cost": 20,
+          "seconds": 30,
+          "strain": 8,
+          "gifts": {
+            "devotion": 0.12,
+            "mana": 0.16799999999999998,
+            "growth": 0.08399999999999999
+          }
+        }
+      },
+      {
+        "id": "6/-1/7/6/3/60/9",
+        "weave": {
+          "god": 6,
+          "echo": -1,
+          "form": 7,
+          "target": 6,
+          "modifier": 9,
+          "duration": 60,
+          "level": 3
+        },
+        "base": {
+          "name": "Light Revelation · Clergy",
+          "cost": 62,
+          "seconds": 60,
+          "strain": 12,
+          "gifts": {
+            "devotion": 0.3519,
+            "ritual": 0.14489999999999997,
+            "industry": 0.14489999999999997
+          }
+        }
+      },
+      {
+        "id": "6/7/0/0/4/120/10",
+        "weave": {
+          "god": 6,
+          "echo": 7,
+          "form": 0,
+          "target": 0,
+          "modifier": 10,
+          "duration": 120,
+          "level": 4
+        },
+        "base": {
+          "name": "Light & Shadow Blessing · Households",
+          "cost": 183,
+          "seconds": 120,
+          "strain": 19,
+          "gifts": {
+            "devotion": 0.24,
+            "mission": 0.18,
+            "growth": 0.33599999999999997,
+            "army": 0.16799999999999998
+          }
+        }
+      },
+      {
+        "id": "7/-1/0/0/1/300/5",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 0,
+          "target": 0,
+          "modifier": 5,
+          "duration": 300,
+          "level": 1
+        },
+        "base": {
+          "name": "Shadow Blessing · Households",
+          "cost": 24,
+          "seconds": 150,
+          "strain": 4,
+          "gifts": {
+            "mission": 0.078,
+            "growth": 0.10919999999999999
+          }
+        }
+      },
+      {
+        "id": "7/-1/1/1/2/30/6",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 1,
+          "target": 1,
+          "modifier": 6,
+          "duration": 30,
+          "level": 2
+        },
+        "base": {
+          "name": "Shadow Curse · Workshops",
+          "cost": 28,
+          "seconds": 33,
+          "strain": 6,
+          "gifts": {
+            "mission": 0.19008,
+            "army": 0.13305599999999998,
+            "industry": 0.13305599999999998
+          }
+        }
+      },
+      {
+        "id": "7/-1/2/2/3/60/7",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 2,
+          "target": 2,
+          "modifier": 7,
+          "duration": 60,
+          "level": 3
+        },
+        "base": {
+          "name": "Shadow Aura · Formations",
+          "cost": 50,
+          "seconds": 60,
+          "strain": 36,
+          "gifts": {
+            "mission": 0.3132,
+            "devotion": 0.21923999999999996,
+            "army": 0.21923999999999996
+          }
+        }
+      },
+      {
+        "id": "7/-1/3/3/4/120/8",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 3,
+          "target": 3,
+          "modifier": 8,
+          "duration": 120,
+          "level": 4
+        },
+        "base": {
+          "name": "Shadow Transformation · Emissaries",
+          "cost": 169,
+          "seconds": 120,
+          "strain": 16,
+          "gifts": {
+            "mission": 0.3,
+            "industry": 0.21,
+            "diplomacy": 0.21,
+            "growth": 0.21
+          }
+        }
+      },
+      {
+        "id": "7/-1/4/4/5/300/9",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 4,
+          "target": 4,
+          "modifier": 9,
+          "duration": 300,
+          "level": 5
+        },
+        "base": {
+          "name": "Shadow Summoning · Pilgrims",
+          "cost": 447,
+          "seconds": 300,
+          "strain": 20,
+          "gifts": {
+            "mission": 0.6655500000000001,
+            "essence": 0.27405,
+            "industry": 0.27405
+          }
+        }
+      },
+      {
+        "id": "7/-1/5/5/1/30/10",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 5,
+          "target": 5,
+          "modifier": 10,
+          "duration": 30,
+          "level": 1
+        },
+        "base": {
+          "name": "Shadow Ward · Shrines",
+          "cost": 7,
+          "seconds": 30,
+          "strain": 4,
+          "gifts": {
+            "mission": 0.06,
+            "calm": 0.041999999999999996,
+            "mana": 0.041999999999999996,
+            "army": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "7/-1/6/6/2/60/11",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 6,
+          "target": 6,
+          "modifier": 11,
+          "duration": 60,
+          "level": 2
+        },
+        "base": {
+          "name": "Shadow Conjuration · Clergy",
+          "cost": 34,
+          "seconds": 60,
+          "strain": 8,
+          "gifts": {
+            "mission": 0.12,
+            "mana": 0.08399999999999999,
+            "devotion": 0.08399999999999999,
+            "diplomacy": 0.08399999999999999
+          }
+        }
+      },
+      {
+        "id": "7/-1/7/0/3/120/12",
+        "weave": {
+          "god": 7,
+          "echo": -1,
+          "form": 7,
+          "target": 0,
+          "modifier": 12,
+          "duration": 120,
+          "level": 3
+        },
+        "base": {
+          "name": "Shadow Revelation · Households",
+          "cost": 104,
+          "seconds": 120,
+          "strain": 12,
+          "gifts": {
+            "mission": 0.207,
+            "ritual": 0.14489999999999997,
+            "growth": 0.14489999999999997,
+            "devotion": 0.14489999999999997
+          }
+        }
+      },
+      {
+        "id": "7/8/0/1/4/300/13",
+        "weave": {
+          "god": 7,
+          "echo": 8,
+          "form": 0,
+          "target": 1,
+          "modifier": 13,
+          "duration": 300,
+          "level": 4
+        },
+        "base": {
+          "name": "Shadow & Mind Blessing · Workshops",
+          "cost": 436,
+          "seconds": 300,
+          "strain": 19,
+          "gifts": {
+            "mission": 0.288,
+            "ritual": 0.21599999999999997,
+            "growth": 0.20159999999999997,
+            "industry": 0.20159999999999997,
+            "mana": 0.20159999999999997
+          }
+        }
+      },
+      {
+        "id": "8/-1/0/1/1/30/8",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 0,
+          "target": 1,
+          "modifier": 8,
+          "duration": 30,
+          "level": 1
+        },
+        "base": {
+          "name": "Mind Blessing · Workshops",
+          "cost": 9,
+          "seconds": 30,
+          "strain": 4,
+          "gifts": {
+            "ritual": 0.072,
+            "growth": 0.10079999999999999,
+            "industry": 0.05039999999999999
+          }
+        }
+      },
+      {
+        "id": "8/-1/1/2/2/60/9",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 1,
+          "target": 2,
+          "modifier": 9,
+          "duration": 60,
+          "level": 2
+        },
+        "base": {
+          "name": "Mind Curse · Formations",
+          "cost": 44,
+          "seconds": 60,
+          "strain": 8,
+          "gifts": {
+            "ritual": 0.17279999999999998,
+            "army": 0.24191999999999997,
+            "industry": 0.12095999999999998
+          }
+        }
+      },
+      {
+        "id": "8/-1/2/3/3/120/10",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 2,
+          "target": 3,
+          "modifier": 10,
+          "duration": 120,
+          "level": 3
+        },
+        "base": {
+          "name": "Mind Aura · Emissaries",
+          "cost": 99,
+          "seconds": 120,
+          "strain": 12,
+          "gifts": {
+            "ritual": 0.18,
+            "devotion": 0.126,
+            "diplomacy": 0.126,
+            "army": 0.126
+          }
+        }
+      },
+      {
+        "id": "8/-1/3/4/4/300/11",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 3,
+          "target": 4,
+          "modifier": 11,
+          "duration": 300,
+          "level": 4
+        },
+        "base": {
+          "name": "Mind Transformation · Pilgrims",
+          "cost": 302,
+          "seconds": 300,
+          "strain": 16,
+          "gifts": {
+            "ritual": 0.27,
+            "industry": 0.189,
+            "mission": 0.189,
+            "diplomacy": 0.189
+          }
+        }
+      },
+      {
+        "id": "8/-1/4/5/5/30/12",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 4,
+          "target": 5,
+          "modifier": 12,
+          "duration": 30,
+          "level": 5
+        },
+        "base": {
+          "name": "Mind Summoning · Shrines",
+          "cost": 89,
+          "seconds": 30,
+          "strain": 20,
+          "gifts": {
+            "ritual": 0.435,
+            "essence": 0.3045,
+            "mana": 0.3045,
+            "devotion": 0.3045
+          }
+        }
+      },
+      {
+        "id": "8/-1/5/6/1/60/13",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 5,
+          "target": 6,
+          "modifier": 13,
+          "duration": 60,
+          "level": 1
+        },
+        "base": {
+          "name": "Mind Ward · Clergy",
+          "cost": 11,
+          "seconds": 60,
+          "strain": 4,
+          "gifts": {
+            "ritual": 0.06,
+            "calm": 0.041999999999999996,
+            "devotion": 0.041999999999999996,
+            "mana": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "8/-1/6/0/2/120/14",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 6,
+          "target": 0,
+          "modifier": 14,
+          "duration": 120,
+          "level": 2
+        },
+        "base": {
+          "name": "Mind Conjuration · Households",
+          "cost": 56,
+          "seconds": 120,
+          "strain": 8,
+          "gifts": {
+            "ritual": 0.12,
+            "mana": 0.08399999999999999,
+            "growth": 0.08399999999999999,
+            "mission": 0.08399999999999999
+          }
+        }
+      },
+      {
+        "id": "8/-1/7/1/3/300/15",
+        "weave": {
+          "god": 8,
+          "echo": -1,
+          "form": 7,
+          "target": 1,
+          "modifier": 15,
+          "duration": 300,
+          "level": 3
+        },
+        "base": {
+          "name": "Mind Revelation · Workshops",
+          "cost": 247,
+          "seconds": 300,
+          "strain": 12,
+          "gifts": {
+            "ritual": 0.42228,
+            "industry": 0.17387999999999998,
+            "essence": 0.17387999999999998
+          }
+        }
+      },
+      {
+        "id": "8/9/0/2/4/30/0",
+        "weave": {
+          "god": 8,
+          "echo": 9,
+          "form": 0,
+          "target": 2,
+          "modifier": 0,
+          "duration": 30,
+          "level": 4
+        },
+        "base": {
+          "name": "Mind & Time Blessing · Formations",
+          "cost": 65,
+          "seconds": 30,
+          "strain": 19,
+          "gifts": {
+            "ritual": 0.288,
+            "duration": 0.21599999999999997,
+            "growth": 0.20159999999999997,
+            "army": 0.20159999999999997
+          }
+        }
+      },
+      {
+        "id": "9/-1/0/2/1/60/11",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 0,
+          "target": 2,
+          "modifier": 11,
+          "duration": 60,
+          "level": 1
+        },
+        "base": {
+          "name": "Time Blessing · Formations",
+          "cost": 15,
+          "seconds": 60,
+          "strain": 4,
+          "gifts": {
+            "duration": 0.072,
+            "growth": 0.05039999999999999,
+            "army": 0.05039999999999999,
+            "diplomacy": 0.05039999999999999
+          }
+        }
+      },
+      {
+        "id": "9/-1/1/3/2/120/12",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 1,
+          "target": 3,
+          "modifier": 12,
+          "duration": 120,
+          "level": 2
+        },
+        "base": {
+          "name": "Time Curse · Emissaries",
+          "cost": 62,
+          "seconds": 120,
+          "strain": 8,
+          "gifts": {
+            "duration": 0.144,
+            "army": 0.10079999999999999,
+            "diplomacy": 0.10079999999999999,
+            "devotion": 0.10079999999999999
+          }
+        }
+      },
+      {
+        "id": "9/-1/2/4/3/300/13",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 2,
+          "target": 4,
+          "modifier": 13,
+          "duration": 300,
+          "level": 3
+        },
+        "base": {
+          "name": "Time Aura · Pilgrims",
+          "cost": 177,
+          "seconds": 300,
+          "strain": 12,
+          "gifts": {
+            "duration": 0.162,
+            "devotion": 0.1134,
+            "mission": 0.1134,
+            "mana": 0.1134
+          }
+        }
+      },
+      {
+        "id": "9/-1/3/5/4/30/14",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 3,
+          "target": 5,
+          "modifier": 14,
+          "duration": 30,
+          "level": 4
+        },
+        "base": {
+          "name": "Time Transformation · Shrines",
+          "cost": 60,
+          "seconds": 30,
+          "strain": 16,
+          "gifts": {
+            "duration": 0.3,
+            "industry": 0.21,
+            "mana": 0.21,
+            "mission": 0.21
+          }
+        }
+      },
+      {
+        "id": "9/-1/4/6/5/60/15",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 4,
+          "target": 6,
+          "modifier": 15,
+          "duration": 60,
+          "level": 5
+        },
+        "base": {
+          "name": "Time Summoning · Clergy",
+          "cost": 149,
+          "seconds": 60,
+          "strain": 20,
+          "gifts": {
+            "duration": 0.435,
+            "essence": 0.609,
+            "devotion": 0.3045
+          }
+        }
+      },
+      {
+        "id": "9/-1/5/0/1/120/0",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 5,
+          "target": 0,
+          "modifier": 0,
+          "duration": 120,
+          "level": 1
+        },
+        "base": {
+          "name": "Time Ward · Households",
+          "cost": 16,
+          "seconds": 120,
+          "strain": 4,
+          "gifts": {
+            "duration": 0.06,
+            "calm": 0.041999999999999996,
+            "growth": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "9/-1/6/1/2/300/1",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 6,
+          "target": 1,
+          "modifier": 1,
+          "duration": 300,
+          "level": 2
+        },
+        "base": {
+          "name": "Time Conjuration · Workshops",
+          "cost": 73,
+          "seconds": 300,
+          "strain": 11,
+          "gifts": {
+            "duration": 0.1152,
+            "mana": 0.08063999999999999,
+            "industry": 0.08063999999999999
+          }
+        }
+      },
+      {
+        "id": "9/-1/7/2/3/30/2",
+        "weave": {
+          "god": 9,
+          "echo": -1,
+          "form": 7,
+          "target": 2,
+          "modifier": 2,
+          "duration": 30,
+          "level": 3
+        },
+        "base": {
+          "name": "Time Revelation · Formations",
+          "cost": 48,
+          "seconds": 26,
+          "strain": 22,
+          "gifts": {
+            "duration": 0.38502,
+            "ritual": 0.269514,
+            "army": 0.269514
+          }
+        }
+      },
+      {
+        "id": "9/10/0/3/4/60/3",
+        "weave": {
+          "god": 9,
+          "echo": 10,
+          "form": 0,
+          "target": 3,
+          "modifier": 3,
+          "duration": 60,
+          "level": 4
+        },
+        "base": {
+          "name": "Time & Death Blessing · Emissaries",
+          "cost": 105,
+          "seconds": 60,
+          "strain": 8,
+          "gifts": {
+            "duration": 0.216,
+            "diplomacy": 0.31320000000000003,
+            "growth": 0.1512
+          }
+        }
+      },
+      {
+        "id": "10/-1/0/3/1/120/14",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 0,
+          "target": 3,
+          "modifier": 14,
+          "duration": 120,
+          "level": 1
+        },
+        "base": {
+          "name": "Death Blessing · Emissaries",
+          "cost": 21,
+          "seconds": 120,
+          "strain": 4,
+          "gifts": {
+            "diplomacy": 0.102,
+            "growth": 0.041999999999999996,
+            "mission": 0.041999999999999996
+          }
+        }
+      },
+      {
+        "id": "10/-1/1/4/2/300/15",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 1,
+          "target": 4,
+          "modifier": 15,
+          "duration": 300,
+          "level": 2
+        },
+        "base": {
+          "name": "Death Curse · Pilgrims",
+          "cost": 110,
+          "seconds": 300,
+          "strain": 8,
+          "gifts": {
+            "diplomacy": 0.1296,
+            "army": 0.09072,
+            "mission": 0.09072,
+            "essence": 0.09072
+          }
+        }
+      },
+      {
+        "id": "10/-1/2/5/3/30/0",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 2,
+          "target": 5,
+          "modifier": 0,
+          "duration": 30,
+          "level": 3
+        },
+        "base": {
+          "name": "Death Aura · Shrines",
+          "cost": 30,
+          "seconds": 30,
+          "strain": 12,
+          "gifts": {
+            "diplomacy": 0.18,
+            "devotion": 0.126,
+            "mana": 0.126
+          }
+        }
+      },
+      {
+        "id": "10/-1/3/6/4/60/1",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 3,
+          "target": 6,
+          "modifier": 1,
+          "duration": 60,
+          "level": 4
+        },
+        "base": {
+          "name": "Death Transformation · Clergy",
+          "cost": 55,
+          "seconds": 60,
+          "strain": 22,
+          "gifts": {
+            "diplomacy": 0.24,
+            "industry": 0.16799999999999998,
+            "devotion": 0.16799999999999998
+          }
+        }
+      },
+      {
+        "id": "10/-1/4/0/5/120/2",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 4,
+          "target": 0,
+          "modifier": 2,
+          "duration": 120,
+          "level": 5
+        },
+        "base": {
+          "name": "Death Summoning · Households",
+          "cost": 271,
+          "seconds": 102,
+          "strain": 36,
+          "gifts": {
+            "diplomacy": 0.67425,
+            "essence": 0.471975,
+            "growth": 0.471975
+          }
+        }
+      },
+      {
+        "id": "10/-1/5/1/1/300/3",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 5,
+          "target": 1,
+          "modifier": 3,
+          "duration": 300,
+          "level": 1
+        },
+        "base": {
+          "name": "Death Ward · Workshops",
+          "cost": 42,
+          "seconds": 300,
+          "strain": 2,
+          "gifts": {
+            "diplomacy": 0.0648,
+            "calm": 0.04536,
+            "industry": 0.04536
+          }
+        }
+      },
+      {
+        "id": "10/-1/6/2/2/30/4",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 6,
+          "target": 2,
+          "modifier": 4,
+          "duration": 30,
+          "level": 2
+        },
+        "base": {
+          "name": "Death Conjuration · Formations",
+          "cost": 24,
+          "seconds": 50,
+          "strain": 8,
+          "gifts": {
+            "diplomacy": 0.1296,
+            "mana": 0.09072,
+            "army": 0.09072
+          }
+        }
+      },
+      {
+        "id": "10/-1/7/3/3/60/5",
+        "weave": {
+          "god": 10,
+          "echo": -1,
+          "form": 7,
+          "target": 3,
+          "modifier": 5,
+          "duration": 60,
+          "level": 3
+        },
+        "base": {
+          "name": "Death Revelation · Emissaries",
+          "cost": 36,
+          "seconds": 30,
+          "strain": 11,
+          "gifts": {
+            "diplomacy": 0.45747,
+            "ritual": 0.18836999999999998
+          }
+        }
+      },
+      {
+        "id": "10/11/0/4/4/120/6",
+        "weave": {
+          "god": 10,
+          "echo": 11,
+          "form": 0,
+          "target": 4,
+          "modifier": 6,
+          "duration": 120,
+          "level": 4
+        },
+        "base": {
+          "name": "Death & Void Blessing · Pilgrims",
+          "cost": 172,
+          "seconds": 132,
+          "strain": 15,
+          "gifts": {
+            "diplomacy": 0.2376,
+            "might": 0.1782,
+            "growth": 0.16632,
+            "mission": 0.16632
+          }
+        }
+      },
+      {
+        "id": "11/-1/0/4/1/300/1",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 0,
+          "target": 4,
+          "modifier": 1,
+          "duration": 300,
+          "level": 1
+        },
+        "base": {
+          "name": "Void Blessing · Pilgrims",
+          "cost": 20,
+          "seconds": 300,
+          "strain": 6,
+          "gifts": {
+            "might": 0.0432,
+            "growth": 0.03024,
+            "mission": 0.03024
+          }
+        }
+      },
+      {
+        "id": "11/-1/1/5/2/30/2",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 1,
+          "target": 5,
+          "modifier": 2,
+          "duration": 30,
+          "level": 2
+        },
+        "base": {
+          "name": "Void Curse · Shrines",
+          "cost": 24,
+          "seconds": 26,
+          "strain": 15,
+          "gifts": {
+            "might": 0.22319999999999998,
+            "army": 0.15624,
+            "mana": 0.15624
+          }
+        }
+      },
+      {
+        "id": "11/-1/2/6/3/60/3",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 2,
+          "target": 6,
+          "modifier": 3,
+          "duration": 60,
+          "level": 3
+        },
+        "base": {
+          "name": "Void Aura · Clergy",
+          "cost": 57,
+          "seconds": 60,
+          "strain": 4,
+          "gifts": {
+            "might": 0.162,
+            "devotion": 0.2268
+          }
+        }
+      },
+      {
+        "id": "11/-1/3/0/4/120/4",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 3,
+          "target": 0,
+          "modifier": 4,
+          "duration": 120,
+          "level": 4
+        },
+        "base": {
+          "name": "Void Transformation · Households",
+          "cost": 169,
+          "seconds": 198,
+          "strain": 16,
+          "gifts": {
+            "might": 0.27,
+            "industry": 0.189,
+            "growth": 0.189
+          }
+        }
+      },
+      {
+        "id": "11/-1/4/1/5/300/5",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 4,
+          "target": 1,
+          "modifier": 5,
+          "duration": 300,
+          "level": 5
+        },
+        "base": {
+          "name": "Void Summoning · Workshops",
+          "cost": 348,
+          "seconds": 150,
+          "strain": 17,
+          "gifts": {
+            "might": 0.6786000000000001,
+            "essence": 0.47502000000000005,
+            "industry": 0.47502000000000005
+          }
+        }
+      },
+      {
+        "id": "11/-1/5/2/1/30/6",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 5,
+          "target": 2,
+          "modifier": 6,
+          "duration": 30,
+          "level": 1
+        },
+        "base": {
+          "name": "Void Ward · Formations",
+          "cost": 9,
+          "seconds": 33,
+          "strain": 3,
+          "gifts": {
+            "might": 0.0792,
+            "calm": 0.05544,
+            "army": 0.05544
+          }
+        }
+      },
+      {
+        "id": "11/-1/6/3/2/60/7",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 6,
+          "target": 3,
+          "modifier": 7,
+          "duration": 60,
+          "level": 2
+        },
+        "base": {
+          "name": "Void Conjuration · Emissaries",
+          "cost": 24,
+          "seconds": 60,
+          "strain": 24,
+          "gifts": {
+            "might": 0.174,
+            "mana": 0.12179999999999998,
+            "diplomacy": 0.12179999999999998
+          }
+        }
+      },
+      {
+        "id": "11/-1/7/4/3/120/8",
+        "weave": {
+          "god": 11,
+          "echo": -1,
+          "form": 7,
+          "target": 4,
+          "modifier": 8,
+          "duration": 120,
+          "level": 3
+        },
+        "base": {
+          "name": "Void Revelation · Pilgrims",
+          "cost": 94,
+          "seconds": 120,
+          "strain": 12,
+          "gifts": {
+            "might": 0.1863,
+            "ritual": 0.13041,
+            "mission": 0.13041,
+            "growth": 0.13041
+          }
+        }
+      },
+      {
+        "id": "11/0/0/5/4/300/9",
+        "weave": {
+          "god": 11,
+          "echo": 0,
+          "form": 0,
+          "target": 5,
+          "modifier": 9,
+          "duration": 300,
+          "level": 4
+        },
+        "base": {
+          "name": "Void & Life Blessing · Shrines",
+          "cost": 364,
+          "seconds": 300,
+          "strain": 19,
+          "gifts": {
+            "might": 0.24,
+            "growth": 0.348,
+            "mana": 0.16799999999999998,
+            "industry": 0.16799999999999998
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+.vitest/
+*.log
+shared/
+scratch/
+library-files/
+generated_images/
+.env*.local

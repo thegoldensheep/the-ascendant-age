@@ -1,0 +1,3414 @@
+{
+  "version": 1,
+  "family": "units",
+  "source": [
+    "src/army.ts",
+    "src/shared.ts"
+  ],
+  "data": {
+    "units": [
+      {
+        "id": 0,
+        "name": "Wayfinder",
+        "role": "Scout",
+        "affinity": "Plains",
+        "age": 1,
+        "strength": 4,
+        "protection": 4,
+        "speed": 2,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.15,
+        "gold": 0.12,
+        "cost": {
+          "gold": 4,
+          "food": 3,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 1,
+        "name": "Tribal Guard",
+        "role": "Core",
+        "affinity": "Highlands",
+        "age": 1,
+        "strength": 10,
+        "protection": 8,
+        "speed": 1,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.25,
+        "gold": 0.2,
+        "cost": {
+          "gold": 6,
+          "food": 4,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 2,
+        "name": "Hill Runner",
+        "role": "Swift",
+        "affinity": "Highlands",
+        "age": 1,
+        "strength": 9,
+        "protection": 6,
+        "speed": 1.6,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.3,
+        "gold": 0.24,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 3,
+        "name": "Forest Warden",
+        "role": "Guardian",
+        "affinity": "Woods",
+        "age": 1,
+        "strength": 9,
+        "protection": 12,
+        "speed": 0.7,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.3,
+        "gold": 0.24,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 4,
+        "name": "River Watch",
+        "role": "Scout",
+        "affinity": "Rivers",
+        "age": 1,
+        "strength": 4,
+        "protection": 4,
+        "speed": 2,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.15,
+        "gold": 0.12,
+        "cost": {
+          "gold": 4,
+          "food": 3,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 5,
+        "name": "Hearth Sentinel",
+        "role": "Guardian",
+        "affinity": "Highlands",
+        "age": 1,
+        "strength": 9,
+        "protection": 12,
+        "speed": 0.7,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.3,
+        "gold": 0.24,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 6,
+        "name": "Mounted Courier",
+        "role": "Swift",
+        "affinity": "Woods",
+        "age": 1,
+        "strength": 9,
+        "protection": 6,
+        "speed": 1.6,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.3,
+        "gold": 0.24,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 7,
+        "name": "Camp Healer",
+        "role": "Medic",
+        "affinity": "Rivers",
+        "age": 1,
+        "strength": 3,
+        "protection": 6,
+        "speed": 1,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.2,
+        "gold": 0.16,
+        "cost": {
+          "gold": 5,
+          "food": 4,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 8,
+        "name": "Pack Caravan",
+        "role": "Carrier",
+        "affinity": "Plains",
+        "age": 1,
+        "strength": 1,
+        "protection": 5,
+        "speed": 1.2,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.15,
+        "gold": 0.12,
+        "cost": {
+          "gold": 4,
+          "food": 3,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 9,
+        "name": "Village Builder",
+        "role": "Officer",
+        "affinity": "Highlands",
+        "age": 1,
+        "strength": 4,
+        "protection": 6,
+        "speed": 1,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.2,
+        "gold": 0.16,
+        "cost": {
+          "gold": 5,
+          "food": 4,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 10,
+        "name": "Spirit Companion",
+        "role": "Mystic",
+        "affinity": "Woods",
+        "age": 1,
+        "strength": 12,
+        "protection": 7,
+        "speed": 1.1,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.125,
+        "gold": 0.1,
+        "cost": {
+          "gold": 3,
+          "food": 2,
+          "mana": 10
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 11,
+        "name": "Elder Standard",
+        "role": "Officer",
+        "affinity": "Rivers",
+        "age": 1,
+        "strength": 4,
+        "protection": 6,
+        "speed": 1,
+        "command": 1,
+        "training": 20,
+        "endurance": 100,
+        "food": 0.2,
+        "gold": 0.16,
+        "cost": {
+          "gold": 5,
+          "food": 4,
+          "wood": 2
+        },
+        "upgradeCost": {
+          "gold": 3
+        }
+      },
+      {
+        "id": 12,
+        "name": "Crown Guard",
+        "role": "Core",
+        "affinity": "Plains",
+        "age": 2,
+        "strength": 17,
+        "protection": 14,
+        "speed": 1,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.295,
+        "gold": 0.24,
+        "cost": {
+          "gold": 9,
+          "food": 6,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 13,
+        "name": "Shield Fellowship",
+        "role": "Guardian",
+        "affinity": "Highlands",
+        "age": 2,
+        "strength": 15,
+        "protection": 21,
+        "speed": 0.7,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.354,
+        "gold": 0.288,
+        "cost": {
+          "gold": 11,
+          "food": 8,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 14,
+        "name": "Royal Rider",
+        "role": "Elite",
+        "affinity": "Woods",
+        "age": 2,
+        "strength": 24,
+        "protection": 18,
+        "speed": 1,
+        "command": 2,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.501,
+        "gold": 0.408,
+        "cost": {
+          "gold": 16,
+          "food": 11,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 15,
+        "name": "Border Ranger",
+        "role": "Scout",
+        "affinity": "Woods",
+        "age": 2,
+        "strength": 7,
+        "protection": 7,
+        "speed": 2,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.177,
+        "gold": 0.144,
+        "cost": {
+          "gold": 6,
+          "food": 4,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 16,
+        "name": "City Watch",
+        "role": "Core",
+        "affinity": "Plains",
+        "age": 2,
+        "strength": 17,
+        "protection": 14,
+        "speed": 1,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.295,
+        "gold": 0.24,
+        "cost": {
+          "gold": 9,
+          "food": 6,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 17,
+        "name": "Mountain Guard",
+        "role": "Guardian",
+        "affinity": "Highlands",
+        "age": 2,
+        "strength": 15,
+        "protection": 21,
+        "speed": 0.7,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.354,
+        "gold": 0.288,
+        "cost": {
+          "gold": 11,
+          "food": 8,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 18,
+        "name": "River Galley",
+        "role": "Swift",
+        "affinity": "Rivers",
+        "age": 2,
+        "strength": 14,
+        "protection": 11,
+        "speed": 1.6,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.354,
+        "gold": 0.288,
+        "cost": {
+          "gold": 11,
+          "food": 8,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 19,
+        "name": "Supply Wagon",
+        "role": "Carrier",
+        "affinity": "Rivers",
+        "age": 2,
+        "strength": 2,
+        "protection": 8,
+        "speed": 1.2,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.177,
+        "gold": 0.144,
+        "cost": {
+          "gold": 6,
+          "food": 4,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 20,
+        "name": "Field Physician",
+        "role": "Medic",
+        "affinity": "Plains",
+        "age": 2,
+        "strength": 5,
+        "protection": 10,
+        "speed": 1,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.236,
+        "gold": 0.192,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 21,
+        "name": "Engineering Guild",
+        "role": "Officer",
+        "affinity": "Highlands",
+        "age": 2,
+        "strength": 7,
+        "protection": 11,
+        "speed": 1,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.236,
+        "gold": 0.192,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 22,
+        "name": "Herald",
+        "role": "Officer",
+        "affinity": "Woods",
+        "age": 2,
+        "strength": 7,
+        "protection": 11,
+        "speed": 1,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.236,
+        "gold": 0.192,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 3
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 23,
+        "name": "Sacred Knight",
+        "role": "Mystic",
+        "affinity": "Rivers",
+        "age": 2,
+        "strength": 20,
+        "protection": 13,
+        "speed": 1.1,
+        "command": 1,
+        "training": 30,
+        "endurance": 120,
+        "food": 0.148,
+        "gold": 0.12,
+        "cost": {
+          "gold": 5,
+          "food": 3,
+          "mana": 14
+        },
+        "upgradeCost": {
+          "gold": 5
+        }
+      },
+      {
+        "id": 24,
+        "name": "Line Cohort",
+        "role": "Core",
+        "affinity": "Plains",
+        "age": 3,
+        "strength": 28,
+        "protection": 23,
+        "speed": 1,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.34,
+        "gold": 0.28,
+        "cost": {
+          "gold": 12,
+          "food": 8,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 25,
+        "name": "Vanguard",
+        "role": "Swift",
+        "affinity": "Highlands",
+        "age": 3,
+        "strength": 24,
+        "protection": 17,
+        "speed": 1.6,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.408,
+        "gold": 0.336,
+        "cost": {
+          "gold": 15,
+          "food": 10,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 26,
+        "name": "Heavy Guard",
+        "role": "Guardian",
+        "affinity": "Woods",
+        "age": 3,
+        "strength": 25,
+        "protection": 35,
+        "speed": 0.7,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.408,
+        "gold": 0.336,
+        "cost": {
+          "gold": 15,
+          "food": 10,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 27,
+        "name": "Frontier Cavalry",
+        "role": "Swift",
+        "affinity": "Rivers",
+        "age": 3,
+        "strength": 24,
+        "protection": 17,
+        "speed": 1.6,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.408,
+        "gold": 0.336,
+        "cost": {
+          "gold": 15,
+          "food": 10,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 28,
+        "name": "Highland Regiment",
+        "role": "Guardian",
+        "affinity": "Highlands",
+        "age": 3,
+        "strength": 25,
+        "protection": 35,
+        "speed": 0.7,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.408,
+        "gold": 0.336,
+        "cost": {
+          "gold": 15,
+          "food": 10,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 29,
+        "name": "Expedition Company",
+        "role": "Scout",
+        "affinity": "Woods",
+        "age": 3,
+        "strength": 11,
+        "protection": 12,
+        "speed": 2,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.204,
+        "gold": 0.168,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 30,
+        "name": "Ironclad Escort",
+        "role": "Elite",
+        "affinity": "Coast",
+        "age": 3,
+        "strength": 39,
+        "protection": 30,
+        "speed": 1,
+        "command": 2,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.578,
+        "gold": 0.476,
+        "cost": {
+          "gold": 21,
+          "food": 14,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 31,
+        "name": "Steam Transport",
+        "role": "Carrier",
+        "affinity": "Rivers",
+        "age": 3,
+        "strength": 3,
+        "protection": 14,
+        "speed": 1.2,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.204,
+        "gold": 0.168,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 32,
+        "name": "Railway Corps",
+        "role": "Carrier",
+        "affinity": "Plains",
+        "age": 3,
+        "strength": 3,
+        "protection": 14,
+        "speed": 1.2,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.204,
+        "gold": 0.168,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 33,
+        "name": "Field Hospital",
+        "role": "Medic",
+        "affinity": "Highlands",
+        "age": 3,
+        "strength": 8,
+        "protection": 16,
+        "speed": 1,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.272,
+        "gold": 0.224,
+        "cost": {
+          "gold": 10,
+          "food": 7,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 34,
+        "name": "Signal Company",
+        "role": "Officer",
+        "affinity": "Woods",
+        "age": 3,
+        "strength": 11,
+        "protection": 18,
+        "speed": 1,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.272,
+        "gold": 0.224,
+        "cost": {
+          "gold": 10,
+          "food": 7,
+          "wood": 4
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 35,
+        "name": "Rune Guard",
+        "role": "Mystic",
+        "affinity": "Rivers",
+        "age": 3,
+        "strength": 34,
+        "protection": 21,
+        "speed": 1.1,
+        "command": 1,
+        "training": 40,
+        "endurance": 145,
+        "food": 0.17,
+        "gold": 0.14,
+        "cost": {
+          "gold": 6,
+          "food": 4,
+          "mana": 18
+        },
+        "upgradeCost": {
+          "gold": 7
+        }
+      },
+      {
+        "id": 36,
+        "name": "Modern Regiment",
+        "role": "Core",
+        "affinity": "Plains",
+        "age": 4,
+        "strength": 45,
+        "protection": 36,
+        "speed": 1,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.385,
+        "gold": 0.32,
+        "cost": {
+          "gold": 15,
+          "food": 10,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 37,
+        "name": "Mechanized Cohort",
+        "role": "Swift",
+        "affinity": "Highlands",
+        "age": 4,
+        "strength": 38,
+        "protection": 27,
+        "speed": 1.6,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.462,
+        "gold": 0.384,
+        "cost": {
+          "gold": 18,
+          "food": 12,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 38,
+        "name": "Armored Guardian",
+        "role": "Guardian",
+        "affinity": "Woods",
+        "age": 4,
+        "strength": 41,
+        "protection": 54,
+        "speed": 0.7,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.462,
+        "gold": 0.384,
+        "cost": {
+          "gold": 18,
+          "food": 12,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 39,
+        "name": "Rapid Response Group",
+        "role": "Elite",
+        "affinity": "Rivers",
+        "age": 4,
+        "strength": 63,
+        "protection": 47,
+        "speed": 1,
+        "command": 2,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.655,
+        "gold": 0.544,
+        "cost": {
+          "gold": 26,
+          "food": 17,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 40,
+        "name": "Survey Squadron",
+        "role": "Scout",
+        "affinity": "Plains",
+        "age": 4,
+        "strength": 18,
+        "protection": 18,
+        "speed": 2,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.231,
+        "gold": 0.192,
+        "cost": {
+          "gold": 9,
+          "food": 6,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 41,
+        "name": "Air Transport Wing",
+        "role": "Carrier",
+        "affinity": "Sky",
+        "age": 4,
+        "strength": 5,
+        "protection": 22,
+        "speed": 1.2,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.231,
+        "gold": 0.192,
+        "cost": {
+          "gold": 9,
+          "food": 6,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 42,
+        "name": "Fleet Escort",
+        "role": "Guardian",
+        "affinity": "Coast",
+        "age": 4,
+        "strength": 41,
+        "protection": 54,
+        "speed": 0.7,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.462,
+        "gold": 0.384,
+        "cost": {
+          "gold": 18,
+          "food": 12,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 43,
+        "name": "Industrial Support Corps",
+        "role": "Carrier",
+        "affinity": "Rivers",
+        "age": 4,
+        "strength": 5,
+        "protection": 22,
+        "speed": 1.2,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.231,
+        "gold": 0.192,
+        "cost": {
+          "gold": 9,
+          "food": 6,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 44,
+        "name": "Mobile Medical Unit",
+        "role": "Medic",
+        "affinity": "Plains",
+        "age": 4,
+        "strength": 14,
+        "protection": 25,
+        "speed": 1,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.308,
+        "gold": 0.256,
+        "cost": {
+          "gold": 12,
+          "food": 8,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 45,
+        "name": "Command Vehicle",
+        "role": "Officer",
+        "affinity": "Highlands",
+        "age": 4,
+        "strength": 18,
+        "protection": 29,
+        "speed": 1,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.308,
+        "gold": 0.256,
+        "cost": {
+          "gold": 12,
+          "food": 8,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 46,
+        "name": "Arcane Response Team",
+        "role": "Mystic",
+        "affinity": "Woods",
+        "age": 4,
+        "strength": 54,
+        "protection": 32,
+        "speed": 1.1,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.193,
+        "gold": 0.16,
+        "cost": {
+          "gold": 8,
+          "food": 5,
+          "mana": 22
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 47,
+        "name": "Peacekeeper",
+        "role": "Officer",
+        "affinity": "Rivers",
+        "age": 4,
+        "strength": 18,
+        "protection": 29,
+        "speed": 1,
+        "command": 1,
+        "training": 50,
+        "endurance": 175,
+        "food": 0.308,
+        "gold": 0.256,
+        "cost": {
+          "gold": 12,
+          "food": 8,
+          "wood": 5
+        },
+        "upgradeCost": {
+          "gold": 9
+        }
+      },
+      {
+        "id": 48,
+        "name": "Aether Legion",
+        "role": "Core",
+        "affinity": "Plains",
+        "age": 5,
+        "strength": 72,
+        "protection": 58,
+        "speed": 1,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.43,
+        "gold": 0.36,
+        "cost": {
+          "gold": 18,
+          "food": 12,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 49,
+        "name": "Autonomous Guardian",
+        "role": "Automaton",
+        "affinity": "Highlands",
+        "age": 5,
+        "strength": 79,
+        "protection": 64,
+        "speed": 1,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.602,
+        "gold": 0.504,
+        "cost": {
+          "gold": 26,
+          "food": 17,
+          "iron": 12
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 50,
+        "name": "Sky Cavalry",
+        "role": "Swift",
+        "affinity": "Sky",
+        "age": 5,
+        "strength": 61,
+        "protection": 44,
+        "speed": 1.6,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.516,
+        "gold": 0.432,
+        "cost": {
+          "gold": 22,
+          "food": 15,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 51,
+        "name": "Adaptive Cohort",
+        "role": "Elite",
+        "affinity": "Rivers",
+        "age": 5,
+        "strength": 101,
+        "protection": 75,
+        "speed": 1,
+        "command": 2,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.731,
+        "gold": 0.612,
+        "cost": {
+          "gold": 31,
+          "food": 21,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 52,
+        "name": "Crystal Sentinel",
+        "role": "Guardian",
+        "affinity": "Plains",
+        "age": 5,
+        "strength": 65,
+        "protection": 87,
+        "speed": 0.7,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.516,
+        "gold": 0.432,
+        "cost": {
+          "gold": 22,
+          "food": 15,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 53,
+        "name": "Sky Frigate",
+        "role": "Guardian",
+        "affinity": "Sky",
+        "age": 5,
+        "strength": 65,
+        "protection": 87,
+        "speed": 0.7,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.516,
+        "gold": 0.432,
+        "cost": {
+          "gold": 22,
+          "food": 15,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 54,
+        "name": "Grand Carrier",
+        "role": "Carrier",
+        "affinity": "Woods",
+        "age": 5,
+        "strength": 7,
+        "protection": 35,
+        "speed": 1.2,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.258,
+        "gold": 0.216,
+        "cost": {
+          "gold": 11,
+          "food": 8,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 55,
+        "name": "Deepwater Vessel",
+        "role": "Scout",
+        "affinity": "Coast",
+        "age": 5,
+        "strength": 29,
+        "protection": 29,
+        "speed": 2,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.258,
+        "gold": 0.216,
+        "cost": {
+          "gold": 11,
+          "food": 8,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 56,
+        "name": "Predictive Command",
+        "role": "Officer",
+        "affinity": "Plains",
+        "age": 5,
+        "strength": 29,
+        "protection": 46,
+        "speed": 1,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.344,
+        "gold": 0.288,
+        "cost": {
+          "gold": 15,
+          "food": 10,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 57,
+        "name": "Reconstruction Swarm",
+        "role": "Automaton",
+        "affinity": "Highlands",
+        "age": 5,
+        "strength": 79,
+        "protection": 64,
+        "speed": 1,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.602,
+        "gold": 0.504,
+        "cost": {
+          "gold": 26,
+          "food": 17,
+          "iron": 12
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 58,
+        "name": "Astral Physician",
+        "role": "Medic",
+        "affinity": "Woods",
+        "age": 5,
+        "strength": 22,
+        "protection": 41,
+        "speed": 1,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.344,
+        "gold": 0.288,
+        "cost": {
+          "gold": 15,
+          "food": 10,
+          "wood": 6
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 59,
+        "name": "Dimensional Surveyor",
+        "role": "Mystic",
+        "affinity": "Rivers",
+        "age": 5,
+        "strength": 86,
+        "protection": 52,
+        "speed": 1.1,
+        "command": 1,
+        "training": 60,
+        "endurance": 210,
+        "food": 0.215,
+        "gold": 0.18,
+        "cost": {
+          "gold": 9,
+          "food": 6,
+          "mana": 26
+        },
+        "upgradeCost": {
+          "gold": 11
+        }
+      },
+      {
+        "id": 60,
+        "name": "Ascendant Legion",
+        "role": "Core",
+        "affinity": "Plains",
+        "age": 6,
+        "strength": 115,
+        "protection": 92,
+        "speed": 1,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.475,
+        "gold": 0.4,
+        "cost": {
+          "gold": 21,
+          "food": 14,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 61,
+        "name": "Eternal Guard",
+        "role": "Guardian",
+        "affinity": "Highlands",
+        "age": 6,
+        "strength": 104,
+        "protection": 138,
+        "speed": 0.7,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.57,
+        "gold": 0.48,
+        "cost": {
+          "gold": 26,
+          "food": 17,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 62,
+        "name": "Living Colossus",
+        "role": "Elite",
+        "affinity": "Highlands",
+        "age": 6,
+        "strength": 161,
+        "protection": 120,
+        "speed": 1,
+        "command": 2,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.808,
+        "gold": 0.68,
+        "cost": {
+          "gold": 36,
+          "food": 24,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 63,
+        "name": "Celestial Ranger",
+        "role": "Scout",
+        "affinity": "Sky",
+        "age": 6,
+        "strength": 46,
+        "protection": 46,
+        "speed": 2,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.285,
+        "gold": 0.24,
+        "cost": {
+          "gold": 13,
+          "food": 9,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 64,
+        "name": "Phase Walker",
+        "role": "Swift",
+        "affinity": "Sky",
+        "age": 6,
+        "strength": 98,
+        "protection": 69,
+        "speed": 1.6,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.57,
+        "gold": 0.48,
+        "cost": {
+          "gold": 26,
+          "food": 17,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 65,
+        "name": "Worldship",
+        "role": "Carrier",
+        "affinity": "Sky",
+        "age": 6,
+        "strength": 12,
+        "protection": 55,
+        "speed": 1.2,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.285,
+        "gold": 0.24,
+        "cost": {
+          "gold": 13,
+          "food": 9,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 66,
+        "name": "Stellar Escort",
+        "role": "Guardian",
+        "affinity": "Sky",
+        "age": 6,
+        "strength": 104,
+        "protection": 138,
+        "speed": 0.7,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.57,
+        "gold": 0.48,
+        "cost": {
+          "gold": 26,
+          "food": 17,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 67,
+        "name": "Quantum Command",
+        "role": "Officer",
+        "affinity": "Rivers",
+        "age": 6,
+        "strength": 46,
+        "protection": 74,
+        "speed": 1,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.38,
+        "gold": 0.32,
+        "cost": {
+          "gold": 17,
+          "food": 12,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 68,
+        "name": "Automated Host",
+        "role": "Automaton",
+        "affinity": "Plains",
+        "age": 6,
+        "strength": 127,
+        "protection": 101,
+        "speed": 1,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.665,
+        "gold": 0.56,
+        "cost": {
+          "gold": 30,
+          "food": 20,
+          "iron": 14
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 69,
+        "name": "Restoration Engine",
+        "role": "Medic",
+        "affinity": "Highlands",
+        "age": 6,
+        "strength": 35,
+        "protection": 64,
+        "speed": 1,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.38,
+        "gold": 0.32,
+        "cost": {
+          "gold": 17,
+          "food": 12,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 70,
+        "name": "Divine Champion",
+        "role": "Mystic",
+        "affinity": "Woods",
+        "age": 6,
+        "strength": 138,
+        "protection": 83,
+        "speed": 1.1,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.238,
+        "gold": 0.2,
+        "cost": {
+          "gold": 11,
+          "food": 7,
+          "mana": 30
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      },
+      {
+        "id": 71,
+        "name": "Realmkeeper",
+        "role": "Officer",
+        "affinity": "Rivers",
+        "age": 6,
+        "strength": 46,
+        "protection": 74,
+        "speed": 1,
+        "command": 1,
+        "training": 75,
+        "endurance": 250,
+        "food": 0.38,
+        "gold": 0.32,
+        "cost": {
+          "gold": 17,
+          "food": 12,
+          "wood": 7
+        },
+        "upgradeCost": {
+          "gold": 13
+        }
+      }
+    ],
+    "traits": {
+      "Core": "Steady power with modest upkeep",
+      "Guardian": "+20% power while stationed",
+      "Swift": "Fast movement across regions",
+      "Scout": "+8% force speed",
+      "Elite": "Exceptional power, 2 command",
+      "Medic": "+50% force recovery",
+      "Carrier": "−20% force upkeep",
+      "Automaton": "Requires iron instead of timber",
+      "Mystic": "+25% power in Skytide",
+      "Officer": "+8% force power"
+    },
+    "ranks": [
+      "Recruit",
+      "Trained",
+      "Experienced",
+      "Veteran",
+      "Elite",
+      "Legendary"
+    ],
+    "promotions": [
+      {
+        "id": "Core Resolve",
+        "role": "Core",
+        "name": "Resolve",
+        "effect": "+10% power",
+        "value": 0.1
+      },
+      {
+        "id": "Core Travel",
+        "role": "Core",
+        "name": "Travel",
+        "effect": "+20% speed",
+        "value": 0.2
+      },
+      {
+        "id": "Core Economy",
+        "role": "Core",
+        "name": "Economy",
+        "effect": "−10% upkeep",
+        "value": 0.1
+      },
+      {
+        "id": "Core Healing",
+        "role": "Core",
+        "name": "Healing",
+        "effect": "+25% recovery",
+        "value": 0.25
+      },
+      {
+        "id": "Core Leadership",
+        "role": "Core",
+        "name": "Leadership",
+        "effect": "+2 command",
+        "value": 2
+      },
+      {
+        "id": "Core Tradition",
+        "role": "Core",
+        "name": "Tradition",
+        "effect": "+25% experience",
+        "value": 0.25
+      },
+      {
+        "id": "Guardian Resolve",
+        "role": "Guardian",
+        "name": "Resolve",
+        "effect": "+16% power",
+        "value": 0.16
+      },
+      {
+        "id": "Guardian Travel",
+        "role": "Guardian",
+        "name": "Travel",
+        "effect": "+10% speed",
+        "value": 0.1
+      },
+      {
+        "id": "Guardian Economy",
+        "role": "Guardian",
+        "name": "Economy",
+        "effect": "−10% upkeep",
+        "value": 0.1
+      },
+      {
+        "id": "Guardian Healing",
+        "role": "Guardian",
+        "name": "Healing",
+        "effect": "+30% recovery",
+        "value": 0.3
+      },
+      {
+        "id": "Guardian Leadership",
+        "role": "Guardian",
+        "name": "Leadership",
+        "effect": "+2 command",
+        "value": 2
+      },
+      {
+        "id": "Guardian Tradition",
+        "role": "Guardian",
+        "name": "Tradition",
+        "effect": "+20% experience",
+        "value": 0.2
+      },
+      {
+        "id": "Swift Resolve",
+        "role": "Swift",
+        "name": "Resolve",
+        "effect": "+10% power",
+        "value": 0.1
+      },
+      {
+        "id": "Swift Travel",
+        "role": "Swift",
+        "name": "Travel",
+        "effect": "+30% speed",
+        "value": 0.3
+      },
+      {
+        "id": "Swift Economy",
+        "role": "Swift",
+        "name": "Economy",
+        "effect": "−10% upkeep",
+        "value": 0.1
+      },
+      {
+        "id": "Swift Healing",
+        "role": "Swift",
+        "name": "Healing",
+        "effect": "+20% recovery",
+        "value": 0.2
+      },
+      {
+        "id": "Swift Leadership",
+        "role": "Swift",
+        "name": "Leadership",
+        "effect": "+1 command",
+        "value": 1
+      },
+      {
+        "id": "Swift Tradition",
+        "role": "Swift",
+        "name": "Tradition",
+        "effect": "+30% experience",
+        "value": 0.3
+      },
+      {
+        "id": "Scout Resolve",
+        "role": "Scout",
+        "name": "Resolve",
+        "effect": "+8% power",
+        "value": 0.08
+      },
+      {
+        "id": "Scout Travel",
+        "role": "Scout",
+        "name": "Travel",
+        "effect": "+35% speed",
+        "value": 0.35
+      },
+      {
+        "id": "Scout Economy",
+        "role": "Scout",
+        "name": "Economy",
+        "effect": "−12% upkeep",
+        "value": 0.12
+      },
+      {
+        "id": "Scout Healing",
+        "role": "Scout",
+        "name": "Healing",
+        "effect": "+20% recovery",
+        "value": 0.2
+      },
+      {
+        "id": "Scout Leadership",
+        "role": "Scout",
+        "name": "Leadership",
+        "effect": "+1 command",
+        "value": 1
+      },
+      {
+        "id": "Scout Tradition",
+        "role": "Scout",
+        "name": "Tradition",
+        "effect": "+30% experience",
+        "value": 0.3
+      },
+      {
+        "id": "Elite Resolve",
+        "role": "Elite",
+        "name": "Resolve",
+        "effect": "+18% power",
+        "value": 0.18
+      },
+      {
+        "id": "Elite Travel",
+        "role": "Elite",
+        "name": "Travel",
+        "effect": "+18% speed",
+        "value": 0.18
+      },
+      {
+        "id": "Elite Economy",
+        "role": "Elite",
+        "name": "Economy",
+        "effect": "−6% upkeep",
+        "value": 0.06
+      },
+      {
+        "id": "Elite Healing",
+        "role": "Elite",
+        "name": "Healing",
+        "effect": "+22% recovery",
+        "value": 0.22
+      },
+      {
+        "id": "Elite Leadership",
+        "role": "Elite",
+        "name": "Leadership",
+        "effect": "+2 command",
+        "value": 2
+      },
+      {
+        "id": "Elite Tradition",
+        "role": "Elite",
+        "name": "Tradition",
+        "effect": "+20% experience",
+        "value": 0.2
+      },
+      {
+        "id": "Medic Resolve",
+        "role": "Medic",
+        "name": "Resolve",
+        "effect": "+6% power",
+        "value": 0.06
+      },
+      {
+        "id": "Medic Travel",
+        "role": "Medic",
+        "name": "Travel",
+        "effect": "+16% speed",
+        "value": 0.16
+      },
+      {
+        "id": "Medic Economy",
+        "role": "Medic",
+        "name": "Economy",
+        "effect": "−10% upkeep",
+        "value": 0.1
+      },
+      {
+        "id": "Medic Healing",
+        "role": "Medic",
+        "name": "Healing",
+        "effect": "+50% recovery",
+        "value": 0.5
+      },
+      {
+        "id": "Medic Leadership",
+        "role": "Medic",
+        "name": "Leadership",
+        "effect": "+1 command",
+        "value": 1
+      },
+      {
+        "id": "Medic Tradition",
+        "role": "Medic",
+        "name": "Tradition",
+        "effect": "+30% experience",
+        "value": 0.3
+      },
+      {
+        "id": "Carrier Resolve",
+        "role": "Carrier",
+        "name": "Resolve",
+        "effect": "+6% power",
+        "value": 0.06
+      },
+      {
+        "id": "Carrier Travel",
+        "role": "Carrier",
+        "name": "Travel",
+        "effect": "+25% speed",
+        "value": 0.25
+      },
+      {
+        "id": "Carrier Economy",
+        "role": "Carrier",
+        "name": "Economy",
+        "effect": "−20% upkeep",
+        "value": 0.2
+      },
+      {
+        "id": "Carrier Healing",
+        "role": "Carrier",
+        "name": "Healing",
+        "effect": "+15% recovery",
+        "value": 0.15
+      },
+      {
+        "id": "Carrier Leadership",
+        "role": "Carrier",
+        "name": "Leadership",
+        "effect": "+2 command",
+        "value": 2
+      },
+      {
+        "id": "Carrier Tradition",
+        "role": "Carrier",
+        "name": "Tradition",
+        "effect": "+25% experience",
+        "value": 0.25
+      },
+      {
+        "id": "Automaton Resolve",
+        "role": "Automaton",
+        "name": "Resolve",
+        "effect": "+14% power",
+        "value": 0.14
+      },
+      {
+        "id": "Automaton Travel",
+        "role": "Automaton",
+        "name": "Travel",
+        "effect": "+20% speed",
+        "value": 0.2
+      },
+      {
+        "id": "Automaton Economy",
+        "role": "Automaton",
+        "name": "Economy",
+        "effect": "−15% upkeep",
+        "value": 0.15
+      },
+      {
+        "id": "Automaton Healing",
+        "role": "Automaton",
+        "name": "Healing",
+        "effect": "+30% recovery",
+        "value": 0.3
+      },
+      {
+        "id": "Automaton Leadership",
+        "role": "Automaton",
+        "name": "Leadership",
+        "effect": "+1 command",
+        "value": 1
+      },
+      {
+        "id": "Automaton Tradition",
+        "role": "Automaton",
+        "name": "Tradition",
+        "effect": "+15% experience",
+        "value": 0.15
+      },
+      {
+        "id": "Mystic Resolve",
+        "role": "Mystic",
+        "name": "Resolve",
+        "effect": "+15% power",
+        "value": 0.15
+      },
+      {
+        "id": "Mystic Travel",
+        "role": "Mystic",
+        "name": "Travel",
+        "effect": "+12% speed",
+        "value": 0.12
+      },
+      {
+        "id": "Mystic Economy",
+        "role": "Mystic",
+        "name": "Economy",
+        "effect": "−8% upkeep",
+        "value": 0.08
+      },
+      {
+        "id": "Mystic Healing",
+        "role": "Mystic",
+        "name": "Healing",
+        "effect": "+30% recovery",
+        "value": 0.3
+      },
+      {
+        "id": "Mystic Leadership",
+        "role": "Mystic",
+        "name": "Leadership",
+        "effect": "+1 command",
+        "value": 1
+      },
+      {
+        "id": "Mystic Tradition",
+        "role": "Mystic",
+        "name": "Tradition",
+        "effect": "+40% experience",
+        "value": 0.4
+      },
+      {
+        "id": "Officer Resolve",
+        "role": "Officer",
+        "name": "Resolve",
+        "effect": "+8% power",
+        "value": 0.08
+      },
+      {
+        "id": "Officer Travel",
+        "role": "Officer",
+        "name": "Travel",
+        "effect": "+16% speed",
+        "value": 0.16
+      },
+      {
+        "id": "Officer Economy",
+        "role": "Officer",
+        "name": "Economy",
+        "effect": "−10% upkeep",
+        "value": 0.1
+      },
+      {
+        "id": "Officer Healing",
+        "role": "Officer",
+        "name": "Healing",
+        "effect": "+20% recovery",
+        "value": 0.2
+      },
+      {
+        "id": "Officer Leadership",
+        "role": "Officer",
+        "name": "Leadership",
+        "effect": "+3 command",
+        "value": 3
+      },
+      {
+        "id": "Officer Tradition",
+        "role": "Officer",
+        "name": "Tradition",
+        "effect": "+35% experience",
+        "value": 0.35
+      }
+    ],
+    "stances": {
+      "Sentinel": "+10% stationed power · standard travel",
+      "Expedition": "+30% speed · +15% upkeep",
+      "Relief": "+50% recovery · −10% power"
+    },
+    "officers": [
+      "Serath",
+      "Tala",
+      "Corin",
+      "Neris",
+      "Olya",
+      "Fenn",
+      "Kato",
+      "Vira",
+      "Leona",
+      "Esra",
+      "Ansel",
+      "Isla"
+    ],
+    "banners": [
+      "Dawn",
+      "Oak",
+      "Iris",
+      "Crest",
+      "Flame",
+      "Breeze",
+      "Oath",
+      "Rose",
+      "Wave",
+      "Moon",
+      "Fox",
+      "Raven"
+    ],
+    "formations": [
+      {
+        "age": 1,
+        "plans": [
+          {
+            "name": "Homeland Guard",
+            "ids": [
+              5,
+              1
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Pathfinders",
+            "ids": [
+              4,
+              6
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Supply line",
+            "ids": [
+              8,
+              1
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Relief mission",
+            "ids": [
+              7,
+              1
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Anchorage",
+            "ids": [
+              5,
+              5,
+              8
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Waywatch",
+            "ids": [
+              4,
+              5,
+              11
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Mobile reserve",
+            "ids": [
+              6,
+              6,
+              7
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "First expedition",
+            "ids": [
+              1,
+              6,
+              8
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Council escort",
+            "ids": [
+              11,
+              1,
+              1
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Star pact",
+            "ids": [
+              10,
+              1,
+              5
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Wind host",
+            "ids": [
+              6,
+              4,
+              6,
+              8
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Sanctuary",
+            "ids": [
+              5,
+              5,
+              7,
+              11
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Crown host",
+            "ids": [
+              1,
+              1,
+              5,
+              11
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Royal commission",
+            "ids": [
+              1,
+              1,
+              11,
+              7
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Trade convoy",
+            "ids": [
+              8,
+              8,
+              1,
+              4
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Storm company",
+            "ids": [
+              10,
+              10,
+              6,
+              7
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Rescue guild",
+            "ids": [
+              7,
+              7,
+              5,
+              6
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Grand host",
+            "ids": [
+              1,
+              1,
+              5,
+              5,
+              8,
+              11
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Temple order",
+            "ids": [
+              10,
+              10,
+              7,
+              8,
+              11
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Vernal company",
+            "ids": [
+              5,
+              1,
+              8,
+              7,
+              4
+            ],
+            "stance": "Relief"
+          }
+        ]
+      },
+      {
+        "age": 2,
+        "plans": [
+          {
+            "name": "Homeland Guard",
+            "ids": [
+              17,
+              16
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Pathfinders",
+            "ids": [
+              15,
+              18
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Supply line",
+            "ids": [
+              19,
+              16
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Relief mission",
+            "ids": [
+              20,
+              16
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Anchorage",
+            "ids": [
+              17,
+              17,
+              19
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Waywatch",
+            "ids": [
+              15,
+              17,
+              22
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Mobile reserve",
+            "ids": [
+              18,
+              18,
+              20
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "First expedition",
+            "ids": [
+              16,
+              18,
+              19
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Council escort",
+            "ids": [
+              22,
+              16,
+              16
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Star pact",
+            "ids": [
+              23,
+              16,
+              17
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Wind host",
+            "ids": [
+              18,
+              15,
+              18,
+              19
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Sanctuary",
+            "ids": [
+              17,
+              17,
+              20,
+              22
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Crown host",
+            "ids": [
+              16,
+              16,
+              17,
+              22
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Royal commission",
+            "ids": [
+              14,
+              16,
+              22,
+              20
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Trade convoy",
+            "ids": [
+              19,
+              19,
+              16,
+              15
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Storm company",
+            "ids": [
+              23,
+              23,
+              18,
+              20
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Rescue guild",
+            "ids": [
+              20,
+              20,
+              17,
+              18
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Grand host",
+            "ids": [
+              16,
+              16,
+              17,
+              17,
+              19,
+              22
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Temple order",
+            "ids": [
+              23,
+              23,
+              20,
+              19,
+              22
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Vernal company",
+            "ids": [
+              17,
+              16,
+              19,
+              20,
+              15
+            ],
+            "stance": "Relief"
+          }
+        ]
+      },
+      {
+        "age": 3,
+        "plans": [
+          {
+            "name": "Homeland Guard",
+            "ids": [
+              28,
+              24
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Pathfinders",
+            "ids": [
+              29,
+              27
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Supply line",
+            "ids": [
+              32,
+              24
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Relief mission",
+            "ids": [
+              33,
+              24
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Anchorage",
+            "ids": [
+              28,
+              28,
+              32
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Waywatch",
+            "ids": [
+              29,
+              28,
+              34
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Mobile reserve",
+            "ids": [
+              27,
+              27,
+              33
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "First expedition",
+            "ids": [
+              24,
+              27,
+              32
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Council escort",
+            "ids": [
+              34,
+              24,
+              24
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Star pact",
+            "ids": [
+              35,
+              24,
+              28
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Wind host",
+            "ids": [
+              27,
+              29,
+              27,
+              32
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Sanctuary",
+            "ids": [
+              28,
+              28,
+              33,
+              34
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Crown host",
+            "ids": [
+              24,
+              24,
+              28,
+              34
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Royal commission",
+            "ids": [
+              30,
+              24,
+              34,
+              33
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Trade convoy",
+            "ids": [
+              32,
+              32,
+              24,
+              29
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Storm company",
+            "ids": [
+              35,
+              35,
+              27,
+              33
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Rescue guild",
+            "ids": [
+              33,
+              33,
+              28,
+              27
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Grand host",
+            "ids": [
+              24,
+              24,
+              28,
+              28,
+              32,
+              34
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Temple order",
+            "ids": [
+              35,
+              35,
+              33,
+              32,
+              34
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Vernal company",
+            "ids": [
+              28,
+              24,
+              32,
+              33,
+              29
+            ],
+            "stance": "Relief"
+          }
+        ]
+      },
+      {
+        "age": 4,
+        "plans": [
+          {
+            "name": "Homeland Guard",
+            "ids": [
+              42,
+              36
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Pathfinders",
+            "ids": [
+              40,
+              37
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Supply line",
+            "ids": [
+              43,
+              36
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Relief mission",
+            "ids": [
+              44,
+              36
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Anchorage",
+            "ids": [
+              42,
+              42,
+              43
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Waywatch",
+            "ids": [
+              40,
+              42,
+              47
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Mobile reserve",
+            "ids": [
+              37,
+              37,
+              44
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "First expedition",
+            "ids": [
+              36,
+              37,
+              43
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Council escort",
+            "ids": [
+              47,
+              36,
+              36
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Star pact",
+            "ids": [
+              46,
+              36,
+              42
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Wind host",
+            "ids": [
+              37,
+              40,
+              37,
+              43
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Sanctuary",
+            "ids": [
+              42,
+              42,
+              44,
+              47
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Crown host",
+            "ids": [
+              36,
+              36,
+              42,
+              47
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Royal commission",
+            "ids": [
+              39,
+              36,
+              47,
+              44
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Trade convoy",
+            "ids": [
+              43,
+              43,
+              36,
+              40
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Storm company",
+            "ids": [
+              46,
+              46,
+              37,
+              44
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Rescue guild",
+            "ids": [
+              44,
+              44,
+              42,
+              37
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Grand host",
+            "ids": [
+              36,
+              36,
+              42,
+              42,
+              43,
+              47
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Temple order",
+            "ids": [
+              46,
+              46,
+              44,
+              43,
+              47
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Vernal company",
+            "ids": [
+              42,
+              36,
+              43,
+              44,
+              40
+            ],
+            "stance": "Relief"
+          }
+        ]
+      },
+      {
+        "age": 5,
+        "plans": [
+          {
+            "name": "Homeland Guard",
+            "ids": [
+              53,
+              48
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Pathfinders",
+            "ids": [
+              55,
+              50
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Supply line",
+            "ids": [
+              54,
+              48
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Relief mission",
+            "ids": [
+              58,
+              48
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Anchorage",
+            "ids": [
+              53,
+              53,
+              54
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Waywatch",
+            "ids": [
+              55,
+              53,
+              56
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Mobile reserve",
+            "ids": [
+              50,
+              50,
+              58
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "First expedition",
+            "ids": [
+              48,
+              50,
+              54
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Council escort",
+            "ids": [
+              56,
+              48,
+              48
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Star pact",
+            "ids": [
+              59,
+              48,
+              53
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Wind host",
+            "ids": [
+              50,
+              55,
+              50,
+              54
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Sanctuary",
+            "ids": [
+              53,
+              53,
+              58,
+              56
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Crown host",
+            "ids": [
+              48,
+              48,
+              53,
+              56
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Royal commission",
+            "ids": [
+              51,
+              48,
+              56,
+              58
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Trade convoy",
+            "ids": [
+              54,
+              54,
+              48,
+              55
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Storm company",
+            "ids": [
+              59,
+              59,
+              50,
+              58
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Rescue guild",
+            "ids": [
+              58,
+              58,
+              53,
+              50
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Grand host",
+            "ids": [
+              48,
+              48,
+              53,
+              53,
+              54,
+              56
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Temple order",
+            "ids": [
+              59,
+              59,
+              58,
+              54,
+              56
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Vernal company",
+            "ids": [
+              53,
+              48,
+              54,
+              58,
+              55
+            ],
+            "stance": "Relief"
+          }
+        ]
+      },
+      {
+        "age": 6,
+        "plans": [
+          {
+            "name": "Homeland Guard",
+            "ids": [
+              66,
+              60
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Pathfinders",
+            "ids": [
+              63,
+              64
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Supply line",
+            "ids": [
+              65,
+              60
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Relief mission",
+            "ids": [
+              69,
+              60
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Anchorage",
+            "ids": [
+              66,
+              66,
+              65
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Waywatch",
+            "ids": [
+              63,
+              66,
+              71
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Mobile reserve",
+            "ids": [
+              64,
+              64,
+              69
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "First expedition",
+            "ids": [
+              60,
+              64,
+              65
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Council escort",
+            "ids": [
+              71,
+              60,
+              60
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Star pact",
+            "ids": [
+              70,
+              60,
+              66
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Wind host",
+            "ids": [
+              64,
+              63,
+              64,
+              65
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Sanctuary",
+            "ids": [
+              66,
+              66,
+              69,
+              71
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Crown host",
+            "ids": [
+              60,
+              60,
+              66,
+              71
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Royal commission",
+            "ids": [
+              62,
+              60,
+              71,
+              69
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Trade convoy",
+            "ids": [
+              65,
+              65,
+              60,
+              63
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Storm company",
+            "ids": [
+              70,
+              70,
+              64,
+              69
+            ],
+            "stance": "Relief"
+          },
+          {
+            "name": "Rescue guild",
+            "ids": [
+              69,
+              69,
+              66,
+              64
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Grand host",
+            "ids": [
+              60,
+              60,
+              66,
+              66,
+              65,
+              71
+            ],
+            "stance": "Expedition"
+          },
+          {
+            "name": "Temple order",
+            "ids": [
+              70,
+              70,
+              69,
+              65,
+              71
+            ],
+            "stance": "Sentinel"
+          },
+          {
+            "name": "Vernal company",
+            "ids": [
+              66,
+              60,
+              65,
+              69,
+              63
+            ],
+            "stance": "Relief"
+          }
+        ]
+      }
+    ],
+    "aims": [
+      {
+        "name": "Border settlement",
+        "cost": {
+          "food": 8,
+          "gold": 6
+        },
+        "hold": 45,
+        "strength": 1.05,
+        "goal": "Local autonomy",
+        "bonus": "+30 culture"
+      },
+      {
+        "name": "Open passage",
+        "cost": {
+          "food": 14,
+          "gold": 10
+        },
+        "hold": 60,
+        "strength": 1.55,
+        "goal": "Joint council",
+        "bonus": "+30 knowledge"
+      },
+      {
+        "name": "Tributary charter",
+        "cost": {
+          "food": 20,
+          "gold": 15
+        },
+        "hold": 90,
+        "strength": 2.2,
+        "goal": "Tribute",
+        "bonus": "+30 coin"
+      }
+    ],
+    "settlements": [
+      {
+        "name": "Local autonomy",
+        "desc": "Restore civilian rule and gain 3 culture per minute for 5 minutes. +20 favor.",
+        "support": 35,
+        "duration": 300
+      },
+      {
+        "name": "Joint council",
+        "desc": "Share administration. +4 knowledge and 2 culture per minute for 10 minutes. +25 trust.",
+        "support": 75,
+        "duration": 600
+      },
+      {
+        "name": "Tribute",
+        "desc": "Collect 8 coin per minute for 5 minutes. −20 favor. Support drops 8 each minute. Below 20 ends collection.",
+        "support": 50,
+        "duration": 300
+      }
+    ],
+    "seats": [
+      {
+        "id": 0,
+        "name": "Northwatch",
+        "x": 22,
+        "y": 14
+      },
+      {
+        "id": 1,
+        "name": "Tidecross",
+        "x": 27,
+        "y": 17
+      },
+      {
+        "id": 2,
+        "name": "Glenharbor",
+        "x": 20,
+        "y": 19
+      },
+      {
+        "id": 3,
+        "name": "Sunspire",
+        "x": 32,
+        "y": 12
+      },
+      {
+        "id": 4,
+        "name": "Highgate",
+        "x": 13,
+        "y": 10
+      },
+      {
+        "id": 5,
+        "name": "Sylvenford",
+        "x": 29,
+        "y": 24
+      },
+      {
+        "id": 6,
+        "name": "Emberpass",
+        "x": 9,
+        "y": 23
+      }
+    ]
+  }
+}

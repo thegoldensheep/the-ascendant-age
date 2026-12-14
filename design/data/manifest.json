@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "game": "The Ascendant Age",
+  "counts": {
+    "Ages": 6,
+    "World hexes": 1536,
+    "Treasury resources": 10,
+    "Factory items": 228,
+    "Production recipes": 350,
+    "Alternate recipes": 122,
+    "Strategic build actions (including new settlement)": 12,
+    "Factory devices": 17,
+    "Regional vehicles": 4,
+    "Factory blueprints": 7,
+    "Automation signals": 12,
+    "Technologies": 192,
+    "Hybrid projects": 36,
+    "Cohorts": 72,
+    "Promotions": 60,
+    "Formation templates per age": 20,
+    "Government types": 12,
+    "Policies": 40,
+    "Political blocs": 4,
+    "Masterpieces": 6,
+    "Civilization presets": 12,
+    "Ancestries": 8,
+    "Homelands": 10,
+    "Traditions": 16,
+    "Wonders": 30,
+    "Great people": 16,
+    "Patrons": 12,
+    "Doctrines": 40,
+    "Divine commissions": 60,
+    "Rituals": 24,
+    "Spell forms": 8,
+    "Spell modifiers": 16,
+    "Generated spell examples": 108,
+    "Dilemmas": 6,
+    "Event scenarios": 27,
+    "Seasonal event variants": 108,
+    "Victory paths": 6,
+    "Realm templates": 12,
+    "Realm buildings": 6,
+    "Endless advancements": 20,
+    "Megastructures": 15
+  },
+  "files": [
+    {
+      "file": "technologies.json",
+      "sha256": "630339c48481295861da2722617f55420f94ab229a0bfc94ce56a4fc53e4db51",
+      "source": [
+        "src/progress.ts"
+      ]
+    },
+    {
+      "file": "items.json",
+      "sha256": "b0e1f045cb14fd4e7d4f19f41edac0d7fab570657c2698b9c5e94a8fb136e3b1",
+      "source": [
+        "src/atlas.ts",
+        "src/industryCatalog.ts"
+      ]
+    },
+    {
+      "file": "recipes.json",
+      "sha256": "077f25ec55a86345421b5ca962de84466a9555dc0c6aec049d197ed49df95b98",
+      "source": [
+        "src/industryCatalog.ts",
+        "src/industryProcesses.ts"
+      ]
+    },
+    {
+      "file": "buildings.json",
+      "sha256": "ad4cf675aaa32eb8fbc619008fd66172e4e459abae5dca7cc0f88cf4d6cb50b4",
+      "source": [
+        "src/atlas.ts",
+        "src/industry.ts",
+        "src/industryRules.ts",
+        "src/civic.ts"
+      ]
+    },
+    {
+      "file": "units.json",
+      "sha256": "dcc1ec391e34d7f4cd22fe723cc45dbcf8b118a362151695836a7a38dc622cd9",
+      "source": [
+        "src/army.ts",
+        "src/shared.ts"
+      ]
+    },
+    {
+      "file": "policies.json",
+      "sha256": "c79c248eff94b4e981b945039340244f14269b28d7899084d440f1943ad9ba72",
+      "source": [
+        "src/civic.ts"
+      ]
+    },
+    {
+      "file": "civilization.json",
+      "sha256": "34f13dd37520205e91220d714721a71f4f1f7053bb282def92f02c59cac7d31d",
+      "source": [
+        "src/heritage.ts",
+        "src/heritagePeople.ts"
+      ]
+    },
+    {
+      "file": "faith.json",
+      "sha256": "8d227fe60fc73fc1559ebde1ba3d3857e0147e377212d96f2b98684868afe43e",
+      "source": [
+        "src/magicLore.ts",
+        "src/magic.ts",
+        "src/magicFaith.ts"
+      ]
+    },
+    {
+      "file": "spell-examples.json",
+      "sha256": "4e8d26b119bd292e5b15447616bee3d1a624823d4a65557c1c3f0c3ec7e39472",
+      "source": [
+        "src/magicLore.ts",
+        "src/magic.ts"
+      ]
+    },
+    {
+      "file": "victory.json",
+      "sha256": "047c4513b715fc63922f512106d2c3ddd81dc8e0534926df566ad64bed9c3841",
+      "source": [
+        "src/progress.ts"
+      ]
+    },
+    {
+      "file": "realms.json",
+      "sha256": "314098101dbf791c0e5c4faae70c40af2e9a6571e49183f2a429e839823f18a6",
+      "source": [
+        "src/progress.ts",
+        "src/progressWorld.ts"
+      ]
+    },
+    {
+      "file": "world.json",
+      "sha256": "5ffa830075ff7069fd5a0d94681bc4d45fbc32863e0508419a7825e0790e8f25",
+      "source": [
+        "src/atlas.ts",
+        "src/geo.ts",
+        "src/engine.ts",
+        "src/routes.ts"
+      ]
+    },
+    {
+      "file": "events.json",
+      "sha256": "da6c2a13f195306cc79d3c1cb7e2bbbb8947276a6c256c0d43755e80730ae58b",
+      "source": [
+        "src/events.ts"
+      ]
+    }
+  ]
+}

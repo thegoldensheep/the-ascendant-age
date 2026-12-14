@@ -1,0 +1,916 @@
+{
+  "version": 1,
+  "family": "buildings",
+  "source": [
+    "src/atlas.ts",
+    "src/industry.ts",
+    "src/industryRules.ts",
+    "src/civic.ts"
+  ],
+  "data": {
+    "sites": [
+      {
+        "id": "workshop",
+        "name": "Workshop",
+        "icon": 9,
+        "cost": {
+          "wood": 15,
+          "stone": 8
+        },
+        "effect": "+8% factory speed (up to 80%), +1 timber & iron/min",
+        "panel": "industry",
+        "civicIncomePerMinute": {
+          "wood": 1,
+          "iron": 1
+        }
+      },
+      {
+        "id": "farm",
+        "name": "Farm",
+        "icon": 1,
+        "cost": {
+          "wood": 10,
+          "stone": 3
+        },
+        "effect": "+4 food/min",
+        "panel": "civic",
+        "tab": "Ledger",
+        "civicIncomePerMinute": {
+          "food": 4
+        }
+      },
+      {
+        "id": "lumber",
+        "name": "Sawmill",
+        "icon": 2,
+        "cost": {
+          "wood": 5,
+          "stone": 8
+        },
+        "effect": "+4 timber/min",
+        "panel": "civic",
+        "tab": "Ledger",
+        "civicIncomePerMinute": {
+          "wood": 4
+        }
+      },
+      {
+        "id": "mine",
+        "name": "Quarry",
+        "icon": 3,
+        "cost": {
+          "wood": 15,
+          "stone": 4
+        },
+        "effect": "+3 stone and +1 iron/min",
+        "panel": "civic",
+        "tab": "Ledger",
+        "civicIncomePerMinute": {
+          "stone": 3,
+          "iron": 1
+        }
+      },
+      {
+        "id": "house",
+        "name": "Homes",
+        "icon": 10,
+        "cost": {
+          "wood": 16,
+          "stone": 6
+        },
+        "effect": "+8 housing",
+        "panel": "civic",
+        "civicIncomePerMinute": {}
+      },
+      {
+        "id": "well",
+        "name": "Well",
+        "icon": 14,
+        "cost": {
+          "wood": 4,
+          "stone": 6
+        },
+        "effect": "+5 water/min",
+        "panel": "civic",
+        "tab": "Ledger",
+        "civicIncomePerMinute": {
+          "water": 5
+        }
+      },
+      {
+        "id": "shrine",
+        "name": "Shrine",
+        "icon": 4,
+        "cost": {
+          "stone": 16,
+          "gold": 5
+        },
+        "effect": "Channels mana for your pantheon",
+        "panel": "magic",
+        "civicIncomePerMinute": {}
+      },
+      {
+        "id": "fort",
+        "name": "Watch fort",
+        "icon": 5,
+        "cost": {
+          "wood": 20,
+          "stone": 15,
+          "iron": 4
+        },
+        "effect": "Supports your command",
+        "panel": "army",
+        "civicIncomePerMinute": {}
+      },
+      {
+        "id": "school",
+        "name": "Library",
+        "icon": 11,
+        "cost": {
+          "wood": 18,
+          "stone": 10,
+          "gold": 8
+        },
+        "effect": "At least +4 knowledge/min",
+        "panel": "progress",
+        "civicIncomePerMinute": {
+          "knowledge": 4
+        }
+      },
+      {
+        "id": "market",
+        "name": "Market",
+        "icon": 12,
+        "cost": {
+          "wood": 12,
+          "stone": 8
+        },
+        "effect": "+4 gold/min",
+        "panel": "civic",
+        "tab": "Diplomacy",
+        "civicIncomePerMinute": {
+          "gold": 4
+        }
+      },
+      {
+        "id": "gallery",
+        "name": "Gallery",
+        "icon": 13,
+        "cost": {
+          "wood": 16,
+          "stone": 10,
+          "gold": 5
+        },
+        "effect": "+2 culture/min",
+        "panel": "civic",
+        "tab": "Culture",
+        "civicIncomePerMinute": {
+          "culture": 2
+        }
+      },
+      {
+        "id": "city",
+        "name": "New settlement",
+        "icon": 6,
+        "cost": {
+          "wood": 50,
+          "food": 60,
+          "stone": 35,
+          "gold": 20
+        },
+        "effect": "Settle 3–10 hexes away from your nearest city",
+        "panel": "civic",
+        "civicIncomePerMinute": {}
+      }
+    ],
+    "devices": [
+      {
+        "id": "gather",
+        "name": "Extractor",
+        "cost": {
+          "wood": 4,
+          "stone": 3
+        },
+        "help": "Harvest one raw item every 6s. Point at a belt, mill or depot.",
+        "tech": "Founding",
+        "watts": 0
+      },
+      {
+        "id": "mill",
+        "name": "Mill",
+        "cost": {
+          "wood": 6,
+          "stone": 4,
+          "gold": 2
+        },
+        "help": "Accept ingredients from adjacent outputs. Aim the arrow at a receiver.",
+        "tech": "Founding",
+        "watts": 0
+      },
+      {
+        "id": "belt",
+        "name": "Belt",
+        "cost": {
+          "wood": 1
+        },
+        "help": "One item per step. Accepts from any side. Tap two cells to draw a line.",
+        "tech": "Founding",
+        "watts": 0
+      },
+      {
+        "id": "depot",
+        "name": "Depot",
+        "cost": {
+          "wood": 3,
+          "stone": 2
+        },
+        "help": "Send everything received to the shared warehouse. Exchange goods in Stock.",
+        "tech": "Founding",
+        "watts": 0
+      },
+      {
+        "id": "wind",
+        "name": "Windmill",
+        "cost": {
+          "wood": 8,
+          "stone": 4
+        },
+        "help": "Passive power for this floor. No connections needed.",
+        "tech": "Founding",
+        "watts": 5
+      },
+      {
+        "id": "splitter",
+        "name": "Splitter",
+        "cost": {
+          "wood": 2,
+          "iron": 1
+        },
+        "help": "Alternate between the arrow and the two sides. Skip blocked exits.",
+        "tech": "Conveyor Craft",
+        "watts": 0
+      },
+      {
+        "id": "tunnel",
+        "name": "Tunnel",
+        "cost": {
+          "stone": 3,
+          "wood": 1
+        },
+        "help": "Bridge two occupied cells. Delivers to the third cell ahead.",
+        "tech": "Conveyor Craft",
+        "watts": 0
+      },
+      {
+        "id": "filter",
+        "name": "Sorter",
+        "cost": {
+          "wood": 3,
+          "iron": 1
+        },
+        "help": "Selected item goes straight. All others turn right.",
+        "tech": "Mechanical Transfer",
+        "watts": 0
+      },
+      {
+        "id": "wheel",
+        "name": "Waterwheel",
+        "cost": {
+          "wood": 10,
+          "stone": 8,
+          "iron": 2
+        },
+        "help": "Continuous mechanical power for this floor.",
+        "tech": "Waterpower",
+        "watts": 12
+      },
+      {
+        "id": "hopper",
+        "name": "Hopper",
+        "cost": {
+          "wood": 4,
+          "iron": 2
+        },
+        "help": "Withdraw one selected item from shared stock whenever the output is free.",
+        "tech": "Warehousing",
+        "watts": 0
+      },
+      {
+        "id": "steam",
+        "name": "Steam plant",
+        "cost": {
+          "iron": 5,
+          "stone": 12
+        },
+        "help": "Consumes 1 empire wood per minute of operation.",
+        "tech": "Steam Engineering",
+        "watts": 28
+      },
+      {
+        "id": "pipe",
+        "name": "Pipe",
+        "cost": {
+          "stone": 1
+        },
+        "help": "Carry liquids, gases and plasma. Four spaces per cell.",
+        "tech": "Fluid Systems",
+        "watts": 0
+      },
+      {
+        "id": "freight",
+        "name": "Freight yard",
+        "cost": {
+          "wood": 8,
+          "iron": 5
+        },
+        "help": "Ship up to 8 items to a terminal on the same line, including across cities.",
+        "tech": "Rail Transport",
+        "watts": 0
+      },
+      {
+        "id": "terminal",
+        "name": "Terminal",
+        "cost": {
+          "wood": 6,
+          "iron": 3
+        },
+        "help": "Unload a train on its line. Holds up to 16 items.",
+        "tech": "Rail Transport",
+        "watts": 0
+      },
+      {
+        "id": "electric",
+        "name": "Solar array",
+        "cost": {
+          "gold": 14,
+          "iron": 12
+        },
+        "help": "Electric power doubles in Skytide.",
+        "tech": "Electrical Engineering",
+        "watts": 36
+      },
+      {
+        "id": "exchange",
+        "name": "Exchange",
+        "cost": {
+          "iron": 5,
+          "gold": 10
+        },
+        "help": "Automatically trade arrivals for the resource shown in Recipes.",
+        "tech": "Robotics",
+        "watts": 0
+      },
+      {
+        "id": "stellar",
+        "name": "Star engine",
+        "cost": {
+          "iron": 40,
+          "gold": 60
+        },
+        "help": "High density power for a large city grid.",
+        "tech": "Stellar Energy",
+        "watts": 160
+      }
+    ],
+    "floorWidth": 32,
+    "directions": [
+      "North",
+      "East",
+      "South",
+      "West"
+    ],
+    "blueprints": [
+      {
+        "name": "Plank yard",
+        "parts": [
+          {
+            "x": 0,
+            "y": 0,
+            "config": {
+              "kind": "gather",
+              "d": 1,
+              "item": "Logs",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Planks",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "config": {
+              "kind": "depot",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          }
+        ]
+      },
+      {
+        "name": "Stone yard",
+        "parts": [
+          {
+            "x": 0,
+            "y": 0,
+            "config": {
+              "kind": "gather",
+              "d": 1,
+              "item": "Rubble",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Cut Stone",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "config": {
+              "kind": "depot",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          }
+        ]
+      },
+      {
+        "name": "Weavers",
+        "parts": [
+          {
+            "x": 0,
+            "y": 0,
+            "config": {
+              "kind": "gather",
+              "d": 1,
+              "item": "Flax",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Linen",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "config": {
+              "kind": "depot",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          }
+        ]
+      },
+      {
+        "name": "Bakery",
+        "parts": [
+          {
+            "x": 0,
+            "y": 0,
+            "config": {
+              "kind": "gather",
+              "d": 1,
+              "item": "Wild Grain",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Bread",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "config": {
+              "kind": "depot",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          }
+        ]
+      },
+      {
+        "name": "Kiln",
+        "parts": [
+          {
+            "x": 0,
+            "y": 0,
+            "config": {
+              "kind": "gather",
+              "d": 1,
+              "item": "Clay",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Brick",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "config": {
+              "kind": "depot",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ironworks",
+        "parts": [
+          {
+            "x": 0,
+            "y": 0,
+            "config": {
+              "kind": "gather",
+              "d": 1,
+              "item": "Iron Ore",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Iron Ingot",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "config": {
+              "kind": "belt",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "config": {
+              "kind": "depot",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          }
+        ]
+      },
+      {
+        "name": "Shrine offerings",
+        "parts": [
+          {
+            "x": 0,
+            "y": 0,
+            "config": {
+              "kind": "gather",
+              "d": 1,
+              "item": "Flax",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Linen",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "config": {
+              "kind": "mill",
+              "d": 1,
+              "item": "Offering",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "config": {
+              "kind": "depot",
+              "d": 1,
+              "item": "",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "config": {
+              "kind": "mill",
+              "d": 0,
+              "item": "Bread",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "config": {
+              "kind": "gather",
+              "d": 0,
+              "item": "Wild Grain",
+              "line": 1,
+              "watch": "",
+              "limit": 100
+            }
+          }
+        ]
+      }
+    ],
+    "controllers": {
+      "signals": {
+        "stock": "Warehouse",
+        "treasury": "Treasury",
+        "timer": "Repeating timer",
+        "sky": "Tide",
+        "elapsed": "Elapsed minutes",
+        "age": "Age",
+        "profession": "Factory output / min",
+        "magic": "Arcana",
+        "seats": "Held seats",
+        "cargo": "Building cargo",
+        "input": "Input bin",
+        "line": "Items in transit"
+      },
+      "outputs": {
+        "run": "Run only while true",
+        "stop": "Pause while true",
+        "right": "Divert right",
+        "left": "Divert left",
+        "urgent": "Dispatch without waiting",
+        "trade": "Trade arrivals",
+        "boost": "Overdrive · 2× demand"
+      },
+      "options": {
+        "treasury": [
+          "food",
+          "water",
+          "wood",
+          "stone",
+          "gold",
+          "iron",
+          "mana",
+          "devotion",
+          "culture",
+          "knowledge"
+        ],
+        "magic": [
+          "essence",
+          "instability",
+          "congregations",
+          "rupture",
+          "completed"
+        ],
+        "line": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      },
+      "comparisons": [
+        "<",
+        "≤",
+        "=",
+        "≥",
+        ">"
+      ]
+    }
+  }
+}

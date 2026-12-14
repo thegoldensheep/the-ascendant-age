@@ -1,0 +1,2810 @@
+{
+  "version": 1,
+  "family": "items",
+  "source": [
+    "src/atlas.ts",
+    "src/industryCatalog.ts"
+  ],
+  "data": {
+    "resources": [
+      {
+        "id": "food",
+        "label": "Food",
+        "icon": 0,
+        "startingAmount": 90
+      },
+      {
+        "id": "wood",
+        "label": "Timber",
+        "icon": 1,
+        "startingAmount": 70
+      },
+      {
+        "id": "stone",
+        "label": "Stone",
+        "icon": 2,
+        "startingAmount": 50
+      },
+      {
+        "id": "gold",
+        "label": "Gold",
+        "icon": 3,
+        "startingAmount": 60
+      },
+      {
+        "id": "iron",
+        "label": "Iron",
+        "icon": 5,
+        "startingAmount": 20
+      },
+      {
+        "id": "mana",
+        "label": "Mana",
+        "icon": 4,
+        "startingAmount": 20
+      },
+      {
+        "id": "devotion",
+        "label": "Devotion",
+        "icon": 11,
+        "startingAmount": 20
+      },
+      {
+        "id": "knowledge",
+        "label": "Knowledge",
+        "icon": 7,
+        "startingAmount": 10
+      },
+      {
+        "id": "water",
+        "label": "Water",
+        "icon": 6,
+        "startingAmount": 100
+      },
+      {
+        "id": "culture",
+        "label": "Culture",
+        "icon": 13,
+        "startingAmount": 0
+      }
+    ],
+    "items": [
+      {
+        "id": "Logs",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 4,
+          "resource": "wood",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Rubble",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 4,
+          "resource": "stone",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Spring Water",
+        "raw": true,
+        "fluid": true,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 4,
+          "resource": "water",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Wild Grain",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 4,
+          "resource": "food",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Flax",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 4,
+          "resource": "culture",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Clay",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 4,
+          "resource": "stone",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Planks",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Cut Stone",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Linen",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Bread",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Brick",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Offering",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Founding",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Copper Ore",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mining",
+        "exchange": {
+          "lot": 4,
+          "resource": "iron",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Iron Ore",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mining",
+        "exchange": {
+          "lot": 4,
+          "resource": "iron",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Coal",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mining",
+        "exchange": {
+          "lot": 4,
+          "resource": "gold",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Tin Ore",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mining",
+        "exchange": {
+          "lot": 4,
+          "resource": "gold",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Crystal",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mining",
+        "exchange": {
+          "lot": 4,
+          "resource": "mana",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Salt",
+        "raw": true,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mining",
+        "exchange": {
+          "lot": 4,
+          "resource": "food",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Charcoal",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Smelting",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Iron Ingot",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Smelting",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Copper Ingot",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Smelting",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Tin Ingot",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Smelting",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Bronze",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Smelting",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Glass",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Smelting",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Axle",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mechanical Transfer",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Wheel",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mechanical Transfer",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Cord",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mechanical Transfer",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Pulley",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mechanical Transfer",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Windlass",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mechanical Transfer",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Crane",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Mechanical Transfer",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Canvas",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Conveyor Craft",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Slat",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Conveyor Craft",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Belt Strip",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Conveyor Craft",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Roller",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Conveyor Craft",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Chute",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Conveyor Craft",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Counterweight",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Conveyor Craft",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Iron Plate",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Basic Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Gear",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Basic Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Tools",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Basic Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Wire",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Basic Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Fasteners",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Basic Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Ledger",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Basic Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Pottery",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Controlled Heat",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Censer",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Controlled Heat",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Cinder",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Controlled Heat",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Coke",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Controlled Heat",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Firebrick",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Controlled Heat",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Votive Lamp",
+        "raw": false,
+        "fluid": false,
+        "age": 1,
+        "technology": "Controlled Heat",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Waterwheel",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Waterpower",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Millstone",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Waterpower",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Sluice",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Waterpower",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Flour",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Waterpower",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Mill Cloth",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Waterpower",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Water Clock",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Waterpower",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Stylus",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Precision Crafting",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Compass",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Precision Crafting",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Lens",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Precision Crafting",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Bearings",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Precision Crafting",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Fine Wire",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Precision Crafting",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Astrolabe",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Precision Crafting",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Pig Iron",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Advanced Metallurgy",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Steel",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Advanced Metallurgy",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Spring",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Advanced Metallurgy",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Steel Beam",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Advanced Metallurgy",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Rivet",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Advanced Metallurgy",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Bell",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Advanced Metallurgy",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Frame",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Mechanical Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Pump",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Mechanical Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Press",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Mechanical Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Flywheel",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Mechanical Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Loom",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Mechanical Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Treadle",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Mechanical Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Compost",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Industrial Agriculture",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Orchard Seed",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Industrial Agriculture",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Fruit",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Industrial Agriculture",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Preserves",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Industrial Agriculture",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Irrigator",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Industrial Agriculture",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Incense",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Industrial Agriculture",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Crate",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Warehousing",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Barrel",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Warehousing",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 2
+        }
+      },
+      {
+        "id": "Pallet",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Warehousing",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Silo Kit",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Warehousing",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Manifest",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Warehousing",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Bond",
+        "raw": false,
+        "fluid": false,
+        "age": 2,
+        "technology": "Warehousing",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Boiler",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Steam Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Steam",
+        "raw": false,
+        "fluid": true,
+        "age": 3,
+        "technology": "Steam Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Piston",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Steam Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Governor",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Steam Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Dynamo",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Steam Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Steam Motor",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Steam Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Sleeper",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Rail Transport",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Track",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Rail Transport",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Switch",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Rail Transport",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Freight Car",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Rail Transport",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Signal Lamp",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Rail Transport",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Express Kit",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Rail Transport",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Pipe",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Fluid Systems",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Coolant",
+        "raw": false,
+        "fluid": true,
+        "age": 3,
+        "technology": "Fluid Systems",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Valve",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Fluid Systems",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Hydraulic Ram",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Fluid Systems",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Filter",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Fluid Systems",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Distillate",
+        "raw": false,
+        "fluid": true,
+        "age": 3,
+        "technology": "Fluid Systems",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Lime",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Industrial Chemistry",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Concrete",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Industrial Chemistry",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Dye",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Industrial Chemistry",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Reagent",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Industrial Chemistry",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Elixir",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Industrial Chemistry",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Solvent",
+        "raw": false,
+        "fluid": true,
+        "age": 3,
+        "technology": "Industrial Chemistry",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Stone Mold",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Heavy Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Casting",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Heavy Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Girder",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Heavy Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Turbine",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Heavy Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Pile Driver",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Heavy Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Freight Lift",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Heavy Manufacturing",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Pattern",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Mass Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Jig",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Mass Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 3
+        }
+      },
+      {
+        "id": "Spare Parts",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Mass Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Die",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Mass Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Stamped Case",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Mass Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Printing Plate",
+        "raw": false,
+        "fluid": false,
+        "age": 3,
+        "technology": "Mass Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Insulator",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Electrical Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Coil",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Electrical Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Motor",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Electrical Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Battery",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Electrical Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Relay",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Electrical Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Alternator",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Electrical Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Substrate",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Circuitry",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Etched Board",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Circuitry",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Circuits",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Circuitry",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Resistor",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Circuitry",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Capacitor",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Circuitry",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Controller",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Circuitry",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Crude Oil",
+        "raw": true,
+        "fluid": true,
+        "age": 4,
+        "technology": "Petroleum Processing",
+        "exchange": {
+          "lot": 4,
+          "resource": "gold",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Heavy Oil",
+        "raw": false,
+        "fluid": true,
+        "age": 4,
+        "technology": "Petroleum Processing",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Lubricant",
+        "raw": false,
+        "fluid": true,
+        "age": 4,
+        "technology": "Petroleum Processing",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Resin",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Petroleum Processing",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Polymer",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Petroleum Processing",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Synthetic Silk",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Petroleum Processing",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Punch Card",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Programmable Control",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Program",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Programmable Control",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Sensor",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Programmable Control",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Regulator",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Programmable Control",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Logic Gate",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Programmable Control",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Sequencer",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Programmable Control",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Gripper",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Actuator",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Servo",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Courier",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Drone Frame",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Repair Drone",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Salvage",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Industrial Recycling",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Scrap",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Industrial Recycling",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 4
+        }
+      },
+      {
+        "id": "Pulp",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Industrial Recycling",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Recycled Sheet",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Industrial Recycling",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Reclaimed Water",
+        "raw": false,
+        "fluid": true,
+        "age": 4,
+        "technology": "Industrial Recycling",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Catalyst",
+        "raw": false,
+        "fluid": false,
+        "age": 4,
+        "technology": "Industrial Recycling",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Silica",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Microelectronics",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Wafer",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Microelectronics",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Chip",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Microelectronics",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Processor",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Microelectronics",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Memory",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Microelectronics",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Optical Bus",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Microelectronics",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Flexor",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Advanced Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Synthetic Joint",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Advanced Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Dexterous Hand",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Advanced Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Autonomous Core",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Advanced Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Surveyor",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Advanced Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Caretaker",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Advanced Robotics",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Fiber",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Composite Materials",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Carbon Mesh",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Composite Materials",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Laminate",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Composite Materials",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Ceramic Matrix",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Composite Materials",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Aerogel",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Composite Materials",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Smart Alloy",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Composite Materials",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Quantum Dust",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Quantum Computing",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Qubit",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Quantum Computing",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Entangled Pair",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Quantum Computing",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Quantum Core",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Quantum Computing",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Cryostat",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Quantum Computing",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Superconductor",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Quantum Computing",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Star Sand",
+        "raw": true,
+        "fluid": false,
+        "age": 5,
+        "technology": "Exotic Extraction",
+        "exchange": {
+          "lot": 4,
+          "resource": "mana",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Sky Salt",
+        "raw": true,
+        "fluid": false,
+        "age": 5,
+        "technology": "Exotic Extraction",
+        "exchange": {
+          "lot": 4,
+          "resource": "water",
+          "amount": 1
+        }
+      },
+      {
+        "id": "Void Gem",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Exotic Extraction",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Flux",
+        "raw": false,
+        "fluid": true,
+        "age": 5,
+        "technology": "Exotic Extraction",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Stardust",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Exotic Extraction",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Sun Gold",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Exotic Extraction",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Model",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Autonomous Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Simulation",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Autonomous Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 5
+        }
+      },
+      {
+        "id": "Planner",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Autonomous Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Optical Brain",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Autonomous Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Constructor",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Autonomous Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Seed Factory",
+        "raw": false,
+        "fluid": false,
+        "age": 5,
+        "technology": "Autonomous Production",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Matter Dust",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Matter Compilation",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Matter Lattice",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Matter Compilation",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Blueprint Thread",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Matter Compilation",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Pattern Cube",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Matter Compilation",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Atom Ink",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Matter Compilation",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 8
+        }
+      },
+      {
+        "id": "World Seed",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Matter Compilation",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Cell",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Molecular Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Tissue",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Molecular Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Cultured Feast",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Molecular Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "food",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Living Wood",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Molecular Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Living Stone",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Molecular Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Healing Mist",
+        "raw": false,
+        "fluid": true,
+        "age": 6,
+        "technology": "Molecular Assembly",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Waystone",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Infinite Logistics",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Warp Key",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Infinite Logistics",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Folded Space",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Infinite Logistics",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Gate Frame",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Infinite Logistics",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Portal",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Infinite Logistics",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Infinite Cache",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Infinite Logistics",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Sunseed",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Stellar Energy",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Radiant Cell",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Stellar Energy",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Star Mirror",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Stellar Energy",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Plasma",
+        "raw": false,
+        "fluid": true,
+        "age": 6,
+        "technology": "Stellar Energy",
+        "exchange": {
+          "lot": 1,
+          "resource": "water",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Star Engine",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Stellar Energy",
+        "exchange": {
+          "lot": 1,
+          "resource": "iron",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Orbital Choir",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Stellar Energy",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Reality Shard",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Reality Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Phase Glass",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Reality Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Time Thread",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Reality Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Reality Anchor",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Reality Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "mana",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Chronicle",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Reality Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Horizon",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Reality Engineering",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Keystone",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Industrial Ascension",
+        "exchange": {
+          "lot": 1,
+          "resource": "devotion",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Crown Mold",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Industrial Ascension",
+        "exchange": {
+          "lot": 1,
+          "resource": "stone",
+          "amount": 6
+        }
+      },
+      {
+        "id": "Sky Palace",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Industrial Ascension",
+        "exchange": {
+          "lot": 1,
+          "resource": "wood",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Throne",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Industrial Ascension",
+        "exchange": {
+          "lot": 1,
+          "resource": "culture",
+          "amount": 7
+        }
+      },
+      {
+        "id": "Celestial Crown",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Industrial Ascension",
+        "exchange": {
+          "lot": 1,
+          "resource": "gold",
+          "amount": 8
+        }
+      },
+      {
+        "id": "Ascendant Seal",
+        "raw": false,
+        "fluid": false,
+        "age": 6,
+        "technology": "Industrial Ascension",
+        "exchange": {
+          "lot": 1,
+          "resource": "knowledge",
+          "amount": 8
+        }
+      }
+    ]
+  }
+}

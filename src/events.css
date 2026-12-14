@@ -1,0 +1,37 @@
+.sheetBody section.regionalEvent {
+  border-color: #ccaa636e;
+  background: linear-gradient(145deg, #20374c99, #0b1728c9);
+}
+.regionalEvent .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.regionalEvent .row strong {
+  font-variant-numeric: tabular-nums;
+}
+.regionalEvent progress {
+  display: block;
+  margin: 10px 0 13px;
+}
+.regionalEvent .eventPlace {
+  color: var(--dim);
+  font-size: 13px;
+  margin-top: 3px;
+}
+.sheetBody .regionalEvent .eventReward {
+  color: var(--green);
+}
+.sheetBody .regionalEvent .eventWarning {
+  color: #ffdaac;
+}
+.regionalEvent button small {
+  display: block;
+  margin-top: 3px;
+}
+.regionalEvent button svg {
+  vertical-align: middle;
+}
+.regionalEvent button {
+  white-space: normal;
+}
